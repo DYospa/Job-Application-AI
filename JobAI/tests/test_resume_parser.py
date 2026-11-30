@@ -106,15 +106,60 @@ def test_extract_certifications():
 
 
 @pytest.mark.skipif(
-    not os.path.exists(os.path.join(os.path.dirname(__file__), "sample_resume.pdf")),
+    not os.path.exists(os.path.join(os.path.dirname(__file__), "..", "sample_resume.pdf")),
     reason="No sample PDF present; run tests/generate_sample_pdf.py first if you want this test.",
 )
 def test_extract_resume_text_from_real_pdf():
     """Optional end-to-end check against an actual PDF file, if present."""
-    path = os.path.join(os.path.dirname(__file__), "sample_resume.pdf")
+    path = os.path.join(os.path.dirname(__file__), "..", "sample_resume.pdf")
     text = extract_resume_text(path)
     assert "Doron Yospa" in text
 
     profile = parse_resume(path)
     assert profile["name"] == "Doron Yospa"
     assert "Python" in profile["skills"]
+
+
+def test_two_column_pdf(tmp_path):
+    import fitz
+    path = tmp_path / 'columns.pdf'
+    with fitz.open() as doc:
+        page = doc.new_page()
+        for i in range(5):
+            page.insert_text((40, 60+i*20), f'Left item {i}')
+            page.insert_text((350, 60+i*20), f'Right item {i}')
+        doc.save(path)
+    text = extract_resume_text(path)
+    assert text.index('Left item 4') < text.index('Right item 0')
+
+
+def test_crossing_words_preserved(tmp_path):
+    import fitz
+    path = tmp_path / 'crossing.pdf'
+    with fitz.open() as doc:
+        page = doc.new_page()
+        page.insert_text((280, 60), 'CrossingWord')
+        doc.save(path)
+    assert 'CrossingWord' in extract_resume_text(path)
+
+
+def test_skill_sections_and_boundaries():
+    assert extract_skills('Skills\nPython\nTechnical Skills\nSQL\nAwards\nPrize') == ['Python', 'SQL']
+
+
+def test_bullet_is_not_job_header():
+    jobs = extract_experience('Experience\nEngineer, Acme\n• Built tools, improved quality')
+    assert len(jobs) == 1
+    assert jobs[0]['description'] == ['• Built tools, improved quality']
+
+
+def test_complex_resume_regression():
+    from pathlib import Path
+    path = Path(__file__).resolve().parents[1] / 'DoronResume.pdf'
+    profile = parse_resume(path)
+    assert {'Python', 'SQL', 'Tableau', 'GitHub'} <= set(profile['skills'])
+    assert [j['company'] for j in profile['experience']] == ['State Farm', 'Puttshack', 'Sons of Pitches FC']
+    assert len(profile['projects']) == 3
+    assert len(profile['certifications']) == 3
+    assert profile['education']['school'] == 'Georgia State University'
+    assert profile['education']['graduation'] == '2026'
