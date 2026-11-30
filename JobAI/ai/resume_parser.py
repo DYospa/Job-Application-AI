@@ -15,12 +15,17 @@ Fixes vs. the original version:
 """
 
 import re
-from pypdf import PdfReader
 import fitz
 
 # Headings we recognize. Order doesn't matter here; we detect whichever
 # ones actually appear in the document and use them as section boundaries.
 KNOWN_HEADINGS = [
+    "Professional Summary",
+    "Knowledge, Skills & Abilities",
+    "Work History",
+    "Websites, Portfolios, Profiles",
+    "Leadership & Campus Involvement",
+    "Honors & Scholarships",
     "Summary",
     "Objective",
     "Skills",
@@ -32,6 +37,13 @@ KNOWN_HEADINGS = [
     "Projects",
     "Certifications",
     "Certification",
+    "Core Competencies",
+    "Relevant Experience",
+    "Academic Projects",
+    "Awards",
+    "Languages",
+    "Volunteer Experience",
+    "Interests",
 ]
 
 
@@ -41,62 +53,56 @@ def extract_resume_text(pdf_path):
     the reading order of one- and two-column layouts.
     """
 
-    document = fitz.open(pdf_path)
+    with fitz.open(pdf_path) as document:
+        pages = list(document)
+        blocks = [p.get_text("blocks") for p in pages]
+        # Find a shared gutter, including asymmetric sidebar layouts.
+        candidates = []
+        if pages:
+            for x in range(int(pages[0].rect.width * .25), int(pages[0].rect.width * .75), 2):
+                if all(sum(b[2] <= x-5 for b in bs) >= 4 and
+                       sum(b[0] >= x+5 for b in bs) >= 4 and
+                       all(b[2] <= x-5 or b[0] >= x+5 for b in bs) for bs in blocks):
+                    candidates.append(x)
+        if candidates:
+            x = candidates[len(candidates)//2]
+            return "\n".join(_block_text([b for b in bs if (b[2] <= x) == left])
+                             for left in (True, False) for bs in blocks)
+        return "\n".join(extract_page_text(page) for page in pages)
 
-    all_pages = []
 
-    for page in document:
-        page_text = extract_page_text(page)
-        all_pages.append(page_text)
+def _block_text(blocks):
+    lines = []
+    for b in sorted(blocks, key=lambda b: (round(b[1], 1), b[0])):
+        text = b[4].strip()
+        if text == "•":
+            lines.append(text)
+            continue
+        text = text.removesuffix("\n•")
+        # Preserve date/header lines, join wrapped prose and headings.
+        parts = text.splitlines()
+        if len(parts) > 1 and re.search(r"(?:\d{2}/\d{4}|Expected in)", parts[-1]):
+            text = " ".join(parts[:-1]) + "\n" + parts[-1]
+        else:
+            text = " ".join(parts)
+            text = re.sub(r"(?<=\w)- (?=\w)", "-", text)
+        if lines and lines[-1] == "•":
+            lines[-1] += " " + text
+        else:
+            lines.append(text)
+    return "\n".join(lines)
 
-    document.close()
-
-    return "\n".join(all_pages)
 
 def extract_page_text(page):
-    """
-    Detect whether the page is single-column
-    or two-column and extract accordingly.
-    """
-
     words = page.get_text("words")
+    mid = page.rect.width / 2
+    left = [w for w in words if w[2] <= mid - 8]
+    right = [w for w in words if w[0] >= mid + 8]
+    if len(left) + len(right) == len(words) and min(len(left), len(right)) >= 8:
+        if len({round(w[1]/8) for w in left} & {round(w[1]/8) for w in right}) >= 3:
+            return words_to_text(left) + "\n" + words_to_text(right)
+    return page.get_text("text", sort=True)
 
-    if not words:
-        return ""
-
-    # Get page dimensions
-    page_width = page.rect.width
-
-    # Find words on left and right sides
-    left_column = []
-    right_column = []
-
-    midpoint = page_width / 2
-
-    for word in words:
-
-        x0 = word[0]
-        x1 = word[2]
-        text = word[4]
-
-        # Determine which column the word belongs to
-        if x1 <= midpoint:
-            left_column.append(word)
-
-        elif x0 >= midpoint:
-            right_column.append(word)
-
-    # Determine whether this is actually a two-column page
-    if has_two_columns(left_column, right_column):
-
-        left_text = words_to_text(left_column)
-        right_text = words_to_text(right_column)
-
-        return left_text + "\n" + right_text
-
-    else:
-        return page.get_text("text")
-    
 def words_to_text(words):
     """
     Convert coordinate-based words back into
@@ -237,10 +243,9 @@ def extract_phone(text):
 
 
 def extract_skills(text, all_matches=None):
-    section = _extract_section(text, "Skills", all_matches) or _extract_section(
-        text, "Technical Skills", all_matches
-    )
-    return _split_list_items(section)
+    section = "\n".join(_extract_section(text, h, all_matches) for h in ("Skills", "Technical Skills", "Core Competencies", "Knowledge, Skills & Abilities"))
+    section = re.sub(r"(?m)^\s*[•]\s*[^:\n]+:\s*", "", section)
+    return [re.sub(r"^and ", "", x, flags=re.I) for x in _split_list_items(section)]
 
 
 def extract_education(text, all_matches=None):
@@ -254,6 +259,11 @@ def extract_education(text, all_matches=None):
 
     # Work on the first education entry (most resumes list most-recent first).
     entry_text = lines[0]
+    if any(k in lines[0].lower() for k in ("university", "college", "institute")):
+        degree = next((l for l in lines[1:] if re.match(r"(?:Bachelor|Master|Associate|Ph\.D|B\.S\.|M\.S\.)", l, re.I)), "")
+        if degree:
+            year = re.search(r"(?:19|20)\d{2}", " ".join(lines[1:3]))
+            return {"school": lines[0], "degree": degree, **({"graduation": year.group()} if year else {})}
     # If degree/school/year are split across the first couple of lines
     # instead of one comma-separated line, join them for parsing.
     if len(lines) > 1 and "," not in entry_text:
@@ -295,7 +305,7 @@ def _looks_like_job_header(line):
     separated entries in the original layout, so we can't rely on blank
     lines to tell jobs apart -- we have to guess from line shape instead.
     """
-    if not line or len(line) > 100 or line.endswith("."):
+    if not line or len(line) > 100 or line.endswith(".") or line.startswith(("•", "-", "▪", "●")):
         return False
     parts = [p.strip() for p in re.split(r",|\u2013|--| - | at ", line) if p.strip()]
     if len(parts) != 2:
@@ -308,16 +318,24 @@ def extract_experience(text, all_matches=None):
         _extract_section(text, "Experience", all_matches)
         or _extract_section(text, "Work Experience", all_matches)
         or _extract_section(text, "Professional Experience", all_matches)
+        or _extract_section(text, "Relevant Experience", all_matches)
+        or _extract_section(text, "Work History", all_matches)
     )
     if not section:
         return []
 
     experience = []
-    for line in section.splitlines():
+    lines = section.splitlines()
+    for i, line in enumerate(lines):
         line = line.strip()
         if not line:
             continue
-        if _looks_like_job_header(line):
+        if " - " in line and i+1 < len(lines) and re.search(r"\d{2}/\d{4}", lines[i+1]):
+            company, title = line.split(" - ", 1)
+            experience.append({"title": title, "company": company, "description": []})
+        elif re.search(r"\d{2}/\d{4}", line):
+            continue
+        elif _looks_like_job_header(line):
             title, company = [p.strip() for p in re.split(r",|\u2013|--| - | at ", line)]
             experience.append({"title": title, "company": company, "description": []})
         elif experience:
@@ -328,8 +346,10 @@ def extract_experience(text, all_matches=None):
 
 
 def extract_projects(text, all_matches=None):
-    section = _extract_section(text, "Projects", all_matches)
-    items = _split_list_items(section)
+    section = _extract_section(text, "Projects", all_matches) or _extract_section(text, "Academic Projects", all_matches)
+    lines = [l.strip() for l in section.splitlines() if l.strip()]
+    dated = [l.split(" | ", 1)[0] for l in lines if " | " in l and re.search(r"(?:19|20)\d{2}", l.split(" | ", 1)[1])]
+    items = dated or [l for l in lines if not l.startswith(("•", "Project repository:"))]
     return [{"title": item} for item in items]
 
 
@@ -337,7 +357,7 @@ def extract_certifications(text, all_matches=None):
     section = _extract_section(text, "Certifications", all_matches) or _extract_section(
         text, "Certification", all_matches
     )
-    return _split_list_items(section)
+    return [l.strip(" •") for l in section.splitlines() if l.strip(" •")]
 
 
 def parse_resume(path):

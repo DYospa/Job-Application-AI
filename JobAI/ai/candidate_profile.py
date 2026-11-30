@@ -9,6 +9,7 @@ on the raw parser output.
 """
 
 from dataclasses import dataclass, field, asdict
+from ai.skill_normalizer import normalize_skills
 
 
 @dataclass
@@ -48,9 +49,7 @@ def build_candidate_profile(resume: dict) -> CandidateProfile:
     if not resume:
         return CandidateProfile()
 
-    skills = _dedupe_preserve_order(
-        [s.strip() for s in resume.get("skills", []) if s and s.strip()]
-    )
+    skills = normalize_skills(resume.get("skills", []))
     certifications = _dedupe_preserve_order(
         [c.strip() for c in resume.get("certifications", []) if c and c.strip()]
     )
