@@ -90,3 +90,6 @@ Details: `reports/baseline_results.csv`, `reports/eda_v2.pdf`.
 - Work on a branch, open a pull request, have one teammate review.
 - Keep data and model files out of git (`.gitignore` handles this); share them on Google Drive.
 - Write Google-style docstrings for every function.
+
+## Round 6 integration
+See [ROUND6_CHANGES.md](ROUND6_CHANGES.md) for API usage, verification and GitHub handoff.
