@@ -1,7 +1,6 @@
 Flask
 Flask-SQLAlchemy
 SQLAlchemy
-pypdf2
+PyMuPDF
 python-dotenv
 pytest
-dotenv
