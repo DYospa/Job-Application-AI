@@ -1,0 +1,39 @@
+{
+  "best_model": "meta_hgb",
+  "threshold_from_val": 0.6705701136476377,
+  "train_rows": 60387,
+  "train_ghost_rate": 0.11840296752612317,
+  "test_recall_by_signal": {
+    "sig_reposted": 0.03208556149732621,
+    "sig_long_open": 0.75,
+    "sig_duplicate": 0.11640953716690042,
+    "no_signal_flagged_share": 0.06734923915085478
+  },
+  "grouped_5fold_cv": {
+    "rule": {
+      "pr_auc_mean": 0.11612401090878573,
+      "pr_auc_sd": 0.0026823616174861827
+    },
+    "meta_hgb": {
+      "pr_auc_mean": 0.30770615471387525,
+      "pr_auc_sd": 0.014723336983353714
+    },
+    "base_rate": 0.1184141528440924
+  },
+  "meta_hgb_permutation_importance_val": {
+    "experience_level": 0.1898,
+    "log_followers": 0.1133,
+    "log_employees": 0.089,
+    "work_type": 0.0205,
+    "application_type": 0.0155,
+    "desc_words": 0.0154,
+    "remote_allowed": 0.0082,
+    "has_salary": 0.0053,
+    "title_words": 0.0052,
+    "has_skills_desc": 0.0026,
+    "vague_words": 0.0022,
+    "sponsored": 0.0,
+    "pool_phrase": -0.0002,
+    "has_experience_level": -0.0013
+  }
+}
