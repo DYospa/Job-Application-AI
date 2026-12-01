@@ -16,7 +16,7 @@ Fixes vs. the original version:
 
 import re
 from pypdf import PdfReader
-import fitz
+import pymupdf as fitz
 
 # Headings we recognize. Order doesn't matter here; we detect whichever
 # ones actually appear in the document and use them as section boundaries.
@@ -70,6 +70,7 @@ def extract_page_text(page):
     # Find words on left and right sides
     left_column = []
     right_column = []
+    spanning = []
 
     midpoint = page_width / 2
 
@@ -86,8 +87,12 @@ def extract_page_text(page):
         elif x0 >= midpoint:
             right_column.append(word)
 
+        else:
+            # word crosses the middle of the page, so this line spans both halves
+            spanning.append(word)
+
     # Determine whether this is actually a two-column page
-    if has_two_columns(left_column, right_column):
+    if has_two_columns(left_column, right_column, spanning):
 
         left_text = words_to_text(left_column)
         right_text = words_to_text(right_column)
@@ -97,6 +102,31 @@ def extract_page_text(page):
     else:
         return page.get_text("text")
     
+def has_two_columns(left_column, right_column, spanning, min_share=0.2, max_spanning=0.05):
+    """Guess whether a page is laid out in two columns.
+
+    A page counts as two-column when both halves hold a real share of the
+    words and almost nothing runs across the middle of the page. Single-column
+    resumes have lots of lines crossing the midpoint, so they fail this check.
+
+    Args:
+        left_column: Words fully on the left half.
+        right_column: Words fully on the right half.
+        spanning: Words that cross the midpoint.
+        min_share: Smallest share of words each column needs.
+        max_spanning: Largest share of words allowed to cross the midpoint.
+
+    Returns:
+        True if the page looks two-column.
+    """
+    total = len(left_column) + len(right_column) + len(spanning)
+    if total == 0:
+        return False
+    return (len(left_column) / total >= min_share
+            and len(right_column) / total >= min_share
+            and len(spanning) / total <= max_spanning)
+
+
 def words_to_text(words):
     """
     Convert coordinate-based words back into
@@ -286,6 +316,21 @@ def extract_education(text, all_matches=None):
     return education
 
 
+DATE_TAIL_RE = re.compile(
+    r"[\s|,(]*(?:(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+)?"
+    r"(?:19|20)\d{2}\s*(?:-|\u2013|\u2014|to)\s*(?:present|current|now|"
+    r"(?:(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+)?(?:19|20)\d{2})"
+    r"\)?\s*$", re.I)
+
+
+def _split_dates(line):
+    """Split 'Title, Company  Jan 2020 - Present' into ('Title, Company', 'Jan 2020 - Present')."""
+    m = DATE_TAIL_RE.search(line)
+    if not m or m.start() == 0:
+        return line, ""
+    return line[:m.start()].strip(" |,-\u2013"), m.group(0).strip(" |,()")
+
+
 def _looks_like_job_header(line):
     """
     Heuristic for "this line introduces a new job" (e.g. "Title, Company"
@@ -317,9 +362,11 @@ def extract_experience(text, all_matches=None):
         line = line.strip()
         if not line:
             continue
-        if _looks_like_job_header(line):
-            title, company = [p.strip() for p in re.split(r",|\u2013|--| - | at ", line)]
-            experience.append({"title": title, "company": company, "description": []})
+        head, dates = _split_dates(line)
+        if _looks_like_job_header(head):
+            title, company = [p.strip() for p in re.split(r",|\u2013|--| - | at ", head)]
+            experience.append({"title": title, "company": company, "dates": dates,
+                               "description": []})
         elif experience:
             # A bullet/description line under the most recent job.
             experience[-1]["description"].append(line)
@@ -341,7 +388,15 @@ def extract_certifications(text, all_matches=None):
 
 
 def parse_resume(path):
-    text = extract_resume_text(path)
+    """Parse a resume file (PDF, or .txt) into a dict of fields plus raw_text."""
+    if str(path).lower().endswith(".txt"):
+        with open(path, encoding="utf-8") as fh:
+            return parse_resume_text(fh.read())
+    return parse_resume_text(extract_resume_text(path))
+
+
+def parse_resume_text(text):
+    """Parse resume text that is already extracted (pasted text, .txt files, tests)."""
     all_matches = _find_heading_matches(text)
 
     return {

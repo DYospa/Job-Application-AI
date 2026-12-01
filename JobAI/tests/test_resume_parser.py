@@ -118,3 +118,21 @@ def test_extract_resume_text_from_real_pdf():
     profile = parse_resume(path)
     assert profile["name"] == "Doron Yospa"
     assert "Python" in profile["skills"]
+
+
+@pytest.mark.parametrize("pdf", ["sample_resume.pdf", "DoronResume.pdf"])
+def test_real_pdfs_parse_without_error(pdf):
+    """Regression: extract_page_text called has_two_columns before it existed."""
+    path = os.path.join(os.path.dirname(__file__), "..", pdf)
+    if not os.path.exists(path):
+        pytest.skip(f"{pdf} not present")
+    result = parse_resume(path)
+    assert result["email"] and result["raw_text"]
+
+
+def test_has_two_columns():
+    from ai.resume_parser import has_two_columns
+    left, right = [("w",)] * 40, [("w",)] * 35
+    assert has_two_columns(left, right, [])
+    assert not has_two_columns(left, right, [("w",)] * 60)   # many lines cross the middle
+    assert not has_two_columns(left, [], [])                  # nothing on the right
