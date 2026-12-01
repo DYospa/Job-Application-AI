@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JobAI</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 980px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+  h1 { margin-bottom: .2rem; } .sub { color: #666; margin-top: 0; }
+  label { display: block; font-weight: 600; margin: 1rem 0 .3rem; }
+  textarea { width: 100%; min-height: 140px; font-family: inherit; padding: .5rem; box-sizing: border-box; }
+  button { margin-top: 1rem; padding: .5rem 1.2rem; font-size: 1rem; cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; font-size: .92rem; }
+  th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid #e5e5e5; vertical-align: top; }
+  th { background: #f6f6f6; }
+  .ok { color: #1b7a3a; } .caution { color: #a86b00; } .blocked { color: #b3261e; font-weight: 600; }
+  .muted { color: #777; font-size: .85rem; } .err { color: #b3261e; }
+  iframe { width: 100%; height: 700px; border: 1px solid #ddd; margin-top: .8rem; }
+</style>
+</head>
+<body>
+<h1>JobAI</h1>
+<p class="sub">Upload a resume, paste job postings, and see which ones are safe and how well you match.</p>
+
+<form id="matchForm">
+  <label for="resume">Resume (PDF or .txt)</label>
+  <input type="file" id="resume" name="resume" accept=".pdf,.txt" required>
+  <label for="postings">Job postings</label>
+  <textarea id="postings" name="postings" placeholder="Paste one or more postings. Put a line with --- between postings, or paste a JSON list of {title, company, description, salary, ...}."></textarea>
+  <button type="submit">Screen and rank</button>
+</form>
+
+<div id="status" class="muted"></div>
+<div id="results"></div>
+
+<div id="applySection" hidden>
+  <h2>Prepare an application</h2>
+  <p class="muted">Paste the application page HTML for a posting you picked. JobAI fills what it can; yellow fields are yours, red ones are personal or legal questions it never answers for you. Nothing is submitted.</p>
+  <textarea id="formHtml" placeholder="Application form HTML"></textarea>
+  <button id="applyBtn">Fill form for review</button>
+  <div id="applyStatus" class="muted"></div>
+  <iframe id="preview" hidden title="Filled application preview"></iframe>
+</div>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let picked = null;
+
+document.getElementById("matchForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const status = document.getElementById("status");
+  status.textContent = "Working...";
+  const res = await fetch("/match", { method: "POST", body: new FormData(e.target) });
+  const data = await res.json();
+  if (!res.ok) { status.innerHTML = `<span class="err">${esc(data.error)}</span>`; return; }
+  status.textContent = `${data.results.length} postings checked for ${data.candidate.name || "you"}.`;
+  const rows = data.results.map((r, i) => `
+    <tr>
+      <td><input type="radio" name="pick" value="${i}"></td>
+      <td><strong>${esc(r.title)}</strong><br><span class="muted">${esc(r.company)}</span></td>
+      <td class="${r.verdict}">${r.verdict === "ok" ? "OK" : r.verdict === "caution" ? "Possible ghost job" : "Likely fraud"}
+        ${r.red_flags.length ? `<br><span class="muted">${r.red_flags.map(esc).join("<br>")}</span>` : ""}</td>
+      <td><strong>${r.match_score}</strong><br><span class="muted">${esc(r.match_label)}</span></td>
+      <td>${r.missing_required.length ? "Missing: " + r.missing_required.map(esc).join(", ") : "Has all required skills"}
+        <br><span class="muted">${r.reasons.slice(2).map(esc).join("<br>")}</span></td>
+    </tr>`).join("");
+  document.getElementById("results").innerHTML = `
+    <table><thead><tr><th></th><th>Job</th><th>Screening</th><th>Match</th><th>Details</th></tr></thead>
+    <tbody>${rows}</tbody></table>`;
+  document.querySelectorAll("input[name=pick]").forEach(el => el.addEventListener("change", () => {
+    picked = data.results[+el.value];
+    document.getElementById("applySection").hidden = false;
+  }));
+});
+
+document.getElementById("applyBtn").addEventListener("click", async () => {
+  const st = document.getElementById("applyStatus");
+  const fd = new FormData();
+  fd.append("resume", document.getElementById("resume").files[0]);
+  fd.append("form_html", document.getElementById("formHtml").value);
+  fd.append("verdict", picked ? picked.verdict : "ok");
+  const res = await fetch("/prepare-application", { method: "POST", body: fd });
+  const data = await res.json();
+  if (!res.ok) { st.innerHTML = `<span class="err">${esc(data.error)}</span>`; return; }
+  const s = data.summary;
+  st.textContent = `Filled ${s.fill || 0} fields, resume to attach: ${s.upload ? "yes" : "no"}, `
+    + `${s.review || 0} for you to fill, ${s.sensitive || 0} personal/legal questions left to you.`;
+  const frame = document.getElementById("preview");
+  frame.hidden = false;
+  frame.srcdoc = data.filled_html.replace("</head>",
+    "<style>[data-jobai=filled]{background:#e8f5e9}[data-jobai=review],[data-jobai=upload]{outline:2px solid #e0a800}[data-jobai=sensitive]{outline:2px solid #c0392b}</style></head>");
+});
+</script>
+</body>
+</html>

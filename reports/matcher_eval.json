@@ -1,0 +1,207 @@
+{
+  "pool_size": 3000,
+  "summary": [
+    {
+      "variant": "full_score",
+      "p_at_10": 0.933,
+      "p_at_20": 0.892,
+      "random_baseline": 0.05
+    },
+    {
+      "variant": "only_education",
+      "p_at_10": 0.933,
+      "p_at_20": 0.933,
+      "random_baseline": 0.05
+    },
+    {
+      "variant": "only_experience",
+      "p_at_10": 0.967,
+      "p_at_20": 0.875,
+      "random_baseline": 0.05
+    },
+    {
+      "variant": "only_preferred_skills",
+      "p_at_10": 0.583,
+      "p_at_20": 0.492,
+      "random_baseline": 0.05
+    },
+    {
+      "variant": "only_required_skills",
+      "p_at_10": 0.867,
+      "p_at_20": 0.758,
+      "random_baseline": 0.05
+    },
+    {
+      "variant": "only_text_similarity",
+      "p_at_10": 0.933,
+      "p_at_20": 0.942,
+      "random_baseline": 0.05
+    }
+  ],
+  "per_resume_full_score": [
+    {
+      "resume": "data_scientist",
+      "p_at_10": 1.0,
+      "p_at_20": 0.9
+    },
+    {
+      "resume": "registered_nurse",
+      "p_at_10": 1.0,
+      "p_at_20": 0.95
+    },
+    {
+      "resume": "accountant",
+      "p_at_10": 1.0,
+      "p_at_20": 0.9
+    },
+    {
+      "resume": "truck_driver",
+      "p_at_10": 1.0,
+      "p_at_20": 0.95
+    },
+    {
+      "resume": "software_engineer",
+      "p_at_10": 0.6,
+      "p_at_20": 0.8
+    },
+    {
+      "resume": "marketing_coordinator",
+      "p_at_10": 1.0,
+      "p_at_20": 0.85
+    }
+  ],
+  "top5_examples": {
+    "data_scientist": [
+      {
+        "title": "Advanced Data Scientist (Sr Business Dvlpmnt Analyst (Data Science Engagement Leader))",
+        "score": 54.2
+      },
+      {
+        "title": "Data Analyst",
+        "score": 48.7
+      },
+      {
+        "title": "VP Data Science",
+        "score": 48.6
+      },
+      {
+        "title": "Remote opportunity for P&C Insurance Data Scientist/Actuary - PR12690A",
+        "score": 47.7
+      },
+      {
+        "title": "Meteorological Data Scientist",
+        "score": 45.2
+      }
+    ],
+    "registered_nurse": [
+      {
+        "title": "Registered Nurse",
+        "score": 50.1
+      },
+      {
+        "title": "Travel Nurse RN - $2,384 per week in Tuba City, AZ",
+        "score": 44.2
+      },
+      {
+        "title": "REGISTERED NURSE SUPERVISOR (RN) - TEMPLETON OF CARY",
+        "score": 44.0
+      },
+      {
+        "title": "Med-Surg Registered Nurse",
+        "score": 43.3
+      },
+      {
+        "title": "Med-Surg Registered Nurse",
+        "score": 43.3
+      }
+    ],
+    "accountant": [
+      {
+        "title": "Assistant Controller",
+        "score": 56.0
+      },
+      {
+        "title": "Staff Accountant",
+        "score": 55.8
+      },
+      {
+        "title": "Accountant",
+        "score": 55.1
+      },
+      {
+        "title": "Accountant",
+        "score": 55.1
+      },
+      {
+        "title": "Controller",
+        "score": 54.5
+      }
+    ],
+    "truck_driver": [
+      {
+        "title": "Driver Class A",
+        "score": 48.7
+      },
+      {
+        "title": "Class A Delivery Truck Driver",
+        "score": 47.7
+      },
+      {
+        "title": "CDL Class A Delivery Driver",
+        "score": 47.5
+      },
+      {
+        "title": "Local CDL A or CDL B Driver",
+        "score": 47.4
+      },
+      {
+        "title": "Class A Delivery Driver",
+        "score": 46.8
+      }
+    ],
+    "software_engineer": [
+      {
+        "title": "Back End Developer",
+        "score": 67.6
+      },
+      {
+        "title": "Cloud Software Engineer",
+        "score": 65.4
+      },
+      {
+        "title": "Senior Quality Assurance Automation Engineer",
+        "score": 59.1
+      },
+      {
+        "title": "Lead Front End Developer",
+        "score": 57.6
+      },
+      {
+        "title": "Software Development Engineer II - Backend (Remote)",
+        "score": 56.2
+      }
+    ],
+    "marketing_coordinator": [
+      {
+        "title": "REMOTE Digital Marketing Manager",
+        "score": 56.5
+      },
+      {
+        "title": "Regional Marketing Manager",
+        "score": 54.9
+      },
+      {
+        "title": "Digital Marketing Intern",
+        "score": 52.6
+      },
+      {
+        "title": "Digital Content Coordinator",
+        "score": 51.8
+      },
+      {
+        "title": "RETAIL MARKETING MANAGER",
+        "score": 49.2
+      }
+    ]
+  }
+}

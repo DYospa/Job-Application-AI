@@ -1,97 +1,105 @@
-# JobAI — Phase 1: Resume → Candidate Profile
+# JobAI app
 
-Turns a PDF resume into a structured `CandidateProfile` and stores it in a database.
+Takes a resume and a list of job postings, screens out likely scams and ghost jobs, scores how
+well the resume fits each posting, and fills in application forms for the user to review.
+It never submits an application.
 
 ## Pipeline
 
 ```
-resume.pdf
-    │
-    ▼
-ai/resume_parser.py   → raw dict (name, email, skills, education, experience, ...)
-    │
-    ▼
-ai/candidate_profile.py → CandidateProfile (validated, deduped)
-    │
-    ▼
-database/candidate.py  → saved to SQLite via SQLAlchemy models
+resume (.pdf/.txt)
+  -> ai/resume_parser.py      text + sections (name, email, skills, education, experience)
+  -> ai/candidate_profile.py  CandidateProfile
+  -> ai/autofill.py           applicant_data(): values forms ask for (first name, school, ...)
+
+each posting (dict or text)
+  -> ai/job_parser.py         required / preferred skills, min years, min degree
+  -> ai/screening.py          fraud model + ghost model + plain-English red flags
+                              verdict: ok | caution (ghost risk) | blocked (likely fraud)
+  -> ai/matcher.py            0-100 match score with reasons and missing skills
+
+chosen posting + application form
+  -> ai/autofill.py           fill plan: fill / upload / review / sensitive / skip
+  -> ai/browser_agent.py      fills a live page with Playwright, highlights the rest, no submit
+
+ai/pipeline.py ties it together; run_pipeline.py is the command line; app.py is the web app.
+ai/skills.py is the one skill vocabulary used for both resumes and postings.
+ai/posting_features.py is the feature code shared by training (src/) and the app.
 ```
 
 ## Setup
 
 ```bash
-conda create -n jobai python=3.11
-conda activate jobai
-cd JobAI
+conda create -n jobai python=3.11 && conda activate jobai
 pip install -r requirements.txt
+playwright install chromium      # only needed for filling live pages
 ```
 
-## Run the tests
+The app needs the trained models in `../models/` (`tfidf_lr_baseline.joblib`,
+`ghost_model.joblib`, `match_tfidf.joblib`). Get them from the team Google Drive or rebuild
+them (see the main README). Without them, screening is skipped and the matcher falls back to a
+simpler text similarity, but everything still runs.
+
+## Try it
+
+```bash
+# command line: screen + rank the sample postings, then fill the sample form for the best match
+python run_pipeline.py --resume tests/fixtures/resumes/data_scientist.txt \
+    --jobs tests/fixtures/sample_jobs.json \
+    --form tests/fixtures/sample_application_form.html
+
+# rank a random 300 LinkedIn postings for your own resume
+python run_pipeline.py --resume path/to/resume.pdf --jobs ../data/raw/linkedin/postings.csv --sample 300
+
+# fill a live application page and save a screenshot (does not submit)
+python run_pipeline.py --resume path/to/resume.pdf --jobs tests/fixtures/sample_jobs.json \
+    --apply-url "file://$PWD/tests/fixtures/sample_application_form.html"
+```
+
+Web app:
+
+```bash
+python app.py        # then open http://127.0.0.1:5000
+```
+
+Upload a resume, paste postings (separate them with a line of `---`, or paste a JSON list),
+pick one, paste the application form HTML and press "Fill form for review".
+
+API endpoints: `POST /upload-resume`, `POST /screen-job`, `POST /match`,
+`POST /prepare-application` (see docstrings in `app.py`).
+
+## Tests
 
 ```bash
 pytest
 ```
 
-## Try it end-to-end (no web server needed)
+`tests/fixtures/` has six test resumes (data scientist, nurse, accountant, truck driver,
+software engineer, marketing coordinator; all made up), ten real postings
+(`sample_jobs.json`: eight LinkedIn postings and two labeled scams from the fraud test set) and
+a sample application form.
 
-```python
-from ai.resume_parser import parse_resume
-from ai.candidate_profile import build_candidate_profile
-from database.database import init_db
-from database.candidate import save_candidate_profile
+## What autofill will and won't do
 
-init_db()  # creates jobai.db with the right tables, first time only
+- Fills: name, email, phone, city/location, school, degree (picks the closest dropdown option),
+  major, graduation year, current title and company, years of experience, skills, LinkedIn/GitHub
+  when they are on the resume, and attaches the resume file.
+- Leaves for the user (yellow): anything not on the resume (cover letter, "how did you hear
+  about us", open-ended questions, LinkedIn if missing).
+- Never fills (red): salary, work authorization / sponsorship, gender, race, veteran and
+  disability status, date of birth, SSN or other ID numbers, criminal history, passwords,
+  signatures and consent boxes.
+- Never clicks submit, and refuses to prepare applications for postings flagged as likely fraud.
 
-resume = parse_resume("path/to/your_resume.pdf")
-profile = build_candidate_profile(resume)
-candidate_id = save_candidate_profile(profile, resume_path="path/to/your_resume.pdf")
+## Known limitations
 
-print(profile.to_dict())
-print("Saved as candidate", candidate_id)
-```
-
-## Or run it through the Flask app
-
-```bash
-python app.py
-```
-
-Then, from another terminal:
-
-```bash
-curl -F "resume=@your_resume.pdf" http://127.0.0.1:5000/upload-resume
-```
-
-## Known limitations (fine for Phase 1, worth knowing about)
-
-- **Section detection** relies on the resume having clear headings
-  ("Skills", "Education", "Experience", "Projects", "Certifications") each
-  on their own line. Resumes that bury these in a sidebar, table, or
-  unusual layout will parse poorly. `pypdf`'s text extraction doesn't
-  preserve visual layout, only reading order — so two-column resumes in
-  particular can come out with lines interleaved oddly.
-- **Job title/company splitting** uses a heuristic (short line, comma or
-  dash separated, doesn't end in a period) to tell a new job entry apart
-  from a bullet point underneath it. It'll misfire on resumes with
-  unusual formatting. If this becomes a recurring problem, Phase 3+ is
-  the natural place to swap in an LLM-based extractor for higher accuracy
-  at the cost of an API call per resume.
-- **Education parsing** currently only extracts the first education entry
-  found. Multiple degrees will need a small extension to
-  `extract_education` (loop over entries instead of taking the first).
-- No blank lines survive PDF text extraction in many cases — the
-  experience parser is written to not depend on them, but keep this in
-  mind if you extend other section parsers later.
-
-## Phase 1 checklist
-
-- [x] `conda activate jobai` + `pip install -r requirements.txt` works
-- [x] `parse_resume("resume.pdf")` returns a structured dict
-- [x] `build_candidate_profile(resume)` returns a `CandidateProfile`
-- [x] `pytest` passes
-- [x] Database schema exists and can save/load a candidate
-- [x] `python app.py` starts Flask and serves `/upload-resume`
-
-Once this is solid on a few real resumes (yours plus a couple of
-different formats/layouts), you're ready for Phase 2: parsing job
-descriptions into the same kind of structured shape.
+- Resume section detection needs clear headings ("Skills", "Education", "Experience", ...).
+  The matcher reads skills and dates from the whole resume text, so it still works when
+  sections are missed, but autofill values like current title come from the parsed sections.
+- Only the first education entry is used.
+- Years of experience come from date ranges on the resume ("Jan 2020 - Present"), so
+  internships count the same as full-time jobs.
+- The skill vocabulary is about 150 skills (360+ aliases), grouped like O*NET's categories. If
+  O*NET's `Technology Skills.txt` is put in `data/raw/onet/`, its hot technologies are added.
+- Live-page filling works on standard HTML forms. Sites that build forms from custom widgets
+  (some Workday pages) or need a login will leave more fields for the user.

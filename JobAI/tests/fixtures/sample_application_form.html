@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Apply: Data Analyst at Acme Corp</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:2rem auto}label{display:block;margin-top:.8rem}input,select,textarea{width:100%;padding:.4rem}input[type=radio]{width:auto}fieldset label{display:inline;margin:0 1rem 0 .3rem}[data-jobai=filled]{background:#eef8ee}[data-jobai=review]{outline:2px solid #e0a800}[data-jobai=sensitive]{outline:2px solid #c0392b}</style>
+</head><body>
+<h1>Data Analyst, Acme Corp</h1>
+<form id="application" action="/submit" method="post">
+  <input type="hidden" name="job_id" value="4417">
+  <label for="first_name">First Name *</label><input id="first_name" name="job_application[first_name]" required>
+  <label for="last_name">Last Name *</label><input id="last_name" name="job_application[last_name]" required>
+  <label for="email">Email *</label><input id="email" type="email" name="job_application[email]" required>
+  <label for="phone">Phone</label><input id="phone" type="tel" name="job_application[phone]">
+  <label for="loc">Location (City)</label><input id="loc" name="job_application[location]" placeholder="Start typing...">
+  <label for="resume">Resume/CV *</label><input id="resume" type="file" name="resume" required>
+  <label for="cover">Cover Letter</label><textarea id="cover" name="cover_letter"></textarea>
+  <label for="li">LinkedIn Profile</label><input id="li" name="urls[LinkedIn]">
+  <label for="school">School</label><input id="school" name="education[school_name]">
+  <label for="degree">Degree</label><select id="degree" name="education[degree]"><option value="">Select...</option><option>High School</option><option>Associate's Degree</option><option>Bachelor's Degree</option><option>Master's Degree</option><option>Doctorate</option></select>
+  <label for="discipline">Discipline</label><input id="discipline" name="education[discipline]">
+  <label for="grad">Graduation Year</label><input id="grad" name="education[end_year]">
+  <label for="title">Current Job Title</label><input id="title" name="current_title">
+  <label for="company">Current Company</label><input id="company" name="current_company">
+  <label for="yoe">Years of relevant experience</label><input id="yoe" name="yoe">
+  <label for="salary">What are your salary expectations?</label><input id="salary" name="q_salary">
+  <fieldset><legend>Will you now or in the future require visa sponsorship?</legend>
+    <input type="radio" id="spon_y" name="q_sponsor" value="yes"><label for="spon_y">Yes</label>
+    <input type="radio" id="spon_n" name="q_sponsor" value="no"><label for="spon_n">No</label></fieldset>
+  <label for="hear">How did you hear about this job?</label><input id="hear" name="q_source">
+  <label for="gender">Gender</label><select id="gender" name="eeo[gender]"><option value="">Decline to self-identify</option><option>Male</option><option>Female</option></select>
+  <label for="vet">Veteran Status</label><select id="vet" name="eeo[veteran]"><option value="">Decline</option><option>I am not a protected veteran</option></select>
+  <label for="q1">Tell us about a project you are proud of</label><textarea id="q1" name="q_project"></textarea>
+  <button type="submit">Submit Application</button>
+</form></body></html>

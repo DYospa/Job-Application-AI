@@ -1,0 +1,12 @@
+Priya Patel
+priya.patel@example.com | (470) 555-0105
+Education
+B.S. in Computer Science, Georgia Tech, 2021
+Experience
+Software Engineer, Midtown Tech  Jul 2021 - Present
+- Built REST APIs in Java with Spring Boot and Node.js microservices
+- Frontend features in React and TypeScript
+- Docker, Kubernetes and CI/CD with GitHub Actions on AWS
+- Unit testing with JUnit; Agile scrum team
+Skills
+Java, JavaScript, TypeScript, React, Node.js, SQL, Docker, Kubernetes, AWS, Git, Linux

@@ -1,7 +1,14 @@
 Flask
 Flask-SQLAlchemy
 SQLAlchemy
-pypdf2
+pymupdf
+pypdf
 python-dotenv
 pytest
-dotenv
+pandas>=2.0
+numpy
+scikit-learn>=1.3
+joblib
+beautifulsoup4
+# optional: fill live application pages in a browser (then run: playwright install chromium)
+playwright
