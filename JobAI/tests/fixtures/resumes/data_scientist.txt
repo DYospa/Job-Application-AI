@@ -1,0 +1,13 @@
+Jordan Lee
+jordan.lee@example.com | (404) 555-0101 | Atlanta, GA
+Education
+B.S. in Data Science, Georgia State University, 2024
+Experience
+Data Analyst, Peachtree Analytics  Jun 2024 - Present
+- Built churn models in Python with pandas and scikit-learn; logistic regression and XGBoost
+- Wrote SQL queries in PostgreSQL and built Tableau dashboards for the sales team
+- Ran A/B testing for pricing pages and reported results with statistics
+Data Science Intern, Delta Analytics  May 2023 - Aug 2023
+- Cleaned data and did feature engineering in Jupyter; time series forecasting
+Skills
+Python, R, SQL, Machine Learning, Statistics, Tableau, Spark, AWS, Git
