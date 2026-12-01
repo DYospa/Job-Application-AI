@@ -3,14 +3,20 @@
 Capstone project (Yannik Alinyoh, Christo Antony, Doron Yospa, Anuraag Dasari).
 
 JobAI reads a user's resume, screens out fraudulent and likely ghost job postings, ranks jobs by
-how well they match the resume, and helps fill in applications, with the user reviewing everything
+how well they match the resume, and fills in applications, with the user reviewing everything
 before it is submitted.
+
+```
+resume ─> profile ──────────────────────────────┐
+postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked list
+                                                  chosen job + form ─> autofill (user submits)
+```
 
 ## Where things are
 
 ```
 ├── README.md                  this file
-├── requirements.txt           packages for the data + model code
+├── requirements.txt           packages for the data + model code (includes JobAI/requirements.txt)
 ├── data/
 │   ├── README.md              where to get the raw data, links to the processed data
 │   └── v1/                    first merged dataset (Doron), kept for reference
@@ -18,9 +24,13 @@ before it is submitted.
 │   ├── data/
 │   │   ├── flatten_techmap.py       Techmap 4.4 GB JSON -> flat CSV
 │   │   ├── merge_linkedin_tables.py LinkedIn postings + lookup tables -> one table
-│   │   └── build_dataset.py         builds the v2 ML-ready fraud dataset
+│   │   ├── build_dataset.py         builds the v2 ML-ready fraud dataset
+│   │   └── build_ghost_dataset.py   builds the ghost-job dataset (weak labels from activity)
 │   ├── models/
-│   │   └── train_baseline.py        baselines + metrics, logged to Weights & Biases
+│   │   ├── train_baseline.py        fraud models + metrics, logged to Weights & Biases
+│   │   ├── train_ghost.py           ghost-job models + metrics, logged to Weights & Biases
+│   │   ├── build_match_index.py     TF-IDF vocabulary for resume/job similarity
+│   │   └── eval_matcher.py          ranking test for the match score
 │   └── v1/                    first pipeline (merge, balance, clean), kept for reference
 ├── notebooks/
 │   ├── 01_eda_checkpoint1.ipynb     EDA on raw LinkedIn + Techmap data
@@ -28,13 +38,16 @@ before it is submitted.
 │   └── build_eda_v2.py              regenerates 02_eda_v2.ipynb
 ├── reports/
 │   ├── eda_v2.pdf                   full EDA report with dataset card (Checkpoint 2)
-│   ├── baseline_results.csv         all baseline metrics
-│   ├── figures/checkpoint1/         Checkpoint 1 charts
-│   ├── figures/v2/                  Checkpoint 2 charts
+│   ├── baseline_results.csv         fraud model metrics
+│   ├── ghost_results.csv, ghost_summary.json     ghost model metrics, CV, feature importance
+│   ├── matcher_eval.csv, matcher_eval.json       match score ranking test
+│   ├── figures/checkpoint1/, figures/v2/, figures/ghost/
 │   └── v1_eda/                      charts from the first pipeline
 ├── docs/
-│   └── dataset_card.md
-└── JobAI/                     resume parser app prototype (Phase 1), see JobAI/README.md
+│   ├── dataset_card.md              fraud dataset
+│   └── ghost_dataset_card.md        ghost-job dataset
+└── JobAI/                     the app: resume parser, job parser, screening, matcher,
+                               autofill, browser agent, Flask app (see JobAI/README.md)
 ```
 
 ## Data
@@ -56,15 +69,31 @@ pip install -r requirements.txt
 
 # 1. put raw files in data/raw/ (see data/README.md), then:
 python src/data/flatten_techmap.py --zip data/raw/us_jobpostings_kaggle.zip --out data/raw
-python src/data/build_dataset.py --with-synthetic     # about 2 min
-python src/models/train_baseline.py                   # about 2.5 min
+python src/data/build_dataset.py --with-synthetic     # fraud dataset, about 2 min
+python src/data/build_ghost_dataset.py                # ghost dataset, about 1.5 min
 
-# 2. upload logged runs to Weights & Biases
+# 2. train and evaluate
+python src/models/train_baseline.py                   # fraud model, about 2.5 min
+python src/models/train_ghost.py                      # ghost model, about 15 min (CV included)
+python src/models/build_match_index.py                # matcher vocabulary, under 1 min
+python src/models/eval_matcher.py                     # match score ranking test, about 4 min
+
+# 3. upload logged runs to Weights & Biases
 wandb login
 wandb sync reports/wandb/offline-run-*
+
+# 4. run the app (see JobAI/README.md)
+cd JobAI
+python run_pipeline.py --resume tests/fixtures/resumes/data_scientist.txt \
+    --jobs tests/fixtures/sample_jobs.json --form tests/fixtures/sample_application_form.html
+python app.py                                         # web app at http://127.0.0.1:5000
 ```
 
-## Current results (Checkpoint 2)
+Trained models go in `models/` (not in git). Copies are on the team Google Drive.
+
+## Results
+
+### 1. Fraud filter (Checkpoint 2)
 
 v2 dataset: 20,288 postings, 681 fraud (3.4%), split 70/15/15 by company.
 Scores below are on the real labeled test postings.
@@ -78,12 +107,85 @@ Scores below are on the real labeled test postings.
 
 Details: `reports/baseline_results.csv`, `reports/eda_v2.pdf`.
 
+### 2. Ghost-job filter
+
+There is no public dataset of confirmed ghost jobs, so we built weak labels from LinkedIn
+activity: a posting is a likely ghost if it was reposted 7+ days after it was first listed,
+its listing window runs past 60 days, or the same company posted the same title in the same
+location more than once. That gives 84,540 postings (capped at 30 per company), 11.8% labeled
+ghost, split 70/15/15 by company. The models only get what is visible when a posting first goes
+up (text, salary shown or not, company size, apply type, experience level, ...), never the
+activity used to make the labels. See `docs/ghost_dataset_card.md`.
+
+| Model (test set, unseen companies) | Precision | Recall | F1 | PR-AUC | ROC-AUC |
+|---|---|---|---|---|---|
+| Always "not ghost" | 0 | 0 | 0 | 0.12 | 0.50 |
+| Rule: "talent pool" wording or no salary | 0.12 | 0.68 | 0.20 | 0.12 | 0.49 |
+| TF-IDF + logistic regression (C=0.3) | 0.34 | 0.40 | 0.37 | 0.29 | 0.70 |
+| **Gradient boosting on non-text features (saved)** | 0.41 | 0.35 | 0.38 | 0.32 | 0.70 |
+
+Grouped 5-fold CV on train+val: PR-AUC 0.31 ± 0.01 (rule: 0.12, base rate 0.12).
+
+What we learned:
+- The model beats the baseline but is weak. It catches 75% of long-open postings but only 3%
+  of reposts and 12% of duplicates, so those two can't really be predicted from the posting
+  itself.
+- The strongest features are experience level (mostly whether it is missing), company
+  follower count and company size. Long-open postings are concentrated in postings with no
+  experience level (16% vs under 1%), which looks like how some postings are fed into LinkedIn,
+  not employer intent.
+- First version had one company with 1,044 of the 2,079 ghost postings in the test split, which
+  inflated test PR-AUC to 0.62. Capping postings per company fixed that.
+- Because of this, the app treats the model score as a weak signal and shows a ghost warning
+  mainly when it sees direct evidence: a repost gap, a long listing window, duplicate postings
+  or talent-pool wording.
+
+![Ghost PR curve](reports/figures/ghost/pr_curve_test.png)
+
+### 3. Resume-to-job match score
+
+Score (0-100) = 0.40 required skills + 0.25 text similarity + 0.15 experience + 0.10 education
++ 0.10 preferred skills. Parts a posting does not ask about are dropped and the rest rescaled.
+Skills come from one vocabulary of about 150 skills (360+ aliases) grouped like O*NET's
+categories, used on both resumes and postings. Skill shares are shrunk for postings that list
+few skills, and years/degree only count as much as the job is related to the resume. Soft
+skills are shown but not scored.
+
+Ranking test (`src/models/eval_matcher.py`): six test resumes (data scientist, nurse,
+accountant, truck driver, software engineer, marketing coordinator) each ranked 3,000 LinkedIn
+postings, 150 per occupation. Relevant = posting title is in the resume's occupation.
+
+| Score used for ranking | Precision@10 | Precision@20 |
+|---|---|---|
+| Random | 0.05 | 0.05 |
+| Required skills only | 0.87 | 0.76 |
+| Text similarity only | 0.93 | 0.94 |
+| First version of full score | 0.75 | 0.66 |
+| **Full score (final)** | **0.93** | **0.89** |
+
+The first version gave full credit to a posting that listed 2 skills you have, and gave
+credit for meeting the years asked even on unrelated jobs. Fixing both took precision@20 from
+0.66 to 0.89. The full score ranks about as well as text similarity alone but also says why:
+missing skills, years and degree.
+
+Job parser coverage on 3,000 LinkedIn postings: 82% have 3+ skills found, 38% state a years
+requirement.
+
+### 4. Autofill
+
+On the sample application form (`JobAI/tests/fixtures/sample_application_form.html`, 21
+fields), the agent fills 12 fields and attaches the resume. It leaves 4 for the user (cover
+letter, LinkedIn not on the resume, "how did you hear", an open question) and refuses 4
+sensitive ones (salary, sponsorship, gender, veteran status). It works on static HTML and on
+live pages through Playwright, and never clicks submit.
+
 ## Progress
 
 | Checkpoint | Done |
 |---|---|
 | 1 | Project plan, tool setup, EDA on LinkedIn + Techmap (`notebooks/01_eda_checkpoint1.ipynb`) |
 | 2 | ML-ready fraud dataset, EDA PDF + dataset card, baseline model with W&B tracking |
+| 3 | Ghost-job dataset + model, job parser, skill vocabulary, match score + ranking test, autofill + browser agent, end-to-end pipeline, Flask app, tests |
 
 ## Team workflow
 
