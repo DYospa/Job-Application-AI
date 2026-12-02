@@ -2,6 +2,7 @@
 
 Page:
     GET  /                     simple web page: upload resume, paste postings, see results
+    GET  /samples/jobs, /samples/form   demo data for the web page
 API:
     GET  /health               status check
     POST /upload-resume        resume PDF -> parsed profile saved to the database
@@ -92,6 +93,23 @@ def _postings_from_text(text):
 @app.route("/")
 def index():
     return render_template("index.html")
+
+
+FIXTURES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tests", "fixtures")
+
+
+@app.route("/samples/jobs")
+def sample_jobs():
+    """Sample postings for demos (8 LinkedIn postings + 2 labeled scams)."""
+    with open(os.path.join(FIXTURES, "sample_jobs.json"), encoding="utf-8") as fh:
+        return app.response_class(fh.read(), mimetype="application/json")
+
+
+@app.route("/samples/form")
+def sample_form():
+    """Sample application form for demos (returned as text, not rendered)."""
+    with open(os.path.join(FIXTURES, "sample_application_form.html"), encoding="utf-8") as fh:
+        return app.response_class(fh.read(), mimetype="text/plain")
 
 
 @app.route("/health")

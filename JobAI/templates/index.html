@@ -4,91 +4,308 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JobAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  body { font-family: system-ui, -apple-system, sans-serif; max-width: 980px; margin: 2rem auto; padding: 0 1rem; color: #222; }
-  h1 { margin-bottom: .2rem; } .sub { color: #666; margin-top: 0; }
-  label { display: block; font-weight: 600; margin: 1rem 0 .3rem; }
-  textarea { width: 100%; min-height: 140px; font-family: inherit; padding: .5rem; box-sizing: border-box; }
-  button { margin-top: 1rem; padding: .5rem 1.2rem; font-size: 1rem; cursor: pointer; }
-  table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; font-size: .92rem; }
-  th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid #e5e5e5; vertical-align: top; }
-  th { background: #f6f6f6; }
-  .ok { color: #1b7a3a; } .caution { color: #a86b00; } .blocked { color: #b3261e; font-weight: 600; }
-  .muted { color: #777; font-size: .85rem; } .err { color: #b3261e; }
-  iframe { width: 100%; height: 700px; border: 1px solid #ddd; margin-top: .8rem; }
+  :root {
+    --bg: #F5F6F8; --panel: #FFFFFF; --ink: #1C2430; --muted: #5B6573; --line: #DDE1E6;
+    --blue: #2F5BD3; --blue-soft: #E8EEFC;
+    --ok: #2E7D5B; --ok-soft: #E6F3EC; --warn: #9A6412; --warn-soft: #FBF1DE;
+    --bad: #B3261E; --bad-soft: #FBE7E5;
+    /* score parts */
+    --p-req: #2F5BD3; --p-text: #6C8AE0; --p-exp: #3F8F7A; --p-edu: #8FB9A8; --p-pref: #B9C3D3;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.5 "Public Sans", system-ui, -apple-system, sans-serif; }
+  button, input, textarea { font: inherit; }
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+  header { padding: 28px 32px 8px; max-width: 1240px; margin: 0 auto; }
+  header h1 { margin: 0; font-size: 1.75rem; font-weight: 700; letter-spacing: -0.01em; }
+  header p { margin: 4px 0 0; color: var(--muted); max-width: 62ch; }
+
+  main { max-width: 1240px; margin: 0 auto; padding: 20px 32px 64px;
+         display: grid; grid-template-columns: 360px 1fr; gap: 28px; align-items: start; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; padding: 16px; } header { padding: 20px 16px 0; } }
+
+  /* inputs */
+  .inputs { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+            padding: 20px; position: sticky; top: 16px; }
+  @media (max-width: 900px) { .inputs { position: static; } }
+  .step { margin-bottom: 22px; }
+  .step h2 { font-size: 1rem; margin: 0 0 8px; display: flex; gap: 8px; align-items: baseline; }
+  .step h2 .n { color: var(--blue); font-variant-numeric: tabular-nums; }
+  .drop { display: block; border: 1.5px dashed var(--line); border-radius: 8px; padding: 18px;
+          text-align: center; color: var(--muted); cursor: pointer; }
+  .drop:hover, .drop.drag { border-color: var(--blue); background: var(--blue-soft); }
+  .drop strong { color: var(--ink); display: block; }
+  .drop input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  textarea { width: 100%; min-height: 150px; border: 1px solid var(--line); border-radius: 8px;
+             padding: 10px 12px; resize: vertical; color: var(--ink); background: #fff; }
+  .hint { font-size: .85rem; color: var(--muted); margin: 6px 0 0; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .btn { border: 0; border-radius: 8px; padding: 10px 18px; font-weight: 600; cursor: pointer;
+         background: var(--blue); color: #fff; }
+  .btn:disabled { opacity: .55; cursor: progress; }
+  .btn.quiet { background: transparent; color: var(--blue); padding: 6px 2px; font-weight: 500; }
+  .btn.quiet:hover { text-decoration: underline; }
+  .status { margin-top: 12px; font-size: .9rem; color: var(--muted); min-height: 1.4em; }
+  .status.err { color: var(--bad); }
+
+  /* results */
+  .results h2 { font-size: 1.15rem; margin: 0 0 4px; }
+  .summary { color: var(--muted); margin: 0 0 14px; }
+  .empty { border: 1px dashed var(--line); border-radius: 10px; padding: 40px 24px; color: var(--muted);
+           text-align: center; background: var(--panel); }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: .8rem; color: var(--muted); margin: 0 0 12px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+
+  .list { list-style: none; margin: 0; padding: 0; background: var(--panel);
+          border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .job { display: grid; grid-template-columns: 76px 1fr; gap: 16px; padding: 18px 20px;
+         border-top: 1px solid var(--line); border-left: 4px solid transparent; }
+  .job:first-child { border-top: 0; }
+  .job.ok { border-left-color: var(--ok); }
+  .job.caution { border-left-color: #E0A43A; }
+  .job.blocked { border-left-color: var(--bad); background: #FFFCFB; }
+  .score { font-size: 2rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+  .score small { display: block; font-size: .75rem; font-weight: 500; color: var(--muted); margin-top: 6px; line-height: 1.3; }
+  .title { font-weight: 600; font-size: 1.05rem; margin: 0; }
+  .company { color: var(--muted); font-size: .92rem; }
+  .bar { display: flex; height: 8px; border-radius: 4px; background: #EEF0F3; overflow: hidden; margin: 10px 0 4px; max-width: 520px; }
+  .bar span { height: 100%; }
+  .barlabel { font-size: .78rem; color: var(--muted); }
+  .verdict { display: inline-block; font-size: .8rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-left: 6px; vertical-align: 2px; }
+  .verdict.caution { background: var(--warn-soft); color: var(--warn); }
+  .verdict.blocked { background: var(--bad-soft); color: var(--bad); }
+  .flags { margin: 8px 0 0; padding-left: 18px; font-size: .88rem; color: var(--warn); }
+  .job.blocked .flags { color: var(--bad); }
+  .skills { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-size: .8rem; padding: 2px 8px; border-radius: 6px; background: var(--ok-soft); color: var(--ok); }
+  .chip.miss { background: #F1F2F5; color: var(--muted); text-decoration: line-through; text-decoration-color: #A8B0BC; }
+  details { margin-top: 8px; font-size: .88rem; color: var(--muted); }
+  details summary { cursor: pointer; color: var(--blue); width: fit-content; }
+  details ul { margin: 6px 0 0; padding-left: 18px; }
+  .actions { margin-top: 8px; display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap; }
+  .actions details { margin: 0; }
+  .risk { font-size: .78rem; color: var(--bad); font-weight: 600; margin-top: 6px; line-height: 1.3; }
+  .skillnote { font-size: .78rem; color: var(--muted); margin: -4px 0 12px; }
+  .held { margin-top: 26px; }
+  .held h3 { font-size: 1rem; margin: 0 0 4px; }
+  .held p { margin: 0 0 10px; color: var(--muted); font-size: .9rem; }
+
+  /* application */
+  .apply { margin-top: 28px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+  .apply[hidden] { display: none; }
+  .apply h2 { margin: 0 0 4px; font-size: 1.15rem; }
+  .apply .for { margin: 0 0 14px; color: var(--muted); }
+  .apply textarea { min-height: 110px; }
+  .groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 16px 0; }
+  @media (max-width: 700px) { .groups { grid-template-columns: 1fr; } }
+  .group { border-radius: 8px; padding: 12px 14px; font-size: .88rem; }
+  .group h3 { margin: 0 0 6px; font-size: .95rem; }
+  .group ul { margin: 0; padding-left: 16px; }
+  .group.filled { background: var(--ok-soft); } .group.filled h3 { color: var(--ok); }
+  .group.yours { background: var(--warn-soft); } .group.yours h3 { color: var(--warn); }
+  .group.private { background: var(--bad-soft); } .group.private h3 { color: var(--bad); }
+  .group .v { color: var(--muted); }
+  iframe { width: 100%; height: 640px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .bar span { transition: width .5s ease-out; }
+  }
 </style>
 </head>
 <body>
-<h1>JobAI</h1>
-<p class="sub">Upload a resume, paste job postings, and see which ones are safe and how well you match.</p>
+<header>
+  <h1>JobAI</h1>
+  <p>Check job postings for scams and ghost jobs, see how well your resume fits each one, and get the application filled in for you to review.</p>
+</header>
 
-<form id="matchForm">
-  <label for="resume">Resume (PDF or .txt)</label>
-  <input type="file" id="resume" name="resume" accept=".pdf,.txt" required>
-  <label for="postings">Job postings</label>
-  <textarea id="postings" name="postings" placeholder="Paste one or more postings. Put a line with --- between postings, or paste a JSON list of {title, company, description, salary, ...}."></textarea>
-  <button type="submit">Screen and rank</button>
-</form>
+<main>
+  <form class="inputs" id="matchForm" novalidate>
+    <div class="step">
+      <h2><span class="n">1</span> Your resume</h2>
+      <label class="drop" id="drop">
+        <input type="file" id="resume" name="resume" accept=".pdf,.txt">
+        <strong id="fileName">Choose a resume</strong>
+        <span>PDF or .txt, or drop it here</span>
+      </label>
+    </div>
 
-<div id="status" class="muted"></div>
-<div id="results"></div>
+    <div class="step">
+      <h2><span class="n">2</span> Job postings</h2>
+      <textarea id="postings" name="postings" placeholder="Paste one or more postings. Put a line with --- between them."></textarea>
+      <div class="row">
+        <button type="button" class="btn quiet" id="loadSample">Use sample jobs</button>
+      </div>
+      <p class="hint">You can also paste a JSON list with title, company, description and salary.</p>
+    </div>
 
-<div id="applySection" hidden>
-  <h2>Prepare an application</h2>
-  <p class="muted">Paste the application page HTML for a posting you picked. JobAI fills what it can; yellow fields are yours, red ones are personal or legal questions it never answers for you. Nothing is submitted.</p>
-  <textarea id="formHtml" placeholder="Application form HTML"></textarea>
-  <button id="applyBtn">Fill form for review</button>
-  <div id="applyStatus" class="muted"></div>
-  <iframe id="preview" hidden title="Filled application preview"></iframe>
-</div>
+    <button class="btn" id="runBtn" type="submit">Check and rank jobs</button>
+    <div class="status" id="status" role="status"></div>
+  </form>
+
+  <section class="results" aria-live="polite">
+    <div id="results">
+      <div class="empty">Add your resume and some postings, then press <strong>Check and rank jobs</strong>.</div>
+    </div>
+
+    <section class="apply" id="apply" hidden>
+      <h2>Fill in the application</h2>
+      <p class="for" id="applyFor"></p>
+      <textarea id="formHtml" placeholder="Paste the application page's HTML (right-click the page, View Page Source, copy all)."></textarea>
+      <div class="row">
+        <button type="button" class="btn" id="applyBtn">Fill in the form</button>
+        <button type="button" class="btn quiet" id="loadForm">Use sample form</button>
+      </div>
+      <div class="status" id="applyStatus" role="status"></div>
+      <div id="applyOut"></div>
+    </section>
+  </section>
+</main>
 
 <script>
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let picked = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PARTS = [
+  ["required_skills", "Required skills", 0.40, "--p-req"],
+  ["text_similarity", "Fit with your background", 0.25, "--p-text"],
+  ["experience", "Experience", 0.15, "--p-exp"],
+  ["education", "Education", 0.10, "--p-edu"],
+  ["preferred_skills", "Nice-to-have skills", 0.10, "--p-pref"],
+];
+let results = [], picked = null;
 
-document.getElementById("matchForm").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const status = document.getElementById("status");
-  status.textContent = "Working...";
-  const res = await fetch("/match", { method: "POST", body: new FormData(e.target) });
-  const data = await res.json();
-  if (!res.ok) { status.innerHTML = `<span class="err">${esc(data.error)}</span>`; return; }
-  status.textContent = `${data.results.length} postings checked for ${data.candidate.name || "you"}.`;
-  const rows = data.results.map((r, i) => `
-    <tr>
-      <td><input type="radio" name="pick" value="${i}"></td>
-      <td><strong>${esc(r.title)}</strong><br><span class="muted">${esc(r.company)}</span></td>
-      <td class="${r.verdict}">${r.verdict === "ok" ? "OK" : r.verdict === "caution" ? "Possible ghost job" : "Likely fraud"}
-        ${r.red_flags.length ? `<br><span class="muted">${r.red_flags.map(esc).join("<br>")}</span>` : ""}</td>
-      <td><strong>${r.match_score}</strong><br><span class="muted">${esc(r.match_label)}</span></td>
-      <td>${r.missing_required.length ? "Missing: " + r.missing_required.map(esc).join(", ") : "Has all required skills"}
-        <br><span class="muted">${r.reasons.slice(2).map(esc).join("<br>")}</span></td>
-    </tr>`).join("");
-  document.getElementById("results").innerHTML = `
-    <table><thead><tr><th></th><th>Job</th><th>Screening</th><th>Match</th><th>Details</th></tr></thead>
-    <tbody>${rows}</tbody></table>`;
-  document.querySelectorAll("input[name=pick]").forEach(el => el.addEventListener("change", () => {
-    picked = data.results[+el.value];
-    document.getElementById("applySection").hidden = false;
-  }));
+// resume picker + drag and drop
+const drop = $("drop"), fileInput = $("resume");
+fileInput.addEventListener("change", () => { $("fileName").textContent = fileInput.files[0]?.name || "Choose a resume"; });
+["dragenter","dragover"].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.classList.add("drag"); }));
+["dragleave","drop"].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.classList.remove("drag"); }));
+drop.addEventListener("drop", ev => {
+  if (ev.dataTransfer.files.length) { fileInput.files = ev.dataTransfer.files; fileInput.dispatchEvent(new Event("change")); }
 });
 
-document.getElementById("applyBtn").addEventListener("click", async () => {
-  const st = document.getElementById("applyStatus");
+$("loadSample").addEventListener("click", async () => {
+  const res = await fetch("/samples/jobs");
+  $("postings").value = await res.text();
+  $("status").textContent = "Loaded 10 sample postings (8 from LinkedIn, 2 known scams).";
+  $("status").className = "status";
+});
+$("loadForm").addEventListener("click", async () => {
+  $("formHtml").value = await (await fetch("/samples/form")).text();
+});
+
+function bar(r) {
+  // each part's share of the final score, so the bar adds up to the score
+  const used = PARTS.filter(([k]) => r.parts[k] !== null && r.parts[k] !== undefined);
+  const total = used.reduce((a, [, , w]) => a + w, 0) || 1;
+  const segs = used.map(([k, label, w, c]) => {
+    const pts = 100 * w * r.parts[k] / total;
+    return `<span style="width:${pts.toFixed(1)}%;background:var(${c})" title="${label}: ${pts.toFixed(0)} pts"></span>`;
+  }).join("");
+  return `<div class="bar" role="img" aria-label="Score ${r.match_score} out of 100">${segs}</div>`;
+}
+
+function jobItem(r, i) {
+  const verdictTag = r.verdict === "caution" ? '<span class="verdict caution">Possible ghost job</span>'
+                   : r.verdict === "blocked" ? '<span class="verdict blocked">Likely scam</span>' : "";
+  const matched = r.matched_skills.map(s => `<span class="chip">${esc(s)}</span>`).join("");
+  const missing = r.missing_required.map(s => `<span class="chip miss" title="Missing">${esc(s)}</span>`).join("");
+  const flags = r.verdict !== "ok" && r.red_flags.length
+      ? `<ul class="flags">${r.red_flags.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : "";
+  const why = r.reasons.length ? `<details><summary>Why this score</summary><ul>${r.reasons.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>` : "";
+  const action = r.verdict === "blocked" ? ""
+      : `<div class="actions"><button type="button" class="btn quiet" data-pick="${i}">Fill in the application</button>${why}</div>`;
+  // scams show their scam risk instead of a match score
+  const left = r.verdict === "blocked"
+      ? `<div class="score" style="color:var(--bad)">!<div class="risk">${Math.round(100 * (r.fraud_prob || 0))}% scam risk</div></div>`
+      : `<div class="score">${Math.round(r.match_score)}<small>${esc(r.match_label)}</small></div>`;
+  return `<li class="job ${r.verdict}">
+    ${left}
+    <div>
+      <p class="title">${esc(r.title)}${verdictTag}</p>
+      <div class="company">${esc(r.company || "Company not listed")}${r.location ? " in " + esc(r.location) : ""}</div>
+      ${r.verdict === "blocked" ? "" : bar(r)}
+      ${flags}
+      ${(matched || missing) && r.verdict !== "blocked" ? `<div class="skills">${matched}${missing}</div>` : ""}
+      ${action}
+    </div></li>`;
+}
+
+$("matchForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const st = $("status"), btn = $("runBtn");
+  if (!fileInput.files.length) { st.textContent = "Choose a resume first."; st.className = "status err"; return; }
+  if (!$("postings").value.trim()) { st.textContent = "Add at least one posting, or press Use sample jobs."; st.className = "status err"; return; }
+  btn.disabled = true; st.className = "status"; st.textContent = "Checking postings...";
+  const fd = new FormData(); fd.append("resume", fileInput.files[0]); fd.append("postings", $("postings").value);
+  try {
+    const res = await fetch("/match", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) { st.textContent = data.error; st.className = "status err"; return; }
+    results = data.results;
+    render(data);
+    st.textContent = "";
+  } catch { st.textContent = "Could not reach the app. Is python app.py still running?"; st.className = "status err"; }
+  finally { btn.disabled = false; }
+});
+
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+
+function render(data) {
+  const shown = results.map((r, i) => [r, i]).filter(([r]) => r.verdict !== "blocked");
+  const held = results.map((r, i) => [r, i]).filter(([r]) => r.verdict === "blocked");
+  const ghosts = shown.filter(([r]) => r.verdict === "caution").length;
+  const name = data.candidate.name ? data.candidate.name.replace(/\b\w+/g, w => w[0] + w.slice(1).toLowerCase()) : "you";
+  let html = `<h2>Best matches for ${esc(name)}</h2>
+    <p class="summary">${results.length} postings checked: ${shown.length - ghosts} look safe, ${plural(ghosts, "might be a ghost job", "might be ghost jobs")}, ${plural(held.length, "held back as a likely scam", "held back as likely scams")}.</p>
+    <div class="legend">${PARTS.map(([, l, , c]) => `<span><i style="background:var(${c})"></i>${l}</span>`).join("")}</div>
+    <p class="skillnote">Green skills are on your resume. Crossed-out ones are required but missing.</p>`;
+  html += shown.length ? `<ol class="list">${shown.map(([r, i]) => jobItem(r, i)).join("")}</ol>` : `<div class="empty">No safe postings in this batch.</div>`;
+  if (held.length) html += `<div class="held"><h3>Held back</h3>
+      <p>These look like scams, so JobAI won't fill in applications for them.</p>
+      <ol class="list">${held.map(([r, i]) => jobItem(r, i)).join("")}</ol></div>`;
+  $("results").innerHTML = html;
+  document.querySelectorAll("[data-pick]").forEach(b => b.addEventListener("click", () => {
+    picked = results[+b.dataset.pick];
+    $("apply").hidden = false;
+    $("applyFor").textContent = `For ${picked.title}${picked.company ? " at " + picked.company : ""}. Nothing is submitted; you review and send it yourself.`;
+    $("applyOut").innerHTML = ""; $("applyStatus").textContent = "";
+    $("apply").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }));
+}
+
+$("applyBtn").addEventListener("click", async () => {
+  const st = $("applyStatus"), btn = $("applyBtn");
+  if (!$("formHtml").value.trim()) { st.textContent = "Paste the form HTML, or press Use sample form."; st.className = "status err"; return; }
+  btn.disabled = true; st.className = "status"; st.textContent = "Filling in the form...";
   const fd = new FormData();
-  fd.append("resume", document.getElementById("resume").files[0]);
-  fd.append("form_html", document.getElementById("formHtml").value);
+  fd.append("resume", fileInput.files[0]); fd.append("form_html", $("formHtml").value);
   fd.append("verdict", picked ? picked.verdict : "ok");
-  const res = await fetch("/prepare-application", { method: "POST", body: fd });
-  const data = await res.json();
-  if (!res.ok) { st.innerHTML = `<span class="err">${esc(data.error)}</span>`; return; }
-  const s = data.summary;
-  st.textContent = `Filled ${s.fill || 0} fields, resume to attach: ${s.upload ? "yes" : "no"}, `
-    + `${s.review || 0} for you to fill, ${s.sensitive || 0} personal/legal questions left to you.`;
-  const frame = document.getElementById("preview");
-  frame.hidden = false;
-  frame.srcdoc = data.filled_html.replace("</head>",
-    "<style>[data-jobai=filled]{background:#e8f5e9}[data-jobai=review],[data-jobai=upload]{outline:2px solid #e0a800}[data-jobai=sensitive]{outline:2px solid #c0392b}</style></head>");
+  try {
+    const res = await fetch("/prepare-application", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) { st.textContent = data.error; st.className = "status err"; return; }
+    st.textContent = "";
+    const by = a => data.plan.filter(p => p.action === a);
+    // a pasted form can't receive a file, so the resume upload is the user's job here
+    const filled = by("fill"), yours = [...by("upload"), ...by("review")], priv = by("sensitive");
+    const clean = l => String(l).replace(/\s*\*\s*$/, "");
+    const li = (p, val) => `<li>${esc(clean(p.label))}${val ? ` <span class="v">${esc(p.value)}</span>` : ""}${p.action === "upload" ? ' <span class="v">attach your resume file</span>' : ""}</li>`;
+    $("applyOut").innerHTML = `
+      <div class="groups">
+        <div class="group filled"><h3>Filled in (${filled.length})</h3><ul>${filled.map(p => li(p, true)).join("")}</ul></div>
+        <div class="group yours"><h3>For you to answer (${yours.length})</h3><ul>${yours.map(p => li(p)).join("")}</ul></div>
+        <div class="group private"><h3>Personal or legal, left to you (${priv.length})</h3><ul>${priv.map(p => li(p)).join("")}</ul></div>
+      </div>
+      <iframe id="preview" title="Filled application preview"></iframe>`;
+    $("preview").srcdoc = data.filled_html.replace("</head>",
+      "<style>[data-jobai=filled]{background:#E6F3EC!important}[data-jobai=review],[data-jobai=upload]{outline:2px solid #E0A43A}[data-jobai=sensitive]{outline:2px solid #B3261E}</style></head>");
+  } catch { st.textContent = "Could not reach the app. Is python app.py still running?"; st.className = "status err"; }
+  finally { btn.disabled = false; }
 });
 </script>
 </body>
