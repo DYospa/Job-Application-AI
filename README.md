@@ -28,6 +28,7 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 │   │   └── build_ghost_dataset.py   builds the ghost-job dataset (weak labels from activity)
 │   ├── models/
 │   │   ├── train_baseline.py        fraud models + metrics, logged to Weights & Biases
+│   │   ├── optimize_fraud.py        fraud hyperparameter + threshold search (Yannik)
 │   │   ├── train_ghost.py           ghost-job models + metrics, logged to Weights & Biases
 │   │   ├── build_match_index.py     TF-IDF vocabulary for resume/job similarity
 │   │   └── eval_matcher.py          ranking test for the match score
@@ -41,12 +42,15 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 │   ├── baseline_results.csv         fraud model metrics
 │   ├── ghost_results.csv, ghost_summary.json     ghost model metrics, CV, feature importance
 │   ├── matcher_eval.csv, matcher_eval.json       match score ranking test
+│   ├── fraud_tuning_v2/             optimize_fraud.py run on the real V2 splits
+│   ├── round4/                      optimize_fraud.py exploratory run on a V1 sample
 │   ├── figures/checkpoint1/, figures/v2/, figures/ghost/
 │   └── v1_eda/                      charts from the first pipeline
 ├── docs/
 │   ├── dataset_card.md              fraud dataset
 │   └── ghost_dataset_card.md        ghost-job dataset
-└── JobAI/                     the app: resume parser, job parser, screening, matcher,
+├── ROUND1-6_CHANGES.md        Yannik's notes on his six rounds of JobAI changes
+└── JobAI/                     the app: resume parser, job parser, screening, two matchers,
                                autofill, browser agent, Flask app (see JobAI/README.md)
 ```
 
@@ -106,6 +110,13 @@ Scores below are on the real labeled test postings.
 | Same model trained with synthetic data | 0.89 | 0.50 | 0.64 | 0.81 |
 
 Details: `reports/baseline_results.csv`, `reports/eda_v2.pdf`.
+
+Tuning check (`src/models/optimize_fraud.py` on the V2 splits, `reports/fraud_tuning_v2/`):
+six settings of C and n-gram range picked on validation. The best one (C=3, 1-3 grams) was a
+little better on validation (PR-AUC 0.788 vs 0.779) but a little worse on test (F1 0.76 vs
+0.78, PR-AUC 0.820 vs 0.823), so we kept the original model. A cutoff tuned for 85% recall on
+validation catches 93% of test scams but with precision 0.22 (317 false alarms in 2,898
+postings), too noisy for a default.
 
 ### 2. Ghost-job filter
 
@@ -168,6 +179,11 @@ credit for meeting the years asked even on unrelated jobs. Fixing both took prec
 0.66 to 0.89. The full score ranks about as well as text similarity alone but also says why:
 missing skills, years and degree.
 
+There is also a strict matcher from PR #4 (`JobAI/ai/job_matcher.py`, endpoint `/match-job`)
+for a careful check of one job: requirements are typed in, only the resume's Skills list
+counts, and years/degree only count if the user confirms them. Both matchers return
+`requires_review` and `evidence_coverage`. See `JobAI/README.md` for when to use which.
+
 Job parser coverage on 3,000 LinkedIn postings: 82% have 3+ skills found, 38% state a years
 requirement.
 
@@ -179,13 +195,21 @@ letter, LinkedIn not on the resume, "how did you hear", an open question) and re
 sensitive ones (salary, sponsorship, gender, veteran status). It works on static HTML and on
 live pages through Playwright, and never clicks submit.
 
+### 5. Resume parser
+
+Main fix from PR #4 (Yannik): finds the gap between columns from text blocks, so two-column
+and sidebar resumes come out in reading order, and knows more headings ("Work History",
+"Core Competencies", ...). On Doron's two-column resume the earlier parser found no skills, no
+jobs, the wrong school and 26 junk projects. The combined parser gets all 3 jobs with dates,
+3 projects, 3 certifications and the right education.
+
 ## Progress
 
 | Checkpoint | Done |
 |---|---|
 | 1 | Project plan, tool setup, EDA on LinkedIn + Techmap (`notebooks/01_eda_checkpoint1.ipynb`) |
 | 2 | ML-ready fraud dataset, EDA PDF + dataset card, baseline model with W&B tracking |
-| 3 | Ghost-job dataset + model, job parser, skill vocabulary, match score + ranking test, autofill + browser agent, end-to-end pipeline, Flask app, tests |
+| 3 | Ghost-job dataset + model, job parser, skill vocabulary, match score + ranking test, autofill + browser agent, end-to-end pipeline, Flask app (PR #5); resume parser rewrite, strict matcher + `/match-job`, API hardening, fraud tuning (PR #4); combined, 96 tests passing |
 
 ## Team workflow
 
@@ -194,4 +218,6 @@ live pages through Playwright, and never clicks submit.
 - Write Google-style docstrings for every function.
 
 ## Round 6 integration
-See [ROUND6_CHANGES.md](ROUND6_CHANGES.md) for API usage, verification and GitHub handoff.
+See [ROUND6_CHANGES.md](ROUND6_CHANGES.md) for Yannik's API notes. Since then, PR #4 and PR #5
+were combined: the V2 fraud check he asked for was run (results above), and the API tests
+run with Flask installed.

@@ -50,3 +50,12 @@ def test_fill_html_writes_values_and_never_submits():
     assert 'value="Jordan"' in out
     assert 'data-jobai="sensitive"' in out
     assert "<form" in out and "submit" in out  # form kept as-is; nothing posted
+
+
+def test_major_from_degree_formats():
+    from ai.autofill import applicant_data
+    from ai.candidate_profile import CandidateProfile
+    major = lambda d: applicant_data(CandidateProfile(education={"degree": d}))["major"]
+    assert major("Bachelor of Science: Data Science") == "Data Science"
+    assert major("B.S. in Data Science") == "Data Science"
+    assert major("Bachelor of Science") == ""

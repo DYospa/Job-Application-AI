@@ -9,14 +9,16 @@ It never submits an application.
 ```
 resume (.pdf/.txt)
   -> ai/resume_parser.py      text + sections (name, email, skills, education, experience)
-  -> ai/candidate_profile.py  CandidateProfile
+                              handles one/two-column and sidebar layouts (Yannik)
+  -> ai/candidate_profile.py  CandidateProfile, skill names normalized (ai/skill_normalizer.py)
   -> ai/autofill.py           applicant_data(): values forms ask for (first name, school, ...)
 
 each posting (dict or text)
   -> ai/job_parser.py         required / preferred skills, min years, min degree
   -> ai/screening.py          fraud model + ghost model + plain-English red flags
                               verdict: ok | caution (ghost risk) | blocked (likely fraud)
-  -> ai/matcher.py            0-100 match score with reasons and missing skills
+  -> ai/matcher.py            0-100 match score with reasons, missing skills, review flag
+  (or ai/job_matcher.py)      strict matcher for typed-in requirements (Yannik, /match-job)
 
 chosen posting + application form
   -> ai/autofill.py           fill plan: fill / upload / review / sensitive / skip
@@ -65,8 +67,23 @@ python app.py        # then open http://127.0.0.1:5000
 Upload a resume, paste postings (separate them with a line of `---`, or paste a JSON list),
 pick one, paste the application form HTML and press "Fill form for review".
 
-API endpoints: `POST /upload-resume`, `POST /screen-job`, `POST /match`,
-`POST /prepare-application` (see docstrings in `app.py`).
+API endpoints: `POST /upload-resume`, `POST /screen-job`, `POST /match`, `POST /match-job`,
+`POST /prepare-application` (see docstrings in `app.py`). Run locally only: there is no login
+and uploaded resumes contain personal data.
+
+## Two matchers, on purpose
+
+| | `ai/matcher.py` (`/match`, pipeline) | `ai/job_matcher.py` (`/match-job`) |
+|---|---|---|
+| Job input | raw posting text, parsed automatically | structured requirements typed in |
+| Skills on the resume | found anywhere in the resume text | only the Skills list counts |
+| Years / degree | estimated from job dates and degree text | only if the user confirms them |
+| Unknown evidence | part is dropped from the score | earns 0 points |
+| Best for | ranking many postings | a careful check of one job |
+
+Both return a score, missing required skills, `requires_review` and `evidence_coverage`.
+`ai.job_parser.to_requirements()` turns a parsed posting into the strict matcher's input, so
+one posting can be scored both ways.
 
 ## Tests
 
@@ -93,12 +110,14 @@ a sample application form.
 
 ## Known limitations
 
-- Resume section detection needs clear headings ("Skills", "Education", "Experience", ...).
+- Resume section detection needs clear headings ("Skills", "Education", "Experience", "Work
+  History", "Core Competencies", ...).
   The matcher reads skills and dates from the whole resume text, so it still works when
   sections are missed, but autofill values like current title come from the parsed sections.
 - Only the first education entry is used.
-- Years of experience come from date ranges on the resume ("Jan 2020 - Present"), so
-  internships count the same as full-time jobs.
+- Years of experience come from the parsed jobs' date ranges ("Jan 2020 - Present",
+  "05/2024 - 08/2026"), so internships count the same as full-time jobs. If no job dates are
+  parsed, every date range on the resume is used, which can include school dates.
 - The skill vocabulary is about 150 skills (360+ aliases), grouped like O*NET's categories. If
   O*NET's `Technology Skills.txt` is put in `data/raw/onet/`, its hot technologies are added.
 - Live-page filling works on standard HTML forms. Sites that build forms from custom widgets

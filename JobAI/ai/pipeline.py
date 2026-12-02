@@ -74,7 +74,8 @@ def evaluate_posting(candidate, posting):
             "ghost_prob": scr.ghost_prob, "red_flags": scr.red_flags,
             "matched_skills": m.matched_skills, "missing_required": m.missing_required,
             "missing_preferred": m.missing_preferred, "reasons": m.reasons,
-            "parts": m.parts, "required_skills": job.required_skills,
+            "parts": m.parts, "requires_review": m.requires_review,
+            "evidence_coverage": m.evidence_coverage, "required_skills": job.required_skills,
             "min_years": job.min_years, "education_level": job.education_level,
             "notes": scr.notes}
 

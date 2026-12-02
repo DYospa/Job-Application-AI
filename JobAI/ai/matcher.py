@@ -45,12 +45,12 @@ MODEL_PATH = Path(__file__).resolve().parents[2] / "models" / "match_tfidf.jobli
 
 MONTHS = {m: i + 1 for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+_MON = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+"
+# "Jan 2020 - Present", "2019 - 2021", "05/2024 - 08/2026", "08/2025 - Current"
 DATE_RANGE_RE = re.compile(
-    r"(?:(?P<m1>jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+)?"
-    r"(?P<y1>(?:19|20)\d{2})\s*(?:-|–|—|to)\s*"
+    r"(?:(?P<m1>" + _MON + r")|(?P<n1>\d{1,2})/)?(?P<y1>(?:19|20)\d{2})\s*(?:-|–|—|to)\s*"
     r"(?:(?P<present>present|current|now|today)|"
-    r"(?:(?P<m2>jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+)?"
-    r"(?P<y2>(?:19|20)\d{2}))", re.I)
+    r"(?:(?P<m2>" + _MON + r")|(?P<n2>\d{1,2})/)?(?P<y2>(?:19|20)\d{2}))", re.I)
 
 
 @dataclass
@@ -62,6 +62,10 @@ class MatchResult:
     missing_preferred: list = field(default_factory=list)
     candidate_years: float = 0.0
     reasons: list = field(default_factory=list)
+    # from Yannik's matcher: flag anything the user should look at before applying,
+    # and how much of the full weight the posting gave us something to check
+    requires_review: bool = False
+    evidence_coverage: float = 0.0
 
     def to_dict(self):
         return asdict(self)
@@ -87,11 +91,14 @@ def estimate_years(text, today=None):
     today = today or date.today()
     spans = []
     for m in DATE_RANGE_RE.finditer(text or ""):
-        start = int(m["y1"]) * 12 + _month(m["m1"], 1)
+        m1 = int(m["n1"]) if m["n1"] and 1 <= int(m["n1"]) <= 12 else _month(m["m1"], 1)
+        start = int(m["y1"]) * 12 + m1
         if m["present"]:
             end = today.year * 12 + today.month
         else:
-            end = int(m["y2"]) * 12 + _month(m["m2"], 12 if not m["m2"] else 1)
+            m2 = int(m["n2"]) if m["n2"] and 1 <= int(m["n2"]) <= 12 else \
+                _month(m["m2"], 12 if not m["m2"] else 1)
+            end = int(m["y2"]) * 12 + m2
         if 0 < end - start <= 45 * 12:
             spans.append((start, end))
     if not spans:
@@ -106,6 +113,19 @@ def estimate_years(text, today=None):
             cur_s, cur_e = s, e
     total += cur_e - cur_s
     return round(total / 12, 1)
+
+
+def candidate_years(profile, resume_text=""):
+    """Years of experience, from the parsed jobs' dates when available.
+
+    Using only the Experience section's dates keeps school dates
+    ("08/2022 - 05/2026" under Education) from counting as work. Falls back to
+    every date range in the resume when no job dates were parsed.
+    """
+    job_dates = " \n".join(str(e.get("dates", "")) for e in
+                           (getattr(profile, "experience", []) or []) if isinstance(e, dict))
+    years = estimate_years(job_dates) if job_dates.strip() else 0.0
+    return years or estimate_years(resume_text)
 
 
 def education_level(text, education=None):
@@ -191,7 +211,7 @@ def match(profile, job, resume_text=""):
     sim = text_similarity(resume_text, job_text)
     parts["text_similarity"] = min(1.0, sim / SIM_FULL_CREDIT)
 
-    years = estimate_years(resume_text)
+    years = candidate_years(profile, resume_text)
     if job.min_years > 0:
         parts["experience"] = min(1.0, years / job.min_years)
     else:
@@ -204,6 +224,9 @@ def match(profile, job, resume_text=""):
         parts["education"] = 1.0 if have >= need else (0.5 if have == need - 1 else 0.0)
     else:
         parts["education"] = None
+
+    below = {k for k in ("experience", "education")
+             if parts[k] is not None and parts[k] < 1.0}
 
     # years and degree only show fit when the job is in the candidate's field:
     # 6 years as a nurse should not count toward a contracts job, so these two
@@ -235,11 +258,14 @@ def match(profile, job, resume_text=""):
         reasons.append(f"Education ({cand_edu.replace('_', ' ')}) {ok} the "
                        f"{job.education_level.replace('_', ' ')} asked")
 
+    coverage = round(100 * total_w / sum(WEIGHTS.values()), 1)
     return MatchResult(score=round(score, 1),
                        parts={k: (round(v, 3) if v is not None else None)
                               for k, v in parts.items()},
                        matched_skills=matched, missing_required=missing_req,
-                       missing_preferred=missing_pref, candidate_years=years, reasons=reasons)
+                       missing_preferred=missing_pref, candidate_years=years, reasons=reasons,
+                       requires_review=bool(missing_req or below),
+                       evidence_coverage=coverage)
 
 
 def rank_jobs(profile, jobs, resume_text=""):
