@@ -1,8 +1,7 @@
 Flask
 Flask-SQLAlchemy
 SQLAlchemy
-pymupdf
-pypdf
+PyMuPDF
 python-dotenv
 pytest
 pandas>=2.0

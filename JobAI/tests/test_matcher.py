@@ -46,3 +46,43 @@ def test_rank_jobs_orders_by_score():
             parse_job("Staff Accountant\nGAAP, reconciliations, Excel, QuickBooks")]
     ranked = rank_jobs(profile, jobs, text)
     assert ranked[0][0].title == "Staff Accountant"
+
+
+def test_years_from_mm_yyyy_and_job_dates_only():
+    assert estimate_years("05/2024 - 08/2026") == 2.2
+    from ai.candidate_profile import CandidateProfile
+    from ai.matcher import candidate_years
+    prof = CandidateProfile(experience=[{"title": "Analyst", "company": "X",
+                                         "dates": "05/2024 - 08/2026"}])
+    # school dates elsewhere in the text are ignored when job dates exist
+    assert candidate_years(prof, "Education 08/2018 - 05/2022\n05/2024 - 08/2026") == 2.2
+
+
+def test_requires_review_and_coverage():
+    profile, text = _cand("data_scientist")
+    ok = match(profile, parse_job("Data Analyst\nSQL, Python, Tableau. 1+ years of experience."),
+               text)
+    gap = match(profile, parse_job("Data Engineer\nKafka, Airflow, Snowflake, SQL."), text)
+    assert not ok.requires_review and gap.requires_review
+    assert 0 < gap.evidence_coverage <= 100
+
+
+def test_bridge_to_strict_matcher():
+    from ai.job_matcher import match_job
+    from ai.job_parser import to_requirements
+    profile, _ = _cand("data_scientist")
+    req = to_requirements(parse_job("Analytics Role\nRequirements: SQL, Python. "
+                                    "Bachelor's degree. 2+ years of experience."))
+    assert req.degree == "bachelor" and req.minimum_years == 2
+    out = match_job(profile, req, verified_years=2.7, degree_completed=True)
+    assert out["score"] > 50 and not out["required_skill_gaps"]
+
+
+def test_strict_matcher_only_trusts_listed_skills():
+    """Yannik's matcher never infers skills: 'Data Analyst' in a job title requires
+    'Data Analysis', and only the resume's Skills list counts as evidence."""
+    from ai.job_matcher import match_job
+    from ai.job_parser import to_requirements
+    profile, _ = _cand("data_scientist")
+    out = match_job(profile, to_requirements(parse_job("Data Analyst\nSQL, Python")))
+    assert "Data Analysis" in out["required_skill_gaps"] and out["requires_review"]

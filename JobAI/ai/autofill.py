@@ -22,7 +22,7 @@ import difflib
 import re
 from dataclasses import asdict, dataclass
 
-from ai.matcher import education_level, estimate_years
+from ai.matcher import candidate_years, education_level
 from ai.skills import normalize_skill_list, extract_skills
 
 # fields we never fill automatically, checked before anything else
@@ -124,11 +124,17 @@ def applicant_data(profile, resume_text="", resume_path=""):
     loc = LOCATION_RE.search(head) or LOCATION_RE.search(text)
     degree = str(edu.get("degree", "") or "")
     major = ""
-    m = re.search(r"\b(?:in|of)\s+([A-Z][\w &/-]+?)(?:,|\(|$| from)", degree)
-    if m:
-        major = m.group(1).strip()
+    # "B.S. in Data Science", "Bachelor of Science: Data Science", "BBA, Accounting"
+    for pat in (r":\s*([A-Z][\w &/-]+?)\s*(?:,|\(|$| from)",
+                r"\bin\s+([A-Z][\w &/-]+?)\s*(?:,|\(|$| from)",
+                r"\bof\s+(?!Science\b|Arts\b|Business Administration\b)"
+                r"([A-Z][\w &/-]+?)\s*(?:,|\(|$| from)"):
+        m = re.search(pat, degree)
+        if m:
+            major = m.group(1).strip()
+            break
     skills = normalize_skill_list(profile.skills) or extract_skills(text)
-    years = estimate_years(text)
+    years = candidate_years(profile, text)
     return {
         "full_name": name, "first_name": parts[0] if parts else "",
         "last_name": parts[-1] if len(parts) > 1 else "", "preferred_name": "",

@@ -138,3 +138,18 @@ def parse_job(posting):
         education_level=extract_education_level(full),
         extra={k: v for k, v in posting.items() if k not in known},
     )
+
+
+def to_requirements(job):
+    """Turn a parsed JobPosting into Yannik's JobRequirements (ai/job_matcher.py).
+
+    Lets the strict matcher (/match-job) score a raw posting: skills, years and
+    degree level come from this parser instead of being typed in by hand.
+    """
+    from ai.job_matcher import JobRequirements
+    degree = {"associate": "associate", "bachelor": "bachelor", "master": "master",
+              "phd": "doctorate"}.get(job.education_level)
+    return JobRequirements(required_skills=list(job.required_skills),
+                           preferred_skills=list(job.preferred_skills),
+                           minimum_years=job.min_years or None, degree=degree,
+                           description=job.title + " " + job.description)
