@@ -120,7 +120,7 @@ def test_extract_resume_text_from_real_pdf():
     assert "Python" in profile["skills"]
 
 
-@pytest.mark.parametrize("pdf", ["sample_resume.pdf", "DoronResume.pdf"])
+@pytest.mark.parametrize("pdf", ["sample_resume.pdf", "two_column_resume.pdf"])
 def test_real_pdfs_parse_without_error(pdf):
     """Regression: extract_page_text called has_two_columns before it existed."""
     path = os.path.join(os.path.dirname(__file__), "..", pdf)
@@ -165,7 +165,7 @@ def test_bullet_is_not_job_header():
 
 def test_complex_resume_regression():
     from pathlib import Path
-    path = Path(__file__).resolve().parents[1] / 'DoronResume.pdf'
+    path = Path(__file__).resolve().parents[1] / 'two_column_resume.pdf'
     profile = parse_resume(path)
     assert {'Python', 'SQL', 'Tableau', 'GitHub'} <= set(profile['skills'])
     assert [j['company'] for j in profile['experience']] == ['State Farm', 'Puttshack', 'Sons of Pitches FC']

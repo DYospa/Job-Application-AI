@@ -15,7 +15,7 @@ def threshold_for_recall(y, p, floor=.85):
     return float(thresholds[valid[np.argmax(precision[valid])]])
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--data',type=Path,default=Path('data/processed/v2')); ap.add_argument('--archive',type=Path); ap.add_argument('--out',type=Path,default=Path('reports/round4')); args=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--data',type=Path,default=Path('data/processed/v2')); ap.add_argument('--archive',type=Path); ap.add_argument('--out',type=Path,default=Path('reports/fraud_tuning_v1_sample')); args=ap.parse_args()
     if args.archive:
         with zipfile.ZipFile(args.archive) as z: d=pd.read_csv(z.open('balanced_all.csv'),low_memory=False)
         d=d[d.source=='ds1_srisai'].rename(columns={'company':'company_text','salary':'salary_raw'}).copy()

@@ -1,4 +1,4 @@
-# v1 pipeline (Doron)
+# v1 pipeline
 
 First version of the merged fraud dataset. Kept for reference; replaced by `src/data/build_dataset.py`.
 
