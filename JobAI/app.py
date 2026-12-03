@@ -8,6 +8,7 @@ API:
     POST /upload-resume        resume PDF -> parsed profile saved to the database
     POST /screen-job           posting JSON -> fraud + ghost screening
     POST /match                resume file + raw postings -> screened, ranked results
+    POST /fetch-job            job link -> posting fields (title, company, description, ...)
     POST /match-job            profile JSON + structured job requirements -> strict match
                                (only confirmed evidence earns points; see ai/job_matcher.py)
     POST /prepare-application  resume file + form HTML -> fill plan + filled form
@@ -23,9 +24,11 @@ from uuid import uuid4
 import pymupdf as fitz
 from flask import Flask, jsonify, render_template, request
 
+from ai.autofill import personalize_form
 from ai.candidate_profile import build_candidate_profile
+from ai.job_fetch import FetchError, fetch_job
 from ai.match_request import evaluate_payload
-from ai.pipeline import load_candidate, prepare_application, run
+from ai.pipeline import load_candidate, parse_postings_text, prepare_application, run
 from ai.resume_parser import parse_resume
 from ai.screening import screen
 from config import Config
@@ -75,21 +78,6 @@ def _load_candidate_or_error(path):
         raise ValueError("Unreadable PDF or no extractable text. Use a text-based PDF.")
 
 
-def _postings_from_text(text):
-    """Accept a JSON list/object of postings, or plain postings separated by lines of ---."""
-    text = (text or "").strip()
-    if not text:
-        return []
-    if text[0] in "[{":
-        data = json.loads(text)
-        data = data if isinstance(data, list) else [data]
-        if not all(isinstance(d, dict) for d in data):
-            raise ValueError("Each posting must be a JSON object.")
-        return data
-    return [{"title": block.strip().splitlines()[0], "description": block.strip()}
-            for block in text.split("\n---") if block.strip()]
-
-
 @app.route("/")
 def index():
     return render_template("index.html")
@@ -107,9 +95,14 @@ def sample_jobs():
 
 @app.route("/samples/form")
 def sample_form():
-    """Sample application form for demos (returned as text, not rendered)."""
+    """Sample application form for demos, with the picked job's title and company.
+
+    Query: ?title=...&company=... (returned as text, not rendered).
+    """
     with open(os.path.join(FIXTURES, "sample_application_form.html"), encoding="utf-8") as fh:
-        return app.response_class(fh.read(), mimetype="text/plain")
+        html = personalize_form(fh.read(), request.args.get("title", "")[:200],
+                                request.args.get("company", "")[:200])
+    return app.response_class(html, mimetype="text/plain")
 
 
 @app.route("/health")
@@ -159,12 +152,15 @@ def screen_job():
 def match_jobs():
     """Screen and rank raw postings for an uploaded resume.
 
-    Form fields: resume (file), postings (JSON list, or text blocks split by ---).
+    Form fields: resume (file); postings (JSON list) and/or postings_text (pasted
+    postings split by lines of ---, with optional "Company:", "Salary:" lines).
     """
     if "resume" not in request.files:
         return jsonify({"error": "Send the resume as form field 'resume'."}), 400
+    # jobs added with the form fields come as a JSON list; pasted text is parsed too
     try:
-        postings = _postings_from_text(request.form.get("postings"))
+        postings = parse_postings_text(request.form.get("postings")) \
+            + parse_postings_text(request.form.get("postings_text"))
     except (ValueError, json.JSONDecodeError) as exc:
         return jsonify({"error": f"Could not read the postings: {exc}"}), 400
     if not postings:
@@ -187,6 +183,23 @@ def match_job_endpoint():
         return jsonify(evaluate_payload(request.get_json(silent=True)))
     except (ValueError, TypeError, OverflowError) as exc:
         return jsonify({"error": str(exc)}), 400
+
+
+@app.route("/fetch-job", methods=["POST"])
+def fetch_job_endpoint():
+    """Read a job posting from its link. JSON body: {"url": "..."}.
+
+    Returns the posting fields for the user to check before adding the job.
+    """
+    if not request.is_json:
+        return jsonify({"error": "Expected application/json"}), 415
+    url = (request.get_json(silent=True) or {}).get("url", "")
+    if not isinstance(url, str) or len(url) > 2000:
+        return jsonify({"error": "Send a job link as 'url'."}), 400
+    try:
+        return jsonify(fetch_job(url))
+    except FetchError as exc:
+        return jsonify({"error": str(exc)}), 422
 
 
 @app.route("/prepare-application", methods=["POST"])

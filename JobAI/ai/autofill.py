@@ -352,6 +352,16 @@ def fill_html(html, plan):
     return str(soup)
 
 
+def personalize_form(html, title="", company=""):
+    """Put a job's title and company into the sample form's {{job_title}} / {{company}} slots.
+
+    Only the demo form has these slots; a real application page is returned unchanged.
+    """
+    from html import escape
+    return (html.replace("{{job_title}}", escape(title or "Job application"))
+                .replace("{{company}}", escape(company or "Company not listed")))
+
+
 def plan_summary(plan):
     """Counts of each action, for display."""
     out = {}

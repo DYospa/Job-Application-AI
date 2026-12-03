@@ -86,3 +86,11 @@ def test_strict_matcher_only_trusts_listed_skills():
     profile, _ = _cand("data_scientist")
     out = match_job(profile, to_requirements(parse_job("Data Analyst\nSQL, Python")))
     assert "Data Analysis" in out["required_skill_gaps"] and out["requires_review"]
+
+
+def test_display_score_is_bounded_and_keeps_order():
+    from ai.matcher import display_score, label
+    raws = [0, 1, 5, 10, 26, 45, 55, 67, 100]
+    shown = [display_score(r) for r in raws]
+    assert shown == sorted(shown) and shown[0] == 0 and shown[-1] <= 100
+    assert 84 <= display_score(45) <= 90 and label(display_score(55)) == "strong match"

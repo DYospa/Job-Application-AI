@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8"><title>Apply: Data Analyst at Acme Corp</title>
+<html><head><meta charset="utf-8"><title>Apply: {{job_title}} at {{company}}</title>
 <style>body{font-family:system-ui,sans-serif;max-width:640px;margin:2rem auto}label{display:block;margin-top:.8rem}input,select,textarea{width:100%;padding:.4rem}input[type=radio]{width:auto}fieldset label{display:inline;margin:0 1rem 0 .3rem}[data-jobai=filled]{background:#eef8ee}[data-jobai=review]{outline:2px solid #e0a800}[data-jobai=sensitive]{outline:2px solid #c0392b}</style>
 </head><body>
-<h1>Data Analyst, Acme Corp</h1>
+<h1>{{job_title}}, {{company}}</h1>
 <form id="application" action="/submit" method="post">
   <input type="hidden" name="job_id" value="4417">
   <label for="first_name">First Name *</label><input id="first_name" name="job_application[first_name]" required>

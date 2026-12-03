@@ -11,6 +11,7 @@ postings stay in the list with a caution label so the user can decide.
 """
 
 import json
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -70,6 +71,7 @@ def evaluate_posting(candidate, posting):
     m = match(candidate.profile, job, candidate.resume_text)
     return {"title": job.title, "company": job.company, "location": job.location,
             "url": job.url, "verdict": scr.verdict, "match_score": m.score,
+            "raw_score": m.raw_score,
             "match_label": label(m.score), "fraud_prob": scr.fraud_prob,
             "ghost_prob": scr.ghost_prob, "red_flags": scr.red_flags,
             "matched_skills": m.matched_skills, "missing_required": m.missing_required,
@@ -119,6 +121,54 @@ def prepare_application(candidate, form_html, result=None):
     plan = build_fill_plan(fields, candidate.data)
     return {"plan": [p.to_dict() for p in plan], "summary": plan_summary(plan),
             "filled_html": fill_html(form_html, plan)}
+
+
+LABELS = {"title": "title", "job title": "title", "position": "title", "role": "title",
+          "company": "company", "employer": "company", "company name": "company",
+          "location": "location", "salary": "salary", "pay": "salary", "pay range": "salary",
+          "compensation": "salary", "type": "employment_type", "job type": "employment_type",
+          "employment type": "employment_type", "url": "url", "link": "url"}
+LABEL_RE = re.compile(r"^\s*(" + "|".join(sorted(LABELS, key=len, reverse=True))
+                      + r")\s*:\s*(.*\S)?\s*$", re.I)
+
+
+def parse_posting_text(block):
+    """Turn one pasted posting into a posting dict.
+
+    Labeled lines at the top ("Company: Liberty Mutual", "Salary: $80,000",
+    "Location: Boston, MA") fill those fields. The first unlabeled line is the
+    title (unless a "Title:" line gave one) and the rest is the description.
+    """
+    posting, lines = {}, block.strip().splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        m = LABEL_RE.match(line)
+        if m:
+            posting.setdefault(LABELS[m.group(1).lower()], (m.group(2) or "").strip())
+        elif line.strip() and "title" not in posting:
+            posting["title"] = line.strip()
+        elif line.strip():
+            break  # first line of the description
+        i += 1
+    posting["description"] = "\n".join(lines[i:]).strip() or block.strip()
+    posting.setdefault("title", "")
+    return posting
+
+
+def parse_postings_text(text):
+    """Read the postings box: a JSON list/object, or plain postings split by lines of ---."""
+    text = (text or "").strip()
+    if not text:
+        return []
+    if text[0] in "[{":
+        data = json.loads(text)
+        data = data if isinstance(data, list) else [data]
+        if not all(isinstance(d, dict) for d in data):
+            raise ValueError("Each posting must be a JSON object.")
+        return data
+    blocks = re.split(r"^\s*-{3,}\s*$", text, flags=re.M)
+    return [parse_posting_text(b) for b in blocks if b.strip()]
 
 
 def save_report(results, path):

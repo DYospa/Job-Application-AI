@@ -1,6 +1,8 @@
 """Resume-to-job match score.
 
-Scores how well a candidate fits a posting on a 0-100 scale from five parts:
+Scores how well a candidate fits a posting on a 0-100 scale. A raw score is
+built from five parts, then calibrated (``display_score``) so a realistic best
+fit shows around 85-95. Calibration never changes the order of jobs.
 
     part              weight  what it measures
     required skills    0.40   share of the posting's required skills the resume has
@@ -26,6 +28,7 @@ The TF-IDF vocabulary/IDF comes from LinkedIn postings
 file is missing, a vectorizer is fit on the resume + posting pair instead.
 """
 
+import math
 import re
 from dataclasses import asdict, dataclass, field
 from datetime import date
@@ -55,7 +58,7 @@ DATE_RANGE_RE = re.compile(
 
 @dataclass
 class MatchResult:
-    score: float
+    score: float          # 0-100 shown to users (calibrated, see display_score)
     parts: dict
     matched_skills: list = field(default_factory=list)
     missing_required: list = field(default_factory=list)
@@ -66,6 +69,7 @@ class MatchResult:
     # and how much of the full weight the posting gave us something to check
     requires_review: bool = False
     evidence_coverage: float = 0.0
+    raw_score: float = 0.0  # weighted sum before calibration
 
     def to_dict(self):
         return asdict(self)
@@ -259,7 +263,7 @@ def match(profile, job, resume_text=""):
                        f"{job.education_level.replace('_', ' ')} asked")
 
     coverage = round(100 * total_w / sum(WEIGHTS.values()), 1)
-    return MatchResult(score=round(score, 1),
+    return MatchResult(score=display_score(score), raw_score=round(score, 1),
                        parts={k: (round(v, 3) if v is not None else None)
                               for k, v in parts.items()},
                        matched_skills=matched, missing_required=missing_req,
@@ -274,15 +278,28 @@ def rank_jobs(profile, jobs, resume_text=""):
     return sorted(scored, key=lambda pair: -pair[1].score)
 
 
+# Calibration: raw weighted scores rarely pass ~65 because skill shares are
+# shrunk. On the 3,000-posting ranking test the best fits for each test resume
+# had raw scores of 45-55, the median job in the resume's own field about 26,
+# and 90% of unrelated jobs under 10. This curve maps raw 45/55/67 to 85/90/94,
+# never passes 100 and keeps the order of every job the same.
+CALIBRATION_K = 24.0
+
+
+def display_score(raw):
+    """Map a raw weighted score (0-100) to the 0-100 score users see."""
+    return round(100 * (1 - math.exp(-max(raw, 0.0) / CALIBRATION_K)), 1)
+
+
 def label(score):
     """Plain label for a 0-100 score."""
-    # cut points set from the score spread on the eval pool: skill shares are
-    # shrunk (matched / (listed + 3)), so even a perfect fit rarely tops ~80
-    if score >= 50:
+    # on the ranking test: unrelated jobs were 90% weak and 0% strong; jobs in
+    # the resume's own field were 71% good or strong
+    if score >= 75:
         return "strong match"
-    if score >= 35:
+    if score >= 55:
         return "good match"
-    if score >= 20:
+    if score >= 35:
         return "partial match"
     return "weak match"
 
