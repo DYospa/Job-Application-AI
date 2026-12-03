@@ -13,6 +13,9 @@ Examples:
     # fill a live application page in a browser (never submits)
     python run_pipeline.py --resume my_resume.pdf --jobs jobs.json --apply-url https://...
 
+    # check a job straight from its link
+    python run_pipeline.py --resume my_resume.pdf --url "https://boards.greenhouse.io/..."
+
 --jobs takes .json (list of posting dicts) or .csv (LinkedIn postings.csv or any
 CSV with title + description columns).
 """
@@ -25,6 +28,8 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ai.autofill import personalize_form  # noqa: E402
+from ai.job_fetch import FetchError, fetch_job  # noqa: E402
 from ai.pipeline import prepare_application, run, save_report  # noqa: E402
 
 LINKEDIN_COLS = {"company_name": "company", "formatted_work_type": "employment_type",
@@ -49,7 +54,9 @@ def load_jobs(path, sample=None, seed=42):
 def main():
     ap = argparse.ArgumentParser(description="Screen, rank and prepare job applications.")
     ap.add_argument("--resume", required=True, help="resume .pdf or .txt")
-    ap.add_argument("--jobs", required=True, help="postings .json or .csv")
+    ap.add_argument("--jobs", help="postings .json or .csv")
+    ap.add_argument("--url", action="append", default=[],
+                    help="job posting link (repeat --url for several)")
     ap.add_argument("--sample", type=int, help="random sample of postings from a big CSV")
     ap.add_argument("--top", type=int, default=10, help="rows to print")
     ap.add_argument("--out", default="output/report.json")
@@ -58,7 +65,18 @@ def main():
     ap.add_argument("--show-browser", action="store_true", help="open a visible browser window")
     args = ap.parse_args()
 
-    jobs = load_jobs(args.jobs, args.sample)
+    if not args.jobs and not args.url:
+        ap.error("give --jobs and/or --url")
+    jobs = load_jobs(args.jobs, args.sample) if args.jobs else []
+    for link in args.url:
+        try:
+            job = fetch_job(link)
+            print(f"Read {job['title'] or link} ({job['source']})")
+            jobs.append(job)
+        except FetchError as exc:
+            print(f"Skipped {link}: {exc}")
+    if not jobs:
+        sys.exit("No postings to check.")
     cand, results = run(args.resume, jobs)
     save_report(results, args.out)
 
@@ -84,7 +102,8 @@ def main():
 
     best = next((r for r in results if r["verdict"] == "ok"), None)
     if args.form and best:
-        app = prepare_application(cand, Path(args.form).read_text(), best)
+        form = personalize_form(Path(args.form).read_text(), best["title"], best["company"])
+        app = prepare_application(cand, form, best)
         out_html = Path(args.out).with_name("filled_application.html")
         out_html.write_text(app["filled_html"])
         print(f"\nApplication prepared for: {best['title']} ({best['company']})")

@@ -51,8 +51,30 @@
   .btn:disabled { opacity: .55; cursor: progress; }
   .btn.quiet { background: transparent; color: var(--blue); padding: 6px 2px; font-weight: 500; }
   .btn.quiet:hover { text-decoration: underline; }
+  .linkrow { display: block; font-size: .88rem; font-weight: 600; margin-bottom: 4px; }
+  .row.link { flex-wrap: nowrap; }
+  .row.link input { flex: 1; min-width: 0; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; color: var(--ink); }
+  #fetchNote { margin: 6px 0 14px; }
+  .fields label { display: block; font-size: .88rem; font-weight: 600; margin-bottom: 10px; }
+  .fields input, .fields textarea { display: block; width: 100%; margin-top: 4px; font-weight: 400; }
+  .fields input { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; color: var(--ink); }
+  .fields textarea { min-height: 120px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .opt { font-weight: 400; color: var(--muted); font-size: .8rem; }
+  .btn.ghost { background: var(--blue-soft); color: var(--blue); }
+  .queue { list-style: none; margin: 12px 0 0; padding: 0; }
+  .queue:empty { display: none; }
+  .queue li { display: flex; justify-content: space-between; gap: 10px; align-items: baseline;
+              padding: 7px 0; border-top: 1px solid var(--line); font-size: .9rem; }
+  .queue li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .queue .co { color: var(--muted); }
+  .queue button { border: 0; background: none; color: var(--muted); cursor: pointer; font-size: .85rem; padding: 0; }
+  .queue button:hover { color: var(--bad); }
+  .bulk { margin-top: 14px; font-size: .9rem; }
+  .bulk summary { cursor: pointer; color: var(--blue); }
+  .bulk textarea { margin-top: 8px; min-height: 130px; }
   .status { margin-top: 12px; font-size: .9rem; color: var(--muted); min-height: 1.4em; }
-  .status.err { color: var(--bad); }
+  .status.err, .hint.err { color: var(--bad); }
 
   /* results */
   .results h2 { font-size: 1.15rem; margin: 0 0 4px; }
@@ -136,12 +158,32 @@
     </div>
 
     <div class="step">
-      <h2><span class="n">2</span> Job postings</h2>
-      <textarea id="postings" name="postings" placeholder="Paste one or more postings. Put a line with --- between them."></textarea>
+      <h2><span class="n">2</span> Jobs to check</h2>
+      <label class="linkrow" for="jUrl">Job link</label>
+      <div class="row link">
+        <input id="jUrl" type="url" autocomplete="off" placeholder="https://careers.company.com/job/...">
+        <button type="button" class="btn ghost" id="fetchJob">Get job</button>
+      </div>
+      <p class="hint" id="fetchNote">Paste a link and press Get job to fill in the fields below, or fill them in yourself.</p>
+      <div class="fields">
+        <label>Job title<input id="jTitle" autocomplete="off" placeholder="e.g. Software Engineer"></label>
+        <label>Company<input id="jCompany" autocomplete="off" placeholder="e.g. Google"></label>
+        <div class="pair">
+          <label>Location <span class="opt">optional</span><input id="jLocation" autocomplete="off" placeholder="e.g. Atlanta, GA"></label>
+          <label>Salary <span class="opt">optional</span><input id="jSalary" autocomplete="off" placeholder="e.g. $90,000/yr"></label>
+        </div>
+        <label>Job description<textarea id="jDesc" placeholder="Paste the whole posting: duties, requirements, preferred qualifications."></textarea></label>
+      </div>
       <div class="row">
+        <button type="button" class="btn ghost" id="addJob">Add job</button>
         <button type="button" class="btn quiet" id="loadSample">Use sample jobs</button>
       </div>
-      <p class="hint">You can also paste a JSON list with title, company, description and salary.</p>
+      <ul class="queue" id="queue"></ul>
+      <details class="bulk">
+        <summary>Paste several jobs at once</summary>
+        <textarea id="bulk" placeholder="Software Engineer&#10;Company: Google&#10;Salary: $90,000/yr&#10;...rest of the posting...&#10;---&#10;Next job title&#10;Company: ..."></textarea>
+        <p class="hint">Start each job with its title. Lines like Company:, Location: and Salary: at the top are picked up. Put a line with --- between jobs.</p>
+      </details>
     </div>
 
     <button class="btn" id="runBtn" type="submit">Check and rank jobs</button>
@@ -156,7 +198,7 @@
     <section class="apply" id="apply" hidden>
       <h2>Fill in the application</h2>
       <p class="for" id="applyFor"></p>
-      <textarea id="formHtml" placeholder="Paste the application page's HTML (right-click the page, View Page Source, copy all)."></textarea>
+      <textarea id="formHtml" placeholder="Paste the application page's HTML."></textarea>
       <div class="row">
         <button type="button" class="btn" id="applyBtn">Fill in the form</button>
         <button type="button" class="btn quiet" id="loadForm">Use sample form</button>
@@ -188,22 +230,71 @@ drop.addEventListener("drop", ev => {
   if (ev.dataTransfer.files.length) { fileInput.files = ev.dataTransfer.files; fileInput.dispatchEvent(new Event("change")); }
 });
 
+// jobs added with the fields above
+let queue = [];
+function drawQueue() {
+  $("queue").innerHTML = queue.map((j, i) => `<li><span>${esc(j.title || "Untitled job")} <span class="co">${esc(j.company || "")}</span></span>
+    <button type="button" data-remove="${i}" aria-label="Remove ${esc(j.title)}">Remove</button></li>`).join("");
+  document.querySelectorAll("[data-remove]").forEach(b => b.addEventListener("click", () => {
+    queue.splice(+b.dataset.remove, 1); drawQueue();
+  }));
+}
+// fill the fields from a job link; the user checks them, then presses Add job
+let fetched = {};
+$("fetchJob").addEventListener("click", async () => {
+  const note = $("fetchNote"), btn = $("fetchJob"), url = $("jUrl").value.trim();
+  if (!url) { note.textContent = "Paste a job link first."; note.className = "hint err"; return; }
+  btn.disabled = true; note.className = "hint"; note.textContent = "Reading the job page...";
+  try {
+    const res = await fetch("/fetch-job", { method: "POST", headers: { "Content-Type": "application/json" },
+                                            body: JSON.stringify({ url }) });
+    const job = await res.json();
+    if (!res.ok) { note.textContent = job.error; note.className = "hint err"; return; }
+    $("jTitle").value = job.title || ""; $("jCompany").value = job.company || "";
+    $("jLocation").value = job.location || ""; $("jSalary").value = job.salary || "";
+    $("jDesc").value = job.description || "";
+    fetched = job;
+    const age = Number.isInteger(job.days_open) ? ` Posted ${job.days_open} days ago.` : "";
+    note.textContent = `Filled in from ${job.source}.${age} Check the fields, then press Add job.`;
+    note.className = "hint";
+  } catch { note.textContent = "Could not reach the app. Is it still running?"; note.className = "hint err"; }
+  finally { btn.disabled = false; }
+});
+
+$("addJob").addEventListener("click", () => {
+  const st = $("status");
+  const job = { title: $("jTitle").value.trim(), company: $("jCompany").value.trim(),
+                location: $("jLocation").value.trim(), salary: $("jSalary").value.trim(),
+                description: $("jDesc").value.trim() };
+  if (!job.description) { st.textContent = "Paste the job description before adding the job."; st.className = "status err"; return; }
+  if (!job.title) job.title = job.description.split("\n")[0].slice(0, 80);
+  // keep the link and dates from Get job (dates help spot ghost jobs)
+  for (const k of ["url", "listed_time", "days_open", "valid_through", "employment_type"]) if (fetched[k] !== undefined) job[k] = fetched[k];
+  queue.push(job); drawQueue(); fetched = {};
+  ["jUrl", "jTitle", "jCompany", "jLocation", "jSalary", "jDesc"].forEach(id => $(id).value = "");
+  $("fetchNote").textContent = "Paste a link and press Get job to fill in the fields below, or fill them in yourself.";
+  st.textContent = `Added ${job.title}. Add another or press Check and rank jobs.`; st.className = "status";
+  $("jTitle").focus();
+});
 $("loadSample").addEventListener("click", async () => {
-  const res = await fetch("/samples/jobs");
-  $("postings").value = await res.text();
-  $("status").textContent = "Loaded 10 sample postings (8 from LinkedIn, 2 known scams).";
+  queue = await (await fetch("/samples/jobs")).json();
+  drawQueue();
+  $("status").textContent = "Loaded 10 sample jobs (8 from LinkedIn, 2 known scams).";
   $("status").className = "status";
 });
 $("loadForm").addEventListener("click", async () => {
-  $("formHtml").value = await (await fetch("/samples/form")).text();
+  const q = new URLSearchParams({ title: picked?.title || "", company: picked?.company || "" });
+  $("formHtml").value = await (await fetch("/samples/form?" + q)).text();
 });
 
 function bar(r) {
   // each part's share of the final score, so the bar adds up to the score
   const used = PARTS.filter(([k]) => r.parts[k] !== null && r.parts[k] !== undefined);
   const total = used.reduce((a, [, , w]) => a + w, 0) || 1;
+  // parts add up to the raw score; stretch them so the bar ends at the shown score
+  const stretch = r.raw_score > 0 ? r.match_score / r.raw_score : 0;
   const segs = used.map(([k, label, w, c]) => {
-    const pts = 100 * w * r.parts[k] / total;
+    const pts = stretch * 100 * w * r.parts[k] / total;
     return `<span style="width:${pts.toFixed(1)}%;background:var(${c})" title="${label}: ${pts.toFixed(0)} pts"></span>`;
   }).join("");
   return `<div class="bar" role="img" aria-label="Score ${r.match_score} out of 100">${segs}</div>`;
@@ -239,9 +330,12 @@ $("matchForm").addEventListener("submit", async (e) => {
   e.preventDefault();
   const st = $("status"), btn = $("runBtn");
   if (!fileInput.files.length) { st.textContent = "Choose a resume first."; st.className = "status err"; return; }
-  if (!$("postings").value.trim()) { st.textContent = "Add at least one posting, or press Use sample jobs."; st.className = "status err"; return; }
-  btn.disabled = true; st.className = "status"; st.textContent = "Checking postings...";
-  const fd = new FormData(); fd.append("resume", fileInput.files[0]); fd.append("postings", $("postings").value);
+  // a filled-in job that wasn't added yet still counts
+  if ($("jDesc").value.trim()) $("addJob").click();
+  if (!queue.length && !$("bulk").value.trim()) { st.textContent = "Add at least one job, or press Use sample jobs."; st.className = "status err"; return; }
+  btn.disabled = true; st.className = "status"; st.textContent = "Checking jobs...";
+  const fd = new FormData(); fd.append("resume", fileInput.files[0]);
+  fd.append("postings", JSON.stringify(queue)); fd.append("postings_text", $("bulk").value);
   try {
     const res = await fetch("/match", { method: "POST", body: fd });
     const data = await res.json();
@@ -278,6 +372,22 @@ function render(data) {
   }));
 }
 
+function groups(plan, live) {
+  const by = a => plan.filter(p => p.action === a);
+  // a pasted form can't receive a file; a live page gets the resume attached
+  const filled = live ? [...by("fill"), ...by("upload")] : by("fill");
+  const yours = live ? by("review") : [...by("upload"), ...by("review")];
+  const priv = by("sensitive");
+  const clean = l => String(l).replace(/\s*\*\s*$/, "");
+  const li = (p, val) => `<li>${esc(clean(p.label))}${val && p.action === "fill" ? ` <span class="v">${esc(p.value)}</span>` : ""}`
+    + `${p.action === "upload" ? ` <span class="v">${live ? "resume attached" : "attach your resume file"}</span>` : ""}</li>`;
+  return `<div class="groups">
+      <div class="group filled"><h3>Filled in (${filled.length})</h3><ul>${filled.map(p => li(p, true)).join("")}</ul></div>
+      <div class="group yours"><h3>For you to answer (${yours.length})</h3><ul>${yours.map(p => li(p)).join("")}</ul></div>
+      <div class="group private"><h3>Personal or legal, left to you (${priv.length})</h3><ul>${priv.map(p => li(p)).join("")}</ul></div>
+    </div>`;
+}
+
 $("applyBtn").addEventListener("click", async () => {
   const st = $("applyStatus"), btn = $("applyBtn");
   if (!$("formHtml").value.trim()) { st.textContent = "Paste the form HTML, or press Use sample form."; st.className = "status err"; return; }
@@ -290,17 +400,7 @@ $("applyBtn").addEventListener("click", async () => {
     const data = await res.json();
     if (!res.ok) { st.textContent = data.error; st.className = "status err"; return; }
     st.textContent = "";
-    const by = a => data.plan.filter(p => p.action === a);
-    // a pasted form can't receive a file, so the resume upload is the user's job here
-    const filled = by("fill"), yours = [...by("upload"), ...by("review")], priv = by("sensitive");
-    const clean = l => String(l).replace(/\s*\*\s*$/, "");
-    const li = (p, val) => `<li>${esc(clean(p.label))}${val ? ` <span class="v">${esc(p.value)}</span>` : ""}${p.action === "upload" ? ' <span class="v">attach your resume file</span>' : ""}</li>`;
-    $("applyOut").innerHTML = `
-      <div class="groups">
-        <div class="group filled"><h3>Filled in (${filled.length})</h3><ul>${filled.map(p => li(p, true)).join("")}</ul></div>
-        <div class="group yours"><h3>For you to answer (${yours.length})</h3><ul>${yours.map(p => li(p)).join("")}</ul></div>
-        <div class="group private"><h3>Personal or legal, left to you (${priv.length})</h3><ul>${priv.map(p => li(p)).join("")}</ul></div>
-      </div>
+    $("applyOut").innerHTML = groups(data.plan) + `
       <iframe id="preview" title="Filled application preview"></iframe>`;
     $("preview").srcdoc = data.filled_html.replace("</head>",
       "<style>[data-jobai=filled]{background:#E6F3EC!important}[data-jobai=review],[data-jobai=upload]{outline:2px solid #E0A43A}[data-jobai=sensitive]{outline:2px solid #B3261E}</style></head>");

@@ -150,13 +150,20 @@ What we learned:
 - Because of this, the app treats the model score as a weak signal and shows a ghost warning
   mainly when it sees direct evidence: a repost gap, a long listing window, duplicate postings
   or talent-pool wording.
+- For postings a user pastes in (no LinkedIn experience level, apply type or company size),
+  the model is skipped: missing fields are what it learned to treat as a ghost sign, so it
+  flagged almost every pasted posting. Only direct evidence triggers a warning there.
 
 ![Ghost PR curve](reports/figures/ghost/pr_curve_test.png)
 
 ### 3. Resume-to-job match score
 
-Score (0-100) = 0.40 required skills + 0.25 text similarity + 0.15 experience + 0.10 education
+Raw score = 0.40 required skills + 0.25 text similarity + 0.15 experience + 0.10 education
 + 0.10 preferred skills. Parts a posting does not ask about are dropped and the rest rescaled.
+The raw score is then calibrated to the 0-100 score users see: 100 x (1 - e^(-raw/24)). On
+the ranking test the best fits for each resume had raw scores of 45-55, which now show as
+85-90. Unrelated jobs come out 90% "weak" (under 35) and never "strong" (75+); jobs in the
+resume's own field are 71% "good" (55+) or "strong". Calibration never changes the order.
 Skills come from one vocabulary of about 150 skills (360+ aliases) grouped like O*NET's
 categories, used on both resumes and postings. Skill shares are shrunk for postings that list
 few skills, and years/degree only count as much as the job is related to the resume. Soft

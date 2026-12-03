@@ -27,6 +27,7 @@ FRAUD_MODEL = ROOT / "models" / "tfidf_lr_baseline.joblib"
 FRAUD_SUMMARY = ROOT / "reports" / "baseline_summary.json"
 GHOST_MODEL = ROOT / "models" / "ghost_model.joblib"
 DEFAULT_FRAUD_THRESHOLD = 0.73
+GHOST_META = ("experience_level", "application_type", "employee_count", "follower_count")
 
 
 @dataclass
@@ -145,7 +146,15 @@ def screen(posting):
         res.notes.append("Fraud model not found: run src/models/train_baseline.py")
 
     ghost_model, ghost_thr = _ghost()
-    if ghost_model is not None:
+    # The ghost model leans on LinkedIn-only fields (experience level, apply
+    # type, company size). A posting pasted by a user has none of them, and
+    # "missing" is exactly what the model learned to treat as a ghost sign, so
+    # for those postings the model is skipped and only direct evidence counts.
+    has_meta = any(str(posting.get(k) or "").strip() for k in GHOST_META)
+    if ghost_model is not None and not has_meta:
+        res.notes.append("Ghost model skipped: posting has no LinkedIn details "
+                         "(experience level, apply type, company size)")
+    elif ghost_model is not None:
         row = dict(posting)
         row.setdefault("experience_level", posting.get("experience"))
         res.ghost_prob = round(float(ghost_model.predict_proba(

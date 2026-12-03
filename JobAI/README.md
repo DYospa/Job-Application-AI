@@ -13,7 +13,8 @@ resume (.pdf/.txt)
   -> ai/candidate_profile.py  CandidateProfile, skill names normalized (ai/skill_normalizer.py)
   -> ai/autofill.py           applicant_data(): values forms ask for (first name, school, ...)
 
-each posting (dict or text)
+each posting (link, dict or text)
+  -> ai/job_fetch.py          job link -> posting (page job data, LinkedIn, headless browser)
   -> ai/job_parser.py         required / preferred skills, min years, min degree
   -> ai/screening.py          fraud model + ghost model + plain-English red flags
                               verdict: ok | caution (ghost risk) | blocked (likely fraud)
@@ -64,10 +65,36 @@ Web app:
 python app.py        # then open http://127.0.0.1:5000
 ```
 
-Upload a resume, paste postings (separate them with a line of `---`, or paste a JSON list),
-pick one, paste the application form HTML and press "Fill form for review".
+Upload a resume, then add jobs with the title / company / description fields ("Add job"),
+or open "Paste several jobs at once" and paste postings in plain text:
 
-API endpoints: `POST /upload-resume`, `POST /screen-job`, `POST /match`, `POST /match-job`,
+```
+Data Analyst
+Company: Numero Data
+Location: Herndon, VA
+Salary: $75,000/yr
+...rest of the posting...
+---
+Next job title
+Company: ...
+```
+
+Or paste a job link and press "Get job": the fields fill in from the page (schema.org job
+data that most career sites include, LinkedIn's public job page for LinkedIn links, a headless
+browser for pages built with JavaScript, or the page's main text). Check them, then press
+"Add job". Sites that need a login or block automated visits (often Indeed) won't load; paste
+the description for those. How long a posting has been up (from its posting date) counts as
+ghost-job evidence after 60 days.
+
+"Use sample jobs" loads 10 demo postings. Press "Check and rank jobs", pick a job, then
+"Fill in the application", paste the application form's HTML and press "Fill in the form"
+("Use sample form" loads a demo form with that job's name).
+
+On a Mac, port 5000 is taken by AirPlay Receiver. If http://127.0.0.1:5000 says you are not
+authorized, turn off AirPlay Receiver (System Settings > General > AirDrop & Handoff) or run
+`python -c "from app import app; from database.database import init_db; init_db(); app.run(port=5001)"`.
+
+API endpoints: `POST /upload-resume`, `POST /screen-job`, `POST /fetch-job`, `POST /match`, `POST /match-job`,
 `POST /prepare-application` (see docstrings in `app.py`). Run locally only: there is no login
 and uploaded resumes contain personal data.
 
@@ -82,6 +109,9 @@ and uploaded resumes contain personal data.
 | Best for | ranking many postings | a careful check of one job |
 
 Both return a score, missing required skills, `requires_review` and `evidence_coverage`.
+
+Scores from `ai/matcher.py`: 75+ strong match, 55-74 good, 35-54 partial, under 35 weak. A
+realistic best fit shows around 85-95 (see the calibration note in `ai/matcher.py`).
 `ai.job_parser.to_requirements()` turns a parsed posting into the strict matcher's input, so
 one posting can be scored both ways.
 

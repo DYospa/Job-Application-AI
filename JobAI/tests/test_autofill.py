@@ -59,3 +59,12 @@ def test_major_from_degree_formats():
     assert major("Bachelor of Science: Data Science") == "Data Science"
     assert major("B.S. in Data Science") == "Data Science"
     assert major("Bachelor of Science") == ""
+
+
+def test_sample_form_uses_picked_job():
+    from ai.autofill import personalize_form
+    out = personalize_form(FORM, "Data Analyst", "Numero Data")
+    assert "<h1>Data Analyst, Numero Data</h1>" in out and "{{" not in out
+    assert "<script>" not in personalize_form(FORM, "<script>", "x")  # escaped
+    real = "<html><h1>Engineer, Real Co</h1></html>"
+    assert personalize_form(real, "A", "B") == real

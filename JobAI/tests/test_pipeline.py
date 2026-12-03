@@ -42,3 +42,34 @@ def test_load_candidate_from_text():
     cand = load_candidate((FIX / "resumes" / "registered_nurse.txt").read_text())
     assert cand.data["email"] == "maria.g@example.com"
     assert cand.data["degree_level"] == "bachelor"
+
+
+def test_plain_text_postings_with_labels():
+    from ai.pipeline import parse_postings_text
+    text = ("Data Solutions Analyst\nCompany: Liberty Mutual\nSalary: $80,000/yr\n"
+            "Build SQL queries.\nQualifications: SQL\n---\n"
+            "Company: Numero Data\nTitle: Data Analyst\nWe need SQL.\n---\nJust a title\nAnd text")
+    jobs = parse_postings_text(text)
+    assert jobs[0] == {"title": "Data Solutions Analyst", "company": "Liberty Mutual",
+                       "salary": "$80,000/yr",
+                       "description": "Build SQL queries.\nQualifications: SQL"}
+    assert jobs[1]["title"] == "Data Analyst" and jobs[1]["company"] == "Numero Data"
+    assert jobs[2] == {"title": "Just a title", "description": "And text"}
+    assert parse_postings_text('[{"title": "A", "description": "B"}]')[0]["title"] == "A"
+
+
+@needs_models
+def test_pasted_posting_not_flagged_ghost_without_evidence():
+    job = {"title": "Junior Data Analyst", "company": "Peach State Analytics",
+           "description": "Requirements: SQL, Python and Tableau. Bachelor's degree. "
+                          "1+ years of experience building dashboards for business teams. " * 3}
+    res = screen(job)
+    assert res.verdict == "ok" and res.ghost_prob is None
+    pool = dict(job, description=job["description"] + " Join our talent pool for future openings.")
+    assert screen(pool).verdict == "caution"
+
+
+def test_sample_jobs_is_strict_json():
+    """Browsers reject NaN in JSON, so the demo file must not contain it."""
+    json.loads((FIX / "sample_jobs.json").read_text(),
+               parse_constant=lambda c: (_ for _ in ()).throw(ValueError(c)))

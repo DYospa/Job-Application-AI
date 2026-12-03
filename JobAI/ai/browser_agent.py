@@ -64,10 +64,10 @@ HIGHLIGHT_JS = """
 """
 
 
-def _fill_one(page, p):
-    """Fill a single planned field on the page. Returns True if it was filled."""
+def _fill_one(frame, p):
+    """Fill a single planned field in a page or iframe. Returns True if it was filled."""
     sel = f"[id='{p.field_id}']"
-    el = page.query_selector(sel)
+    el = frame.query_selector(sel)
     if el is None:
         return False
     tag = el.evaluate("e => e.tagName").lower()
@@ -76,12 +76,12 @@ def _fill_one(page, p):
         el.set_input_files(p.value)
         return True
     if tag == "select":
-        page.select_option(sel, label=p.value)
+        frame.select_option(sel, label=p.value)
     elif ftype in ("radio", "checkbox"):
         name = el.get_attribute("name")
-        for g in page.query_selector_all(f"input[name='{name}']"):
+        for g in frame.query_selector_all(f"input[name='{name}']"):
             gid = g.get_attribute("id")
-            lab = page.query_selector(f"label[for='{gid}']") if gid else None
+            lab = frame.query_selector(f"label[for='{gid}']") if gid else None
             text = (lab.inner_text().strip() if lab else g.get_attribute("value")) or ""
             if text == p.value:
                 g.check()
@@ -93,6 +93,9 @@ def _fill_one(page, p):
 def fill_page(page, candidate):
     """Fill the application form on an open Playwright page (no submit).
 
+    Looks in the page and in every iframe, since many job sites (Greenhouse
+    embeds, for example) put the form inside an iframe.
+
     Args:
         page: Playwright Page already showing the application form.
         candidate: Candidate from ``pipeline.load_candidate``.
@@ -100,16 +103,27 @@ def fill_page(page, candidate):
     Returns:
         List of FieldPlan; ``note`` says when a planned fill failed on the page.
     """
-    fields = page.evaluate(READ_FIELDS_JS)
-    plan = build_fill_plan(fields, candidate.data)
-    for p in plan:
-        if p.action not in ("fill", "upload"):
-            continue
+    plan = []
+    for frame in page.frames:
         try:
-            _fill_one(page, p)
-        except Exception as exc:  # a field the page will not let us set: leave it for the user
-            p.action, p.note = "review", f"Could not fill automatically ({type(exc).__name__})"
-    page.evaluate(HIGHLIGHT_JS, [p.to_dict() for p in plan])
+            fields = frame.evaluate(READ_FIELDS_JS)
+        except Exception:  # a frame that is gone or blocks scripts
+            continue
+        if not fields:
+            continue
+        frame_plan = build_fill_plan(fields, candidate.data)
+        for p in frame_plan:
+            if p.action not in ("fill", "upload"):
+                continue
+            try:
+                _fill_one(frame, p)
+            except Exception as exc:  # the page won't let us set it: leave it for the user
+                p.action, p.note = "review", f"Could not fill automatically ({type(exc).__name__})"
+        try:
+            frame.evaluate(HIGHLIGHT_JS, [p.to_dict() for p in frame_plan])
+        except Exception:
+            pass
+        plan.extend(frame_plan)
     return plan
 
 
