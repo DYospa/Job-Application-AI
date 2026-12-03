@@ -1,0 +1,200 @@
+{
+  "resumes": 2045,
+  "postings_in_pool": 3785,
+  "categories_used": [
+    "ACCOUNTANT",
+    "AVIATION",
+    "BANKING",
+    "BUSINESS-DEVELOPMENT",
+    "CHEF",
+    "CONSTRUCTION",
+    "CONSULTANT",
+    "DESIGNER",
+    "DIGITAL-MEDIA",
+    "ENGINEERING",
+    "FINANCE",
+    "FITNESS",
+    "HEALTHCARE",
+    "HR",
+    "INFORMATION-TECHNOLOGY",
+    "PUBLIC-RELATIONS",
+    "SALES",
+    "TEACHER"
+  ],
+  "categories_excluded": [
+    "ADVOCATE",
+    "AGRICULTURE",
+    "APPAREL",
+    "ARTS",
+    "AUTOMOBILE",
+    "BPO"
+  ],
+  "macro_avg_over_categories": {
+    "full_score_p10": 0.352,
+    "full_score_p20": 0.327,
+    "random_p10": 0.026,
+    "random_p20": 0.027,
+    "only_required_skills_p10": 0.142,
+    "only_required_skills_p20": 0.131,
+    "only_text_similarity_p10": 0.434,
+    "only_text_similarity_p20": 0.415
+  },
+  "avg_over_resumes": {
+    "full_score_p10": 0.349,
+    "full_score_p20": 0.325,
+    "random_p10": 0.026,
+    "random_p20": 0.027,
+    "only_required_skills_p10": 0.142,
+    "only_required_skills_p20": 0.13,
+    "only_text_similarity_p10": 0.429,
+    "only_text_similarity_p20": 0.411
+  },
+  "per_category_full_score": [
+    {
+      "category": "ACCOUNTANT",
+      "resumes": 118,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.564,
+      "full_score_p20": 0.545,
+      "random_p20": 0.029
+    },
+    {
+      "category": "AVIATION",
+      "resumes": 117,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.292,
+      "full_score_p20": 0.274,
+      "random_p20": 0.027
+    },
+    {
+      "category": "BANKING",
+      "resumes": 115,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.285,
+      "full_score_p20": 0.244,
+      "random_p20": 0.024
+    },
+    {
+      "category": "BUSINESS-DEVELOPMENT",
+      "resumes": 120,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.238,
+      "full_score_p20": 0.228,
+      "random_p20": 0.028
+    },
+    {
+      "category": "CHEF",
+      "resumes": 118,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.714,
+      "full_score_p20": 0.675,
+      "random_p20": 0.029
+    },
+    {
+      "category": "CONSTRUCTION",
+      "resumes": 112,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.304,
+      "full_score_p20": 0.269,
+      "random_p20": 0.033
+    },
+    {
+      "category": "CONSULTANT",
+      "resumes": 115,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.035,
+      "full_score_p20": 0.037,
+      "random_p20": 0.025
+    },
+    {
+      "category": "DESIGNER",
+      "resumes": 107,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.398,
+      "full_score_p20": 0.328,
+      "random_p20": 0.026
+    },
+    {
+      "category": "DIGITAL-MEDIA",
+      "resumes": 96,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.38,
+      "full_score_p20": 0.361,
+      "random_p20": 0.023
+    },
+    {
+      "category": "ENGINEERING",
+      "resumes": 118,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.094,
+      "full_score_p20": 0.095,
+      "random_p20": 0.025
+    },
+    {
+      "category": "FINANCE",
+      "resumes": 118,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.211,
+      "full_score_p20": 0.211,
+      "random_p20": 0.025
+    },
+    {
+      "category": "FITNESS",
+      "resumes": 117,
+      "relevant_in_pool": 85,
+      "full_score_p10": 0.338,
+      "full_score_p20": 0.305,
+      "random_p20": 0.021
+    },
+    {
+      "category": "HEALTHCARE",
+      "resumes": 115,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.129,
+      "full_score_p20": 0.118,
+      "random_p20": 0.024
+    },
+    {
+      "category": "HR",
+      "resumes": 110,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.49,
+      "full_score_p20": 0.435,
+      "random_p20": 0.033
+    },
+    {
+      "category": "INFORMATION-TECHNOLOGY",
+      "resumes": 120,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.412,
+      "full_score_p20": 0.365,
+      "random_p20": 0.03
+    },
+    {
+      "category": "PUBLIC-RELATIONS",
+      "resumes": 111,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.559,
+      "full_score_p20": 0.506,
+      "random_p20": 0.029
+    },
+    {
+      "category": "SALES",
+      "resumes": 116,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.261,
+      "full_score_p20": 0.26,
+      "random_p20": 0.029
+    },
+    {
+      "category": "TEACHER",
+      "resumes": 102,
+      "relevant_in_pool": 100,
+      "full_score_p10": 0.637,
+      "full_score_p20": 0.638,
+      "random_p20": 0.029
+    }
+  ],
+  "batch_vs_matcher_max_diff": 0.0,
+  "top1_in_own_category": 0.4019559902200489
+}

@@ -38,20 +38,28 @@ Created by `python src/data/build_ghost_dataset.py` (needs `linkedin/postings.cs
 | test.csv | 12,074 | 11.8% |
 | build_log.json | counts at each build step | |
 
+## Resumes (`data/raw/resumes/`)
+
+Kaggle "Resume Dataset" (snehaanbhawal): put `Resume/Resume.csv` here as
+`data/raw/resumes/Resume.csv`. 2,484 resumes from livecareer.com with a job category label
+(24 categories). Used by `src/models/eval_matcher_resumes.py` to test the match score.
+
 ## O*NET (optional, `data/raw/onet/`)
 
 Put O*NET's `Technology Skills.txt` here (https://www.onetcenter.org/database.html, text
 format) and the skill vocabulary in `JobAI/ai/skills.py` adds O*NET's hot technologies on load.
 
-## Models (`models/`, not in git)
+## Models (`models/`, in git)
 
-| File | Made by |
-|---|---|
-| tfidf_lr_baseline.joblib | src/models/train_baseline.py (fraud) |
-| ghost_model.joblib | src/models/train_ghost.py (model + threshold) |
-| match_tfidf.joblib | src/models/build_match_index.py |
+| File | What it is | Made by |
+|---|---|---|
+| tfidf_lr_baseline.joblib | fraud model | src/models/train_baseline.py |
+| ghost_model.joblib | ghost-job model + threshold | src/models/train_ghost.py |
+| match_tfidf.joblib | word weights for the match score's text similarity | src/models/build_match_index.py |
 
-Shared copy: **[add Google Drive link]**
+About 5 MB together. Saved with scikit-learn 1.9; an older version may print warnings when
+loading them. Retraining overwrites these files; commit the new ones with the code change
+that produced them. Only load .joblib files from this repo: loading one can run code.
 
 ## v1 (`data/v1/`)
 

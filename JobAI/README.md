@@ -38,10 +38,9 @@ pip install -r requirements.txt
 playwright install chromium      # only needed for filling live pages
 ```
 
-The app needs the trained models in `../models/` (`tfidf_lr_baseline.joblib`,
-`ghost_model.joblib`, `match_tfidf.joblib`). Get them from the team Google Drive or rebuild
-them (see the main README). Without them, screening is skipped and the matcher falls back to a
-simpler text similarity, but everything still runs.
+The trained models are in `../models/` in the repo (`tfidf_lr_baseline.joblib`,
+`ghost_model.joblib`, `match_tfidf.joblib`), so the app works right after cloning. To rebuild
+them, see the main README.
 
 ## Try it
 

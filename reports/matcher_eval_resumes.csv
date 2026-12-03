@@ -1,0 +1,2046 @@
+id,category,full_score_p10,full_score_p20,random_p10,random_p20,only_required_skills_p10,only_required_skills_p20,only_text_similarity_p10,only_text_similarity_p20,top1_title,top1_family
+16852973,HR,0.1,0.05,0.0,0.0,0.0,0.0,0.4,0.25,Last Mile Site Manager,other
+22323967,HR,0.0,0.0,0.1,0.05,0.1,0.15,0.0,0.05,Communications Manager,PUBLIC-RELATIONS
+33176873,HR,0.5,0.55,0.1,0.05,0.1,0.1,0.8,0.8,HR Coordinator,HR
+27018550,HR,0.1,0.25,0.0,0.05,0.3,0.15,0.2,0.2,Admin Assistant Level,other
+17812897,HR,0.7,0.65,0.0,0.0,0.3,0.25,0.9,0.9,"Manager, Employee Relations & HR Compliance | Hybrid",HR
+11592605,HR,0.3,0.25,0.0,0.0,0.2,0.15,0.1,0.2,Program Coordinator - Advancement & Development,other
+25824789,HR,0.8,0.45,0.0,0.0,0.1,0.05,0.7,0.65,HR Coordinator,HR
+15375009,HR,0.2,0.3,0.0,0.0,0.0,0.0,1.0,0.9,Human Resources Generalist,HR
+11847784,HR,0.2,0.2,0.0,0.0,0.0,0.05,0.8,0.6,Neighborhood Services Director,other
+32896934,HR,0.7,0.6,0.0,0.0,0.2,0.1,0.8,0.75,Human Resources Specialist,HR
+29149998,HR,0.2,0.15,0.0,0.0,0.0,0.0,0.7,0.5,Communications - Communications Coordinator Lv3,PUBLIC-RELATIONS
+11480899,HR,0.9,0.75,0.1,0.05,0.6,0.3,0.7,0.75,Director - Payroll,HR
+23155093,HR,0.3,0.2,0.0,0.0,0.5,0.35,0.2,0.25,"Associate Store Manager - Tommy Hilfiger - Orlando, FL",other
+11763983,HR,1.0,0.8,0.0,0.0,0.6,0.55,0.9,0.9,Human Resources Generalist,HR
+27490876,HR,1.0,0.95,0.0,0.0,0.6,0.4,1.0,0.95,HR Coordinator,HR
+32977530,HR,0.1,0.1,0.0,0.0,0.5,0.35,0.0,0.0,Staff Accountant-Field,ACCOUNTANT
+93002334,HR,0.1,0.1,0.1,0.05,0.0,0.05,0.7,0.55,Communications - Communications Coordinator Lv3,PUBLIC-RELATIONS
+24184357,HR,0.5,0.35,0.1,0.1,0.2,0.2,0.9,0.9,Senior Human Resources Generalist,HR
+73077810,HR,0.7,0.45,0.0,0.0,0.0,0.05,1.0,1.0,Human Resources Generalist,HR
+13879043,HR,1.0,0.85,0.1,0.05,0.3,0.3,1.0,0.95,Corporate Recruiter (100% onsite),HR
+30163002,HR,0.0,0.0,0.1,0.1,0.1,0.05,0.0,0.1,Admin Assistant Level,other
+18827609,HR,0.4,0.3,0.1,0.05,0.1,0.1,0.9,0.5,Senior Human Resources Generalist,HR
+25676643,HR,0.3,0.25,0.0,0.0,0.1,0.1,0.7,0.65,Senior Human Resources Generalist,HR
+12786012,HR,1.0,0.85,0.0,0.0,0.1,0.15,1.0,0.9,Human Resources Generalist,HR
+87968870,HR,1.0,0.8,0.1,0.05,0.4,0.3,1.0,0.95,HR Coordinator,HR
+46258701,HR,0.4,0.35,0.0,0.05,0.3,0.3,1.0,0.75,Communications - Communications Coordinator Lv3,PUBLIC-RELATIONS
+14225422,HR,0.8,0.65,0.0,0.05,0.2,0.2,0.9,0.95,"Manager, Employee Relations & HR Compliance | Hybrid",HR
+29297973,HR,0.1,0.2,0.1,0.1,0.0,0.0,0.9,0.8,Utility Associate - Education Division,other
+18334783,HR,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Project Coordinator - UMIAQ Environmental,other
+19717385,HR,0.0,0.0,0.0,0.0,0.2,0.1,0.0,0.0,Special Education Specialist,other
+49937469,HR,0.5,0.35,0.2,0.15,0.1,0.1,0.9,0.7,Store Manager - Chico's,other
+18316239,HR,0.6,0.6,0.0,0.0,0.2,0.15,1.0,0.95,Human Resources Manager,HR
+17855844,HR,0.9,0.7,0.0,0.05,0.3,0.3,0.9,0.95,Nonprofit HR and Operations Manager,HR
+57667857,HR,0.9,0.8,0.1,0.05,0.2,0.25,1.0,0.9,Corporate Recruiter (100% onsite),HR
+17422560,HR,0.4,0.3,0.0,0.0,0.4,0.3,0.3,0.35,Senior Human Resources Generalist,HR
+32947778,HR,0.5,0.4,0.1,0.05,0.1,0.1,0.9,0.6,HR Coordinator,HR
+23914451,HR,0.2,0.25,0.1,0.05,0.1,0.05,0.9,0.85,Store Manager - Chico's,other
+21265194,HR,0.7,0.55,0.0,0.15,0.0,0.05,0.9,0.7,Human Resources Manager,HR
+51769822,HR,0.0,0.05,0.0,0.05,0.0,0.0,0.3,0.2,Member Account Specialist,other
+19616406,HR,0.5,0.45,0.0,0.0,0.2,0.2,0.9,0.75,Senior Human Resources Generalist,HR
+41523474,HR,0.1,0.2,0.0,0.05,0.1,0.1,0.4,0.45,Communications - Communications Coordinator Lv3,PUBLIC-RELATIONS
+59962788,HR,0.6,0.5,0.2,0.1,0.4,0.3,1.0,0.95,HR Coordinator,HR
+86184722,HR,0.9,0.6,0.1,0.05,0.1,0.3,0.8,0.9,HR Coordinator,HR
+28419173,HR,0.0,0.05,0.1,0.1,0.0,0.0,0.0,0.0,Member Account Specialist,other
+18155310,HR,0.2,0.1,0.0,0.0,0.0,0.0,0.8,0.65,"Facility Associate, Project Role",other
+26780935,HR,0.6,0.45,0.0,0.0,0.2,0.1,0.6,0.6,Compensation Manager,other
+34554248,HR,0.3,0.35,0.0,0.0,0.0,0.0,0.7,0.55,Market Grille Department Manager,other
+26202430,HR,0.6,0.45,0.0,0.0,0.0,0.05,0.6,0.55,Human Resources Generalist,HR
+19867922,HR,1.0,0.9,0.0,0.1,0.6,0.4,0.9,0.75,Benefits Administrator,HR
+91930382,HR,1.0,0.65,0.0,0.0,0.1,0.05,1.0,0.95,Corporate Recruiter (100% onsite),HR
+30646367,HR,0.7,0.6,0.0,0.0,0.1,0.2,0.9,0.95,Benefits Coordinator,other
+39650734,HR,0.3,0.25,0.0,0.05,0.1,0.1,1.0,0.75,Compensation Manager,other
+72231872,HR,0.9,0.7,0.1,0.1,0.2,0.1,1.0,0.95,Senior Human Resources Generalist,HR
+13520837,HR,0.6,0.4,0.0,0.0,0.0,0.0,0.9,0.85,Senior Human Resources Generalist,HR
+18422164,HR,0.2,0.3,0.0,0.05,0.0,0.0,0.9,0.9,Member Account Specialist,other
+30862904,HR,0.8,0.75,0.0,0.0,0.0,0.0,1.0,0.95,Human Resources Generalist,HR
+52979663,HR,0.6,0.65,0.1,0.1,0.2,0.15,0.4,0.45,Chief Human Resource Officer,other
+28828844,HR,0.9,0.8,0.0,0.05,0.5,0.35,1.0,0.9,Senior Human Resources Generalist,HR
+21830565,HR,1.0,1.0,0.0,0.05,0.5,0.4,1.0,1.0,Human Resources Generalist,HR
+27523575,HR,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Sales Associate - 352 Long Island City, NY 11101",SALES
+39081840,HR,0.9,0.75,0.1,0.05,0.3,0.3,0.9,0.85,HR Coordinator,HR
+20925036,HR,0.3,0.35,0.0,0.05,0.0,0.05,0.9,0.95,Senior Human Resources Generalist,HR
+15576950,HR,0.3,0.3,0.0,0.05,0.2,0.1,0.8,0.8,Recreation Assistant - Personal Trainer,FITNESS
+29564653,HR,0.2,0.2,0.0,0.0,0.1,0.1,0.7,0.75,Communications - Communications Coordinator Lv3,PUBLIC-RELATIONS
+14886205,HR,0.2,0.4,0.0,0.0,0.0,0.1,0.8,0.7,"Human Capital Consultant, Mid",CONSULTANT
+17412079,HR,0.9,0.75,0.0,0.0,0.3,0.15,1.0,1.0,Corporate Recruiter (100% onsite),HR
+16861758,HR,0.2,0.1,0.0,0.0,0.1,0.05,0.0,0.05,"Pharmacy Technician | Out Patient Pharmacy | Day/Evening Shift | $5,000 Sign On Bonus",HEALTHCARE
+93112113,HR,1.0,1.0,0.0,0.0,0.3,0.15,1.0,1.0,"Manager, Employee Relations & HR Compliance | Hybrid",HR
+15041689,HR,0.9,0.85,0.1,0.1,0.2,0.25,0.9,0.95,Senior Human Resources Generalist,HR
+80162314,HR,0.5,0.5,0.0,0.0,0.1,0.1,0.1,0.15,Benefits Administrator,HR
+20993320,HR,0.8,0.75,0.0,0.0,0.1,0.1,1.0,1.0,HR Coordinator,HR
+14640322,HR,0.6,0.65,0.2,0.1,0.0,0.0,1.0,1.0,Corporate Recruiter (100% onsite),HR
+26289308,HR,0.9,0.8,0.0,0.0,0.1,0.1,0.9,0.95,Human Resources Generalist,HR
+23408537,HR,0.5,0.35,0.0,0.05,0.1,0.05,0.7,0.5,Senior Human Resources Generalist,HR
+28808263,HR,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Member Account Specialist,other
+18084150,HR,0.7,0.7,0.1,0.05,0.2,0.15,1.0,1.0,Human Resources Manager,HR
+26671167,HR,0.0,0.0,0.0,0.0,0.2,0.05,0.0,0.0,Host/Hostess,other
+44476983,HR,0.7,0.7,0.0,0.0,0.3,0.25,1.0,0.9,HR Coordinator,HR
+16877897,HR,0.7,0.75,0.1,0.1,0.4,0.45,0.8,0.8,HR Generalist,HR
+29091445,HR,0.3,0.4,0.1,0.05,0.2,0.3,0.8,0.85,SPEN Producer Assistant,other
+25724495,HR,0.8,0.55,0.0,0.05,0.4,0.35,1.0,0.9,"Manager, Employee Relations & HR Compliance | Hybrid",HR
+24508725,HR,0.9,0.8,0.0,0.0,0.8,0.55,0.9,0.85,"Manager, Employee Relations & HR Compliance | Hybrid",HR
+11698189,HR,0.3,0.25,0.0,0.05,0.2,0.15,0.5,0.65,Account Manager,other
+27165830,HR,0.4,0.5,0.0,0.0,0.3,0.3,0.5,0.4,"Associate Store Manager - Tommy Hilfiger - Orlando, FL",other
+47470864,HR,0.1,0.1,0.0,0.0,0.0,0.0,0.3,0.35,Recreation Assistant - Personal Trainer,FITNESS
+34740556,HR,0.9,0.85,0.0,0.05,0.5,0.35,1.0,0.9,Human Resources Manager,HR
+18557164,HR,0.1,0.2,0.0,0.05,0.3,0.25,0.8,0.65,Human Resources Manager,HR
+19179079,HR,0.6,0.5,0.0,0.05,0.0,0.0,1.0,0.95,Corporate Recruiter (100% onsite),HR
+13376919,HR,0.4,0.45,0.0,0.0,0.0,0.1,0.9,0.9,HR Generalist - Bilingual (English & Spanish),HR
+26048718,HR,0.0,0.15,0.1,0.05,0.0,0.0,0.4,0.6,Senior Compensation Analyst,other
+17150707,HR,0.8,0.8,0.1,0.05,0.3,0.1,1.0,0.9,HR Coordinator,HR
+18297650,HR,0.7,0.4,0.0,0.0,0.3,0.15,0.9,0.8,Corporate Recruiter (100% onsite),HR
+23510685,HR,0.6,0.6,0.2,0.1,0.1,0.1,1.0,0.85,HR Generalist,HR
+39970711,HR,0.5,0.55,0.0,0.0,0.0,0.0,0.8,0.9,"Executive Director of Human Resources, Spaulding Rehabilitation Hospital",HR
+20806155,HR,0.3,0.2,0.0,0.05,0.2,0.15,0.3,0.2,Senior Compensation Analyst,other
+28640735,HR,0.3,0.25,0.0,0.05,0.1,0.15,0.5,0.5,Human Resources Business Partner,HR
+15575117,HR,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Admin Assistant Level,other
+27496514,HR,0.2,0.1,0.1,0.05,0.2,0.1,0.0,0.15,Enterprise Accounts Portfolio Manager,other
+14256329,HR,0.2,0.2,0.0,0.0,0.1,0.1,0.3,0.45,Teller 1,BANKING
+19336728,HR,0.2,0.2,0.0,0.0,0.2,0.2,0.1,0.3,Admin Assistant Level,other
+10694288,HR,0.8,0.7,0.0,0.05,0.2,0.1,0.8,0.9,Benefits Coordinator,other
+28175164,HR,0.8,0.7,0.0,0.0,0.3,0.4,0.9,0.85,"Executive Director of Human Resources, Spaulding Rehabilitation Hospital",HR
+10399912,HR,0.0,0.05,0.0,0.1,0.1,0.1,0.1,0.05,File Clerk/Admin/Receptionist,other
+20417897,HR,0.1,0.05,0.0,0.0,0.0,0.1,0.2,0.2,Finance and Admin Manager,FINANCE
+18731098,HR,0.4,0.4,0.1,0.05,0.1,0.15,0.6,0.55,Nonprofit HR and Operations Manager,HR
+30563572,HR,1.0,0.8,0.0,0.0,0.2,0.2,1.0,0.95,"Manager, Employee Relations & HR Compliance | Hybrid",HR
+24402267,HR,0.6,0.55,0.0,0.0,0.4,0.25,1.0,0.95,Communications - Communications Coordinator Lv3,PUBLIC-RELATIONS
+32308556,HR,0.2,0.1,0.0,0.0,0.0,0.1,0.3,0.25,Senior Vice President Construction,CONSTRUCTION
+27847081,HR,0.5,0.3,0.0,0.0,0.1,0.1,0.9,0.65,Senior Human Resources Generalist,HR
+25150191,HR,0.6,0.6,0.0,0.05,0.1,0.3,0.8,0.75,Senior Human Resources Generalist,HR
+37058472,DESIGNER,0.7,0.55,0.1,0.05,0.2,0.15,0.8,0.75,Interior Designer,DESIGNER
+68240723,DESIGNER,0.6,0.35,0.1,0.1,0.0,0.0,1.0,0.8,Apparel Designer,DESIGNER
+76010167,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.3,Teacher Grade 8 English Language Arts SY 2024-25,TEACHER
+19164410,DESIGNER,0.6,0.45,0.0,0.0,0.0,0.05,1.0,0.85,Apparel Designer,DESIGNER
+29147100,DESIGNER,1.0,0.8,0.0,0.0,0.2,0.15,1.0,0.95,Associate Graphic Design Intern,DESIGNER
+25061645,DESIGNER,0.9,0.55,0.0,0.0,0.2,0.15,0.7,0.8,Associate Graphic Design Intern,DESIGNER
+11919526,DESIGNER,0.2,0.15,0.0,0.0,0.0,0.0,0.6,0.45,Senior Instructional Designer,DESIGNER
+81011612,DESIGNER,0.0,0.05,0.0,0.0,0.0,0.0,0.9,0.5,Entry Level Recruiter,HR
+11722421,DESIGNER,0.9,0.8,0.1,0.05,0.6,0.4,0.8,0.7,Apparel Designer,DESIGNER
+13774329,DESIGNER,0.1,0.1,0.0,0.0,0.1,0.05,0.2,0.3,"Facilities Manager, 1st shift, Salt Lake City",other
+35990852,DESIGNER,0.2,0.3,0.0,0.05,0.1,0.2,0.2,0.45,Senior Sharepoint Developer,other
+36269672,DESIGNER,0.0,0.0,0.2,0.1,0.0,0.0,0.0,0.0,Seasonal Sales Associate,SALES
+90066849,DESIGNER,0.2,0.15,0.1,0.05,0.0,0.05,0.4,0.3,"IT Analyst Principle Trainer, Revenue Cycle (EMR) Training",INFORMATION-TECHNOLOGY
+27529455,DESIGNER,0.4,0.2,0.0,0.1,0.1,0.05,0.0,0.2,Senior Instructional Designer,DESIGNER
+85101052,DESIGNER,0.0,0.0,0.1,0.05,0.0,0.05,0.0,0.0,Information Technology Specialist II,INFORMATION-TECHNOLOGY
+22567495,DESIGNER,0.3,0.15,0.0,0.0,0.0,0.0,0.1,0.1,Music Teacher at Propel Montour Middle School,TEACHER
+10751444,DESIGNER,0.7,0.55,0.1,0.05,0.4,0.35,0.7,0.6,CAD Designer,DESIGNER
+11807040,DESIGNER,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,NURSE PRACTITIONER,HEALTHCARE
+12415691,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"URGENT NEED - SOA Developer @ Chicago, IL - HYBRID",other
+38565119,DESIGNER,0.6,0.3,0.0,0.0,0.1,0.05,0.7,0.55,Interior Designer,DESIGNER
+21705160,DESIGNER,0.1,0.15,0.1,0.05,0.0,0.0,0.9,0.8,Instructional Designer,DESIGNER
+26496059,DESIGNER,0.6,0.4,0.1,0.1,0.0,0.0,0.7,0.6,Production Technician,other
+29524570,DESIGNER,0.0,0.05,0.1,0.05,0.0,0.0,0.5,0.5,Data Analyst,other
+15936656,DESIGNER,0.3,0.2,0.0,0.0,0.0,0.05,0.3,0.55,Instructional Designer,DESIGNER
+13557622,DESIGNER,0.5,0.4,0.0,0.05,0.3,0.2,0.5,0.6,Artist Relations,other
+41506705,DESIGNER,0.2,0.2,0.0,0.0,0.0,0.0,0.4,0.5,CAD Designer,DESIGNER
+32954522,DESIGNER,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Retail Associate,other
+44185767,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,SATCOM Analyst,other
+14014749,DESIGNER,0.2,0.25,0.0,0.05,0.1,0.1,0.1,0.25,Lifeguard,other
+34349255,DESIGNER,0.5,0.35,0.0,0.0,0.0,0.0,0.8,0.75,Interior Designer,DESIGNER
+16288901,DESIGNER,0.7,0.75,0.1,0.05,0.7,0.65,0.9,0.85,Interior Design Junior Designer,DESIGNER
+25422388,DESIGNER,0.5,0.4,0.0,0.0,0.1,0.05,0.9,0.65,Associate Graphic Design Intern,DESIGNER
+22496394,DESIGNER,0.2,0.15,0.0,0.0,0.0,0.05,0.5,0.45,Account Manager-Dental (Southeast Region),other
+38744475,DESIGNER,0.3,0.3,0.1,0.05,0.0,0.0,0.8,0.8,Interior Designer,DESIGNER
+67582956,DESIGNER,0.4,0.3,0.0,0.0,0.1,0.1,0.6,0.55,Transportation Technician I,other
+26676567,DESIGNER,0.4,0.3,0.0,0.0,0.1,0.15,0.5,0.55,Digital Media Coordinator,DIGITAL-MEDIA
+14724186,DESIGNER,0.2,0.1,0.0,0.0,0.0,0.05,0.9,0.75,Inside Sales Representative,SALES
+10748989,DESIGNER,0.8,0.7,0.0,0.0,0.9,0.6,0.8,0.75,Interior Designer,DESIGNER
+26924514,DESIGNER,0.0,0.05,0.0,0.05,0.0,0.0,0.4,0.3,Independent Aviation Security Instructor,AVIATION
+12674307,DESIGNER,0.1,0.1,0.0,0.0,0.0,0.05,0.6,0.4,Interior Design Junior Designer,DESIGNER
+23951429,DESIGNER,0.0,0.05,0.0,0.0,0.0,0.0,0.9,0.75,Customer Service Representative- Bilingual Spanish Preferred,other
+26046064,DESIGNER,0.5,0.4,0.1,0.1,0.0,0.05,0.8,0.75,Graphic Designer,DESIGNER
+28326441,DESIGNER,0.1,0.2,0.1,0.05,0.0,0.0,0.4,0.35,Digital Media Coordinator,DIGITAL-MEDIA
+78149576,DESIGNER,0.3,0.15,0.0,0.05,0.0,0.0,0.7,0.65,Instructional Designer,DESIGNER
+17555081,DESIGNER,0.0,0.0,0.2,0.1,0.0,0.0,0.1,0.1,Sr. Systems Architect/VP,other
+39776400,DESIGNER,0.5,0.65,0.1,0.05,0.0,0.1,0.6,0.7,CAD Designer,DESIGNER
+37263609,DESIGNER,0.5,0.55,0.0,0.0,0.4,0.5,1.0,0.75,Interior Designer,DESIGNER
+13518263,DESIGNER,0.6,0.4,0.0,0.05,0.1,0.0,0.7,0.65,Superintendent,CONSTRUCTION
+11155153,DESIGNER,0.3,0.25,0.0,0.1,0.1,0.05,0.4,0.35,Subassembly Technician II,other
+54201930,DESIGNER,0.3,0.2,0.0,0.0,0.0,0.0,0.3,0.3,Marketing Coordinator/Content Creator,DIGITAL-MEDIA
+10466583,DESIGNER,0.2,0.1,0.0,0.0,0.1,0.1,0.0,0.0,Teller,BANKING
+26790545,DESIGNER,0.8,0.55,0.0,0.0,0.1,0.1,0.9,0.85,Associate Graphic Design Intern,DESIGNER
+11958994,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Brow Waxing Expert,other
+30968749,DESIGNER,0.5,0.35,0.1,0.05,0.1,0.05,0.6,0.7,CAD Designer,DESIGNER
+20932019,DESIGNER,0.4,0.3,0.0,0.0,0.1,0.1,0.6,0.55,CAD Designer,DESIGNER
+51681660,DESIGNER,0.0,0.1,0.0,0.0,0.0,0.1,0.2,0.1,"Sous Chef, Holiday Inn West Yellowstone",CHEF
+34657584,DESIGNER,0.4,0.5,0.0,0.0,0.7,0.7,0.2,0.2,Construction Management Specialist,CONSTRUCTION
+15471999,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Beauty Advisor,other
+18979238,DESIGNER,0.0,0.1,0.0,0.0,0.0,0.0,0.9,0.85,Office Assistant,other
+26622051,DESIGNER,0.6,0.5,0.0,0.0,0.2,0.25,0.7,0.7,CAD Designer,DESIGNER
+22675694,DESIGNER,0.8,0.65,0.0,0.0,0.9,0.7,0.9,0.8,Packaging Graphic Designer,DESIGNER
+25023614,DESIGNER,0.7,0.5,0.0,0.0,0.2,0.2,1.0,0.8,Kitchen and Bath Designer,DESIGNER
+20390397,DESIGNER,0.8,0.5,0.1,0.15,0.2,0.1,0.8,0.6,Electrical Designer,DESIGNER
+17199951,DESIGNER,0.6,0.55,0.0,0.0,0.3,0.15,0.8,0.8,Senior Construction Estimator,CONSTRUCTION
+14743911,DESIGNER,0.2,0.1,0.0,0.0,0.0,0.0,0.7,0.35,Sr IT Service Desk Specialist,other
+24455357,DESIGNER,0.1,0.15,0.1,0.05,0.0,0.0,0.6,0.5,Bilingual Spanish Administrative Assistant,other
+91153752,DESIGNER,1.0,1.0,0.1,0.05,0.9,0.7,1.0,0.95,Senior Product Designer,DESIGNER
+14528265,DESIGNER,0.3,0.55,0.0,0.0,0.3,0.25,0.3,0.5,Welder Advanced - Level 3,other
+18460045,DESIGNER,0.5,0.4,0.1,0.05,0.1,0.05,0.6,0.6,Associate Graphic Design Intern,DESIGNER
+20986595,DESIGNER,0.1,0.1,0.0,0.0,0.1,0.05,0.3,0.25,Associate Graphic Design Intern,DESIGNER
+20748926,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Project Coordinator Intern,other
+32532982,DESIGNER,0.7,0.5,0.1,0.05,0.1,0.15,0.8,0.7,Senior Piping Designer,DESIGNER
+34317538,DESIGNER,0.6,0.45,0.0,0.0,0.0,0.1,1.0,0.8,Senior Product Designer,DESIGNER
+19195747,DESIGNER,0.4,0.2,0.0,0.05,0.0,0.0,0.7,0.55,Interior Design Junior Designer,DESIGNER
+12547982,DESIGNER,0.5,0.4,0.0,0.1,0.1,0.1,0.7,0.55,Interior Design Junior Designer,DESIGNER
+94417768,DESIGNER,0.4,0.3,0.1,0.1,0.1,0.05,0.8,0.75,CAD Designer,DESIGNER
+24655918,DESIGNER,0.7,0.6,0.0,0.0,0.3,0.2,0.8,0.75,Associate Graphic Design Intern,DESIGNER
+27497542,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,"Store Director- Las Vegas, NV (Bellagio)",other
+62312955,DESIGNER,0.9,0.65,0.0,0.0,0.4,0.4,0.9,0.85,Associate Graphic Design Intern,DESIGNER
+22506245,DESIGNER,0.5,0.45,0.0,0.0,0.1,0.1,0.9,0.55,Associate Graphic Design Intern,DESIGNER
+28663949,DESIGNER,1.0,0.75,0.0,0.0,0.4,0.25,0.9,0.9,Interior Designer,DESIGNER
+39434376,DESIGNER,0.6,0.6,0.0,0.0,0.9,0.65,0.4,0.45,Lifeguard,other
+13998435,DESIGNER,0.9,0.7,0.0,0.0,0.4,0.35,0.9,0.75,Interior Designer,DESIGNER
+30965258,DESIGNER,0.4,0.3,0.0,0.0,0.0,0.05,0.7,0.45,Associate Graphic Design Intern,DESIGNER
+18835363,DESIGNER,0.1,0.05,0.0,0.0,0.0,0.0,0.2,0.1,Zapier/Airtable Automation Consultant (Remote) - Education Start-up,CONSULTANT
+26503829,DESIGNER,0.5,0.45,0.0,0.0,0.2,0.1,0.9,0.7,Apparel Designer,DESIGNER
+18198627,DESIGNER,0.3,0.2,0.0,0.0,0.2,0.15,0.3,0.2,Packaging Graphic Designer,DESIGNER
+39252859,DESIGNER,0.8,0.6,0.1,0.05,0.0,0.0,0.9,0.7,Associate Graphic Design Intern,DESIGNER
+34051710,DESIGNER,0.3,0.3,0.0,0.05,0.3,0.15,0.2,0.25,Communications Manager,PUBLIC-RELATIONS
+37664296,DESIGNER,1.0,0.85,0.0,0.0,0.3,0.35,1.0,0.95,Senior Product Designer,DESIGNER
+21916744,DESIGNER,0.2,0.2,0.0,0.05,0.0,0.05,0.8,0.6,Digital Media Coordinator,DIGITAL-MEDIA
+15425154,DESIGNER,0.4,0.35,0.1,0.15,0.2,0.15,0.5,0.4,Associate Graphic Design Intern,DESIGNER
+24285142,DESIGNER,0.4,0.45,0.0,0.0,0.2,0.1,0.6,0.65,Associate Graphic Design Intern,DESIGNER
+24583187,DESIGNER,0.8,0.8,0.0,0.0,0.7,0.55,0.9,0.95,Senior Interior Designer,DESIGNER
+29865476,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Sr Customer Service Representative,other
+25949631,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Marketing Content Specialist,DIGITAL-MEDIA
+21283733,DESIGNER,0.6,0.35,0.0,0.05,0.0,0.1,0.4,0.5,Project Support Specialist / Graphic Designer,DESIGNER
+51018476,DESIGNER,0.3,0.15,0.0,0.0,0.1,0.1,0.6,0.7,CAD Designer,DESIGNER
+13014900,DESIGNER,0.5,0.35,0.1,0.05,0.1,0.1,0.9,0.7,Associate Graphic Design Intern,DESIGNER
+44145704,DESIGNER,0.5,0.25,0.0,0.0,0.0,0.0,0.5,0.35,Instructional Designer,DESIGNER
+18795567,DESIGNER,0.9,0.8,0.0,0.0,0.3,0.2,0.9,0.85,CAD Designer,DESIGNER
+42384185,DESIGNER,0.9,0.7,0.0,0.0,0.2,0.15,0.9,0.85,Associate Graphic Design Intern,DESIGNER
+26942552,DESIGNER,0.1,0.15,0.0,0.0,0.0,0.0,0.8,0.5,Part Time Sales Associate- CALVIN KLEIN,SALES
+67645662,DESIGNER,0.2,0.35,0.0,0.0,0.1,0.15,0.6,0.6,"Electrical Designer/Drafter, Knoxville",DESIGNER
+34511655,DESIGNER,0.8,0.5,0.0,0.0,0.3,0.25,0.7,0.5,Associate Graphic Design Intern,DESIGNER
+37695494,DESIGNER,0.9,0.85,0.2,0.1,0.7,0.65,0.8,0.75,CAD Designer,DESIGNER
+93301686,DESIGNER,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,Resource Efficiency Manager - 1919501,other
+36856210,INFORMATION-TECHNOLOGY,0.7,0.5,0.0,0.0,0.2,0.15,0.5,0.5,Senior Systems Administrator,INFORMATION-TECHNOLOGY
+21780877,INFORMATION-TECHNOLOGY,0.5,0.35,0.0,0.05,0.1,0.15,0.7,0.5,HR Digital Solutions Functional Business Analyst,HR
+33241454,INFORMATION-TECHNOLOGY,0.4,0.45,0.1,0.05,0.1,0.2,0.6,0.7,Desktop Support Specialist,INFORMATION-TECHNOLOGY
+25990239,INFORMATION-TECHNOLOGY,0.9,0.5,0.1,0.05,0.7,0.45,0.6,0.5,Desktop Support Technician (multiple positions),INFORMATION-TECHNOLOGY
+16899268,INFORMATION-TECHNOLOGY,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Telecom Business Support Systems Implementation Project Manager,other
+91635250,INFORMATION-TECHNOLOGY,0.9,0.8,0.1,0.15,0.4,0.35,0.8,0.65,Technical Support Analyst,INFORMATION-TECHNOLOGY
+19796840,INFORMATION-TECHNOLOGY,0.2,0.2,0.0,0.0,0.3,0.15,0.3,0.25,QAD Support Analyst,other
+15651486,INFORMATION-TECHNOLOGY,0.8,0.75,0.0,0.0,0.2,0.3,0.7,0.7,Technical Support Analyst,INFORMATION-TECHNOLOGY
+52246737,INFORMATION-TECHNOLOGY,0.7,0.6,0.0,0.05,0.6,0.5,0.6,0.6,Network Administrator,INFORMATION-TECHNOLOGY
+12045067,INFORMATION-TECHNOLOGY,0.0,0.0,0.1,0.05,0.0,0.0,0.1,0.25,SATCOM Analyst,other
+13836471,INFORMATION-TECHNOLOGY,0.6,0.55,0.2,0.1,0.1,0.1,0.7,0.55,Systems Administrator,INFORMATION-TECHNOLOGY
+14789139,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.15,"Project Manager, Design & Construction - USDS",CONSTRUCTION
+36434348,INFORMATION-TECHNOLOGY,0.2,0.35,0.0,0.0,0.1,0.1,0.2,0.25,Database Developer,other
+27536013,INFORMATION-TECHNOLOGY,0.1,0.15,0.0,0.0,0.1,0.1,0.1,0.05,Oracle Fusion Financial Functional Consultant,CONSULTANT
+18301617,INFORMATION-TECHNOLOGY,0.6,0.7,0.1,0.05,0.4,0.35,0.7,0.7,Technical Support Analyst,INFORMATION-TECHNOLOGY
+24913648,INFORMATION-TECHNOLOGY,1.0,0.85,0.0,0.0,0.3,0.45,0.8,0.65,Technical Support Analyst,INFORMATION-TECHNOLOGY
+26801767,INFORMATION-TECHNOLOGY,0.2,0.35,0.0,0.15,0.0,0.05,0.5,0.3,Estimator / Project Manager,CONSTRUCTION
+27372171,INFORMATION-TECHNOLOGY,0.9,0.75,0.1,0.1,0.7,0.6,0.5,0.6,Technical Support Analyst,INFORMATION-TECHNOLOGY
+91697974,INFORMATION-TECHNOLOGY,0.0,0.2,0.1,0.05,0.2,0.3,0.0,0.0,Executive Assistant,other
+28672970,INFORMATION-TECHNOLOGY,0.7,0.55,0.0,0.0,0.4,0.35,0.8,0.6,Technical Support Analyst,INFORMATION-TECHNOLOGY
+66832845,INFORMATION-TECHNOLOGY,0.7,0.7,0.0,0.0,0.5,0.5,0.7,0.7,"System Administrator (Direct Hire, On-Site, W2 Only)",other
+25207620,INFORMATION-TECHNOLOGY,0.7,0.6,0.1,0.05,0.5,0.45,0.7,0.65,Technical Support Analyst,INFORMATION-TECHNOLOGY
+41344156,INFORMATION-TECHNOLOGY,0.0,0.1,0.1,0.1,0.0,0.05,0.2,0.2,Salesforce Administrator,other
+68460556,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.1,GC Retail Operations Associate Store 440,other
+10247517,INFORMATION-TECHNOLOGY,0.9,0.6,0.0,0.0,0.1,0.15,0.9,0.8,Technical Support Analyst,INFORMATION-TECHNOLOGY
+25959103,INFORMATION-TECHNOLOGY,0.7,0.7,0.0,0.0,0.4,0.25,0.6,0.55,Information Technology Support Specialist,INFORMATION-TECHNOLOGY
+13385306,INFORMATION-TECHNOLOGY,0.1,0.1,0.0,0.0,0.0,0.05,0.1,0.15,File Net Developer (remote),other
+38753827,INFORMATION-TECHNOLOGY,0.7,0.55,0.0,0.0,0.3,0.2,0.4,0.6,Network Administrator with Security Clearance,INFORMATION-TECHNOLOGY
+17681064,INFORMATION-TECHNOLOGY,0.2,0.1,0.0,0.0,0.1,0.05,0.0,0.1,Oracle Xstore POS Lead Consultant,CONSULTANT
+25905275,INFORMATION-TECHNOLOGY,0.6,0.5,0.0,0.0,0.4,0.3,0.7,0.75,End User Technical Support Analyst,INFORMATION-TECHNOLOGY
+11580408,INFORMATION-TECHNOLOGY,0.7,0.65,0.0,0.0,0.1,0.05,0.7,0.5,Technical Support Analyst,INFORMATION-TECHNOLOGY
+19201175,INFORMATION-TECHNOLOGY,0.3,0.35,0.0,0.0,0.3,0.25,0.6,0.5,Level 2 Help Desk Technician,INFORMATION-TECHNOLOGY
+12635195,INFORMATION-TECHNOLOGY,0.8,0.65,0.0,0.05,0.2,0.2,0.4,0.25,Desktop Support Technician (multiple positions),INFORMATION-TECHNOLOGY
+32959732,INFORMATION-TECHNOLOGY,0.2,0.15,0.0,0.0,0.0,0.0,0.6,0.5,Sr. Enterprise Applications Analyst,other
+17688766,INFORMATION-TECHNOLOGY,0.8,0.65,0.1,0.05,0.4,0.45,0.5,0.6,"System Administrator (Direct Hire, On-Site, W2 Only)",other
+20024870,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Communications Manager,PUBLIC-RELATIONS
+22450718,INFORMATION-TECHNOLOGY,0.6,0.55,0.0,0.0,0.2,0.2,0.6,0.4,Systems Administrator,INFORMATION-TECHNOLOGY
+46260230,INFORMATION-TECHNOLOGY,0.8,0.7,0.0,0.0,0.2,0.35,0.9,0.65,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+10839851,INFORMATION-TECHNOLOGY,0.5,0.65,0.1,0.05,0.7,0.65,0.7,0.75,Desktop Support Specialist,INFORMATION-TECHNOLOGY
+18752129,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Future Opening: Lead Teacher,TEACHER
+37764298,INFORMATION-TECHNOLOGY,0.5,0.35,0.0,0.05,0.1,0.1,0.8,0.6,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+90867631,INFORMATION-TECHNOLOGY,0.8,0.7,0.0,0.0,0.3,0.2,0.7,0.7,Technical Support Analyst,INFORMATION-TECHNOLOGY
+17641670,INFORMATION-TECHNOLOGY,0.9,0.7,0.0,0.0,0.7,0.4,0.7,0.6,Technical Support Analyst,INFORMATION-TECHNOLOGY
+24889109,INFORMATION-TECHNOLOGY,0.8,0.7,0.0,0.0,0.5,0.5,0.8,0.65,Network Administrator with Security Clearance,INFORMATION-TECHNOLOGY
+24083609,INFORMATION-TECHNOLOGY,0.2,0.15,0.0,0.0,0.0,0.0,0.2,0.4,SATCOM Analyst,other
+24038620,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.05,0.0,0.0,0.3,0.4,Sr. Enterprise Applications Analyst,other
+29051656,INFORMATION-TECHNOLOGY,0.0,0.15,0.0,0.05,0.1,0.1,0.0,0.2,SR Oracle DBA,other
+20237244,INFORMATION-TECHNOLOGY,0.8,0.65,0.1,0.1,0.5,0.5,0.6,0.6,Information Technology Security Analyst,INFORMATION-TECHNOLOGY
+20001721,INFORMATION-TECHNOLOGY,0.3,0.2,0.0,0.0,0.2,0.2,0.5,0.25,Records Coordinator (Hybrid),other
+92069209,INFORMATION-TECHNOLOGY,0.8,0.55,0.0,0.05,0.2,0.2,0.7,0.65,Network Administrator with Security Clearance,INFORMATION-TECHNOLOGY
+13405733,INFORMATION-TECHNOLOGY,0.0,0.05,0.1,0.05,0.0,0.0,0.2,0.15,Salesforce Administrator,other
+28697203,INFORMATION-TECHNOLOGY,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.1,Program Manager,other
+28035460,INFORMATION-TECHNOLOGY,0.5,0.35,0.0,0.05,0.1,0.2,0.2,0.15,Information Technology Support Specialist,INFORMATION-TECHNOLOGY
+21283365,INFORMATION-TECHNOLOGY,0.5,0.3,0.0,0.0,0.2,0.25,0.6,0.4,Systems Administrator,INFORMATION-TECHNOLOGY
+17987433,INFORMATION-TECHNOLOGY,0.2,0.1,0.1,0.05,0.1,0.1,0.0,0.05,Manufacturing Associate,other
+10553553,INFORMATION-TECHNOLOGY,0.8,0.7,0.0,0.0,0.5,0.4,0.7,0.6,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+15118506,INFORMATION-TECHNOLOGY,0.5,0.5,0.0,0.0,0.3,0.25,0.4,0.6,Technical Support Analyst,INFORMATION-TECHNOLOGY
+18176523,INFORMATION-TECHNOLOGY,0.8,0.7,0.0,0.0,0.7,0.55,0.6,0.5,"System Administrator (Direct Hire, On-Site, W2 Only)",other
+24020470,INFORMATION-TECHNOLOGY,0.7,0.4,0.0,0.1,0.1,0.2,0.7,0.65,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+70089206,INFORMATION-TECHNOLOGY,0.1,0.1,0.0,0.05,0.0,0.0,0.3,0.2,"URGENT NEED - SOA Developer @ Chicago, IL - HYBRID",other
+27770859,INFORMATION-TECHNOLOGY,0.8,0.6,0.0,0.0,0.5,0.3,0.7,0.7,Desktop Support Technician (multiple positions),INFORMATION-TECHNOLOGY
+57002858,INFORMATION-TECHNOLOGY,0.9,0.7,0.1,0.05,0.4,0.35,0.6,0.65,Systems Administrator,INFORMATION-TECHNOLOGY
+13477922,INFORMATION-TECHNOLOGY,0.8,0.7,0.0,0.0,0.5,0.6,0.8,0.65,Technical Support Analyst,INFORMATION-TECHNOLOGY
+28126340,INFORMATION-TECHNOLOGY,0.2,0.15,0.1,0.1,0.2,0.1,0.0,0.1,PHP Developer-Herndon VA,other
+37242217,INFORMATION-TECHNOLOGY,0.2,0.15,0.1,0.05,0.0,0.05,0.4,0.2,Project Support Specialist / Graphic Designer,DESIGNER
+10089434,INFORMATION-TECHNOLOGY,0.7,0.7,0.0,0.05,0.4,0.4,0.8,0.7,"System Administrator (Direct Hire, On-Site, W2 Only)",other
+11957080,INFORMATION-TECHNOLOGY,0.7,0.75,0.1,0.05,0.2,0.2,0.7,0.6,Level 2 Help Desk Technician,INFORMATION-TECHNOLOGY
+35325329,INFORMATION-TECHNOLOGY,0.1,0.05,0.0,0.0,0.0,0.0,0.3,0.15,HR Digital Solutions Functional Business Analyst,HR
+10840430,INFORMATION-TECHNOLOGY,0.2,0.25,0.0,0.0,0.0,0.0,0.1,0.15,SATCOM Analyst,other
+64017585,INFORMATION-TECHNOLOGY,0.1,0.05,0.0,0.0,0.0,0.0,0.6,0.35,Leasing Professional - Copper 87,other
+19850482,INFORMATION-TECHNOLOGY,0.6,0.4,0.1,0.05,0.0,0.0,0.7,0.65,Technical Support Analyst,INFORMATION-TECHNOLOGY
+52618188,INFORMATION-TECHNOLOGY,0.1,0.05,0.0,0.0,0.0,0.05,0.4,0.35,"Facility Associate, Project Role",other
+28897981,INFORMATION-TECHNOLOGY,0.5,0.5,0.0,0.0,0.4,0.3,0.6,0.6,End User Technical Support Analyst,INFORMATION-TECHNOLOGY
+51639418,INFORMATION-TECHNOLOGY,0.2,0.2,0.1,0.05,0.0,0.0,0.5,0.6,"Data Architect, Senior with Security Clearance",other
+20674668,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.1,Drupal Developer,other
+23527321,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.05,0.0,0.0,0.1,0.05,PEPI Manager - IT M&A (Open to all US locations),other
+18159866,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.05,Oracle Services - Cloud SCM Manufacturing - Manager - Tech Consulting - Open Location,other
+22776912,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.3,Estimator / Project Manager,CONSTRUCTION
+23864648,INFORMATION-TECHNOLOGY,0.7,0.5,0.0,0.0,0.2,0.15,0.5,0.4,"System Administrator (Direct Hire, On-Site, W2 Only)",other
+18187364,INFORMATION-TECHNOLOGY,0.0,0.25,0.0,0.0,0.4,0.25,0.0,0.15,Database Administrator,other
+83816738,INFORMATION-TECHNOLOGY,0.1,0.05,0.0,0.0,0.1,0.1,0.0,0.05,Java Full Stack Developer with React JS,other
+20824105,INFORMATION-TECHNOLOGY,0.4,0.45,0.1,0.1,0.3,0.2,0.5,0.6,Site Reliability Engineer - REMOTE,ENGINEERING
+33381211,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Director of Customer Support,other
+16533554,INFORMATION-TECHNOLOGY,0.8,0.7,0.0,0.0,0.7,0.5,0.7,0.65,Technical Support Analyst,INFORMATION-TECHNOLOGY
+20879311,INFORMATION-TECHNOLOGY,0.7,0.7,0.0,0.0,0.3,0.25,0.6,0.55,Systems Administrator,INFORMATION-TECHNOLOGY
+31111279,INFORMATION-TECHNOLOGY,0.2,0.2,0.0,0.05,0.1,0.1,0.2,0.15,Systems Administrator,INFORMATION-TECHNOLOGY
+17111768,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.4,Accounting Manager,ACCOUNTANT
+11584809,INFORMATION-TECHNOLOGY,1.0,0.65,0.0,0.0,0.2,0.1,0.9,0.65,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+20408458,INFORMATION-TECHNOLOGY,0.7,0.75,0.0,0.0,0.2,0.15,0.5,0.6,Technical Support Analyst,INFORMATION-TECHNOLOGY
+91121135,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Personal Assistant,other
+24230851,INFORMATION-TECHNOLOGY,0.1,0.05,0.2,0.1,0.1,0.0,0.2,0.1,GC Retail Operations Associate Store 440,other
+40018190,INFORMATION-TECHNOLOGY,0.8,0.75,0.1,0.1,0.4,0.5,0.6,0.7,Level 2 Help Desk Technician,INFORMATION-TECHNOLOGY
+16186411,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.05,(only W2) .NET Back End or Full Stack Developer,other
+29975124,INFORMATION-TECHNOLOGY,0.0,0.15,0.0,0.05,0.0,0.05,0.2,0.15,Senior Cassandra Consultant,CONSULTANT
+26746496,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.05,(only W2) .NET Back End or Full Stack Developer,other
+89413122,INFORMATION-TECHNOLOGY,0.3,0.25,0.0,0.0,0.2,0.25,0.2,0.15,Digital Forensics Analyst,other
+12334140,INFORMATION-TECHNOLOGY,0.5,0.5,0.0,0.05,0.5,0.45,0.2,0.3,Sr IT Service Desk Specialist,other
+10641230,INFORMATION-TECHNOLOGY,0.5,0.3,0.1,0.1,0.1,0.15,0.8,0.7,Desktop Support Eng. ( Windows/Linux/Mac OS ) - Hybrid - Austin TX 78744 - 2 days office,INFORMATION-TECHNOLOGY
+10265057,INFORMATION-TECHNOLOGY,0.1,0.1,0.0,0.0,0.1,0.05,0.0,0.05,Summer Intern - Hardware Technician,other
+30223363,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.1,Digital Marketing - Business Analyst,DIGITAL-MEDIA
+15791766,INFORMATION-TECHNOLOGY,0.8,0.75,0.0,0.0,0.7,0.55,0.9,0.65,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+29075857,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.1,Corporate Communications Manager 2,PUBLIC-RELATIONS
+12763627,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.1,0.05,0.0,0.05,Software Developer,other
+39718499,INFORMATION-TECHNOLOGY,0.0,0.0,0.2,0.1,0.0,0.0,0.0,0.0,Leasing Professional - Copper 87,other
+27058381,INFORMATION-TECHNOLOGY,0.9,0.7,0.1,0.05,0.3,0.3,0.5,0.5,Network Administrator with Security Clearance,INFORMATION-TECHNOLOGY
+25857360,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Executive Assistant,other
+26768723,INFORMATION-TECHNOLOGY,0.8,0.65,0.1,0.1,0.6,0.45,0.9,0.7,Desktop Support Eng. ( Windows/Linux/Mac OS ) - Hybrid - Austin TX 78744 - 2 days office,INFORMATION-TECHNOLOGY
+31243710,INFORMATION-TECHNOLOGY,0.8,0.75,0.1,0.1,0.6,0.4,0.7,0.6,Technical Support Analyst,INFORMATION-TECHNOLOGY
+15297298,INFORMATION-TECHNOLOGY,0.2,0.2,0.0,0.0,0.0,0.0,0.3,0.4,Systems Administrator,INFORMATION-TECHNOLOGY
+27295996,INFORMATION-TECHNOLOGY,0.7,0.65,0.0,0.0,0.4,0.25,0.7,0.6,"System Administrator (Direct Hire, On-Site, W2 Only)",other
+39413067,INFORMATION-TECHNOLOGY,0.5,0.5,0.1,0.1,0.2,0.2,0.5,0.65,Manufacturing IT Systems Administrator,INFORMATION-TECHNOLOGY
+48037995,INFORMATION-TECHNOLOGY,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,"Pharmacy Technician | Out Patient Pharmacy | Day/Evening Shift | $5,000 Sign On Bonus",HEALTHCARE
+15802627,INFORMATION-TECHNOLOGY,0.8,0.65,0.0,0.0,0.1,0.05,0.5,0.55,Information Technology Administrator,INFORMATION-TECHNOLOGY
+51363762,INFORMATION-TECHNOLOGY,0.7,0.65,0.0,0.05,0.3,0.4,0.5,0.5,Data Protection Technology Risk and Compliance Associate Director,other
+18067556,INFORMATION-TECHNOLOGY,0.2,0.1,0.0,0.0,0.1,0.05,0.1,0.1,TL Informatica Developer with Any State client experience,other
+27485716,INFORMATION-TECHNOLOGY,0.2,0.1,0.0,0.0,0.1,0.0,0.3,0.2,"Senior Manager, Supply Chain",other
+26480367,INFORMATION-TECHNOLOGY,0.9,0.8,0.0,0.0,0.7,0.6,0.7,0.75,Technical Support Analyst,INFORMATION-TECHNOLOGY
+81761658,INFORMATION-TECHNOLOGY,0.9,0.75,0.1,0.05,0.7,0.65,0.7,0.65,Technical Support Analyst,INFORMATION-TECHNOLOGY
+79541391,INFORMATION-TECHNOLOGY,0.2,0.15,0.0,0.1,0.0,0.05,0.1,0.25,Production Supervisor,other
+23666211,INFORMATION-TECHNOLOGY,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Summer Instructors,other
+12467531,TEACHER,0.8,0.85,0.0,0.05,0.0,0.0,1.0,0.9,Special Education Specialist,other
+19918523,TEACHER,0.9,0.9,0.0,0.0,0.0,0.0,0.9,0.9,Elementary School Teacher,TEACHER
+62184086,TEACHER,0.9,0.95,0.0,0.0,0.7,0.8,1.0,0.9,Daycare Teacher,TEACHER
+28063132,TEACHER,0.2,0.15,0.0,0.0,0.0,0.0,0.4,0.4,Business Development Account Manager,BUSINESS-DEVELOPMENT
+29797594,TEACHER,1.0,1.0,0.0,0.05,0.8,0.7,0.9,0.95,Special Education Teacher,TEACHER
+22408666,TEACHER,1.0,0.95,0.0,0.0,0.0,0.25,0.9,0.9,Certified Teacher,TEACHER
+13087952,TEACHER,1.0,1.0,0.1,0.05,0.3,0.45,0.9,0.95,Elementary School Teacher,TEACHER
+15850434,TEACHER,0.9,0.95,0.1,0.05,0.6,0.65,0.9,0.95,Special Education Teacher,TEACHER
+28772892,TEACHER,1.0,1.0,0.0,0.0,0.9,0.7,1.0,1.0,2nd Grade Teacher,TEACHER
+33704389,TEACHER,0.8,0.85,0.0,0.05,0.3,0.45,0.9,0.95,Elem. Life Skills Special Education Teacher,TEACHER
+16210888,TEACHER,0.9,0.9,0.0,0.05,0.6,0.4,0.9,0.95,2nd Grade Teacher,TEACHER
+38750659,TEACHER,0.5,0.55,0.0,0.0,0.0,0.1,0.9,0.9,Music Teacher at Propel Montour Middle School,TEACHER
+90363254,TEACHER,0.8,0.75,0.2,0.1,0.0,0.15,1.0,0.85,Senior Instructional Designer,DESIGNER
+66906212,TEACHER,1.0,0.95,0.0,0.0,0.6,0.5,1.0,1.0,TEACHER-SOCIAL STUDIES,TEACHER
+34745915,TEACHER,0.0,0.1,0.1,0.05,0.0,0.0,0.9,0.95,Customer Support Specialist,other
+34689720,TEACHER,0.5,0.35,0.0,0.05,0.1,0.05,0.9,0.95,"Teacher, Special Education/English",TEACHER
+48547319,TEACHER,0.8,0.85,0.0,0.0,0.0,0.25,0.8,0.8,Future Opening: Lead Teacher,TEACHER
+19464810,TEACHER,0.0,0.05,0.0,0.0,0.0,0.0,0.8,0.8,Member Account Specialist,other
+28086303,TEACHER,0.9,0.95,0.1,0.05,0.6,0.8,0.9,0.95,Special Education Teacher,TEACHER
+13855004,TEACHER,0.7,0.85,0.0,0.0,0.0,0.0,0.9,0.95,Special Education Specialist,other
+35421497,TEACHER,1.0,1.0,0.0,0.0,0.5,0.35,0.9,0.95,Special Education Teacher,TEACHER
+69005326,TEACHER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Service Aide (Multiple Locations throughout NYC) in Environmental Services Departments*,other
+18001081,TEACHER,1.0,1.0,0.0,0.05,0.6,0.75,1.0,1.0,Teacher Sp Ed - Res Interrelated - Special Education,TEACHER
+14958913,TEACHER,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.4,Registered Nurse,HEALTHCARE
+13296856,TEACHER,1.0,0.9,0.0,0.0,0.7,0.6,0.9,0.85,Certified Teacher,TEACHER
+63391085,TEACHER,0.2,0.35,0.0,0.0,0.0,0.0,1.0,0.95,MDE Teacher,TEACHER
+23939133,TEACHER,0.8,0.65,0.0,0.05,0.2,0.15,0.6,0.7,Special Education Teacher,TEACHER
+96547039,TEACHER,0.8,0.85,0.0,0.05,0.0,0.15,0.8,0.85,Future Opening: Lead Teacher,TEACHER
+22807104,TEACHER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Retail Associate,other
+23628651,TEACHER,0.1,0.05,0.0,0.05,0.0,0.0,0.7,0.55,Director of Marketing,other
+29486525,TEACHER,1.0,1.0,0.0,0.05,0.6,0.75,1.0,1.0,TEACHER-SCIENCE,TEACHER
+22510753,TEACHER,0.7,0.6,0.1,0.05,0.0,0.0,0.8,0.9,Special Education Teacher,TEACHER
+21773106,TEACHER,1.0,1.0,0.0,0.0,0.0,0.3,1.0,0.95,Special Education Teacher,TEACHER
+34465087,TEACHER,0.2,0.2,0.0,0.0,0.0,0.0,0.6,0.65,Preschool Teachers & Leads,TEACHER
+24791126,TEACHER,0.1,0.35,0.0,0.0,0.0,0.1,0.3,0.25,Chemist I,other
+15899269,TEACHER,0.6,0.6,0.0,0.0,0.0,0.05,1.0,0.9,Special Education Teacher,TEACHER
+37402097,TEACHER,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Patient Services Rep UC - Limerick,HEALTHCARE
+36206485,TEACHER,0.9,0.9,0.0,0.0,0.0,0.05,1.0,1.0,Teacher Sp Ed - Res Interrelated - Special Education,TEACHER
+36569713,TEACHER,0.8,0.85,0.0,0.05,0.2,0.4,0.9,0.9,Bilingual Teacher (Spanish),TEACHER
+28013287,TEACHER,0.8,0.75,0.0,0.05,0.1,0.0,0.9,0.95,Elementary School Teacher,TEACHER
+29267293,TEACHER,1.0,1.0,0.0,0.0,0.7,0.7,0.9,0.95,Teacher Grade 8 English Language Arts SY 2024-25,TEACHER
+45286020,TEACHER,1.0,0.9,0.0,0.05,0.1,0.25,1.0,1.0,2nd Grade Teacher,TEACHER
+13330982,TEACHER,0.7,0.65,0.0,0.0,0.0,0.05,1.0,0.85,Special Education Specialist,other
+22551979,TEACHER,0.7,0.75,0.0,0.0,0.1,0.05,1.0,0.95,"Adjunct Faculty, Physical Therapy",other
+29639533,TEACHER,0.9,0.95,0.1,0.05,0.7,0.85,0.9,0.95,Teacher Sp Ed - Res Interrelated - Special Education,TEACHER
+49285644,TEACHER,0.0,0.0,0.1,0.1,0.0,0.0,1.0,0.85,Recreation Assistant (Fitness),FITNESS
+16270906,TEACHER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Member Account Specialist,other
+27531694,TEACHER,0.4,0.5,0.0,0.0,0.0,0.0,1.0,0.95,Special Education Teacher,TEACHER
+74816727,TEACHER,0.9,0.5,0.0,0.05,0.0,0.0,0.9,0.95,Teacher,TEACHER
+23398843,TEACHER,0.4,0.25,0.0,0.0,0.0,0.0,0.8,0.7,Information Technology Project Manager,INFORMATION-TECHNOLOGY
+31552617,TEACHER,0.7,0.85,0.1,0.1,0.0,0.3,1.0,0.9,Certified Teacher,TEACHER
+19556300,TEACHER,0.6,0.75,0.0,0.0,0.0,0.0,1.0,0.95,3rd Grade Teacher – Wellington Elementary School (2024-2025) - Start Time 9:40,TEACHER
+66683238,TEACHER,0.5,0.6,0.1,0.1,0.1,0.1,0.9,0.95,3rd Grade Teacher - Tucson - 2024-2025,TEACHER
+17311685,TEACHER,0.9,0.95,0.0,0.05,0.0,0.05,1.0,1.0,Teacher Grade 8 English Language Arts SY 2024-25,TEACHER
+17481570,TEACHER,1.0,1.0,0.1,0.1,0.0,0.1,1.0,1.0,Learning Support Special Ed. Teacher,TEACHER
+22884757,TEACHER,0.5,0.6,0.0,0.0,0.0,0.0,1.0,0.95,GC Retail Lessons Lead Store 722,other
+58708773,TEACHER,0.7,0.8,0.0,0.05,0.5,0.55,0.6,0.6,Elementary School Teacher,TEACHER
+10527994,TEACHER,0.0,0.05,0.0,0.0,0.0,0.0,0.9,0.95,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+69532425,TEACHER,0.6,0.6,0.1,0.1,0.0,0.0,1.0,0.95,Teacher Grade 8 English Language Arts SY 2024-25,TEACHER
+20399718,TEACHER,0.9,0.9,0.0,0.0,0.2,0.1,1.0,1.0,Special Education Teacher,TEACHER
+19302310,TEACHER,0.9,0.85,0.0,0.05,0.2,0.15,0.9,0.95,Preschool Teachers & Leads,TEACHER
+51209395,TEACHER,0.2,0.15,0.0,0.0,0.0,0.0,0.7,0.8,"Supervisor, Billing",other
+22632070,TEACHER,1.0,0.95,0.1,0.05,0.9,0.75,1.0,0.9,Elem. Life Skills Special Education Teacher,TEACHER
+22056333,TEACHER,0.7,0.55,0.0,0.05,0.0,0.0,0.8,0.75,Preschool Teachers & Leads,TEACHER
+11336022,TEACHER,0.0,0.05,0.0,0.0,0.0,0.0,0.6,0.7,Airport Customer Service Agent (Part-Time Seasonal Agent),other
+11616482,TEACHER,0.7,0.55,0.0,0.1,0.1,0.1,1.0,0.9,24-25 SY Special Ed Teacher *Up to $2000/wk,TEACHER
+34033933,TEACHER,0.1,0.15,0.0,0.0,0.0,0.0,0.4,0.5,GC Retail Operations Associate Store 440,other
+21531811,TEACHER,0.9,0.8,0.0,0.05,0.2,0.3,0.9,0.85,Future Opening: Lead Teacher,TEACHER
+20626794,TEACHER,0.3,0.3,0.1,0.05,0.0,0.05,0.9,0.75,Preschool Teachers & Leads,TEACHER
+58665241,TEACHER,0.9,0.95,0.0,0.05,0.2,0.45,1.0,0.95,"Adjunct Faculty, Physical Therapy",other
+37660306,TEACHER,0.9,0.7,0.1,0.05,0.5,0.45,0.9,0.8,Schoool Security Attendant I - Kihei Elementary,other
+13583538,TEACHER,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Line Cook,CHEF
+20230207,TEACHER,0.8,0.9,0.1,0.05,0.2,0.1,1.0,0.85,Lifeguard,other
+28642819,TEACHER,1.0,1.0,0.0,0.0,0.0,0.2,1.0,0.95,Special Education Teacher,TEACHER
+16820422,TEACHER,0.1,0.25,0.0,0.0,0.0,0.0,0.9,0.85,"Basketball Videographer | Peachtree City, Atlanta",other
+29930479,TEACHER,0.9,0.85,0.1,0.05,0.0,0.0,1.0,0.95,Special Education Specialist,other
+25588694,TEACHER,0.7,0.7,0.0,0.0,0.3,0.35,0.8,0.9,Bilingual Teacher (Spanish),TEACHER
+86597425,TEACHER,0.6,0.45,0.0,0.0,0.1,0.05,1.0,1.0,"Temporary Tutor, Computer Science",TEACHER
+10909720,TEACHER,0.9,0.9,0.1,0.05,0.0,0.25,0.9,0.95,Preschool Teachers & Leads,TEACHER
+28933005,TEACHER,1.0,0.9,0.0,0.05,0.1,0.1,1.0,1.0,Special Education Teacher,TEACHER
+53129155,TEACHER,0.8,0.9,0.1,0.05,0.0,0.0,0.6,0.7,Special Education Self-Contained Teacher,TEACHER
+11943065,TEACHER,0.9,0.95,0.2,0.1,0.0,0.05,1.0,1.0,Special Education Teacher,TEACHER
+45987048,TEACHER,0.9,0.9,0.0,0.0,0.0,0.0,1.0,0.9,Southeast Per Diem Educational Consultant (K-5 Math),CONSULTANT
+99244405,TEACHER,0.3,0.35,0.1,0.05,0.0,0.0,1.0,0.8,GC Retail Lessons Lead Store 722,other
+32067700,TEACHER,0.9,0.75,0.0,0.0,0.0,0.0,0.9,0.85,Learning Support Special Ed. Teacher,TEACHER
+27126818,TEACHER,0.8,0.9,0.0,0.0,0.7,0.65,1.0,0.9,Lower School Teacher- First Grade,TEACHER
+19786924,TEACHER,0.8,0.75,0.0,0.0,0.0,0.0,0.9,0.9,Special Education Teacher,TEACHER
+70892619,TEACHER,0.8,0.7,0.0,0.0,0.0,0.0,0.9,0.95,Academic Tutor,TEACHER
+25729119,TEACHER,0.1,0.05,0.0,0.0,0.0,0.0,0.9,0.95,Academic Tutor,TEACHER
+58105060,TEACHER,0.6,0.8,0.1,0.1,0.0,0.0,1.0,0.95,GC Retail Lessons Lead Store 722,other
+12587973,TEACHER,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.1,Estimator / Project Manager,CONSTRUCTION
+21611212,TEACHER,0.8,0.5,0.0,0.0,0.0,0.0,0.9,0.8,Daycare Teacher,TEACHER
+21550454,TEACHER,1.0,1.0,0.0,0.0,0.0,0.05,1.0,1.0,Special Education Teacher,TEACHER
+86322251,TEACHER,1.0,0.95,0.0,0.0,0.7,0.6,1.0,0.9,Teacher - Science - High,TEACHER
+22968380,TEACHER,0.9,0.9,0.0,0.0,0.0,0.0,1.0,0.9,Certified Teacher,TEACHER
+10504237,TEACHER,0.7,0.85,0.0,0.0,0.1,0.05,0.8,0.85,Teacher Sp Ed - Res Interrelated - Special Education,TEACHER
+24240349,TEACHER,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Legal Assistant,other
+20478831,TEACHER,1.0,0.95,0.0,0.05,0.0,0.35,1.0,0.95,2nd Grade Teacher,TEACHER
+79663360,TEACHER,0.4,0.5,0.2,0.1,0.0,0.0,1.0,1.0,Assistant Property Manager,other
+76196367,TEACHER,0.9,0.95,0.0,0.0,0.4,0.5,0.9,0.95,2nd Grade Teacher,TEACHER
+27524018,TEACHER,0.8,0.9,0.0,0.05,0.0,0.05,1.0,0.95,Preschool Teachers & Leads,TEACHER
+27798860,TEACHER,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.2,"Electrical Engineer, Power",ENGINEERING
+65708020,BUSINESS-DEVELOPMENT,0.2,0.35,0.0,0.0,0.1,0.1,0.7,0.55,"Assistant Property Manager, Multifamily",other
+36805025,BUSINESS-DEVELOPMENT,0.6,0.4,0.0,0.0,0.2,0.2,0.4,0.3,Sr. Business Development Manager,BUSINESS-DEVELOPMENT
+13080868,BUSINESS-DEVELOPMENT,0.1,0.1,0.1,0.1,0.1,0.05,0.0,0.0,Market Grille Department Manager,other
+20748929,BUSINESS-DEVELOPMENT,0.2,0.2,0.0,0.0,0.2,0.1,0.1,0.1,Sr. Team Leader - Advisory & Business Development,BUSINESS-DEVELOPMENT
+26581830,BUSINESS-DEVELOPMENT,0.2,0.15,0.0,0.0,0.4,0.25,0.1,0.1,Business Development Assistant - Grocery,BUSINESS-DEVELOPMENT
+38688388,BUSINESS-DEVELOPMENT,0.5,0.3,0.1,0.05,0.2,0.2,0.4,0.4,Promotional Events Representative - Entry Level,other
+25397102,BUSINESS-DEVELOPMENT,0.2,0.2,0.0,0.0,0.3,0.2,0.0,0.0,Senior Operations Analyst,other
+12059198,BUSINESS-DEVELOPMENT,0.2,0.2,0.1,0.05,0.1,0.05,0.4,0.3,Account Executive Saa S - REMOTE,SALES
+10228751,BUSINESS-DEVELOPMENT,0.1,0.1,0.0,0.0,0.1,0.1,0.0,0.0,Corporate Recruiter (100% onsite),HR
+61677751,BUSINESS-DEVELOPMENT,0.4,0.45,0.0,0.0,0.3,0.25,0.3,0.3,Kool Logistics Business Development Manager,BUSINESS-DEVELOPMENT
+20553895,BUSINESS-DEVELOPMENT,0.3,0.15,0.0,0.0,0.2,0.2,0.2,0.15,"Sales Development Rep - Greenville, NC",SALES
+18757174,BUSINESS-DEVELOPMENT,0.4,0.2,0.1,0.05,0.0,0.0,0.2,0.2,Account Manager,other
+14726000,BUSINESS-DEVELOPMENT,0.0,0.05,0.0,0.0,0.1,0.15,0.0,0.0,Field Marketing Partner - Baton Rouge,other
+29208172,BUSINESS-DEVELOPMENT,0.3,0.25,0.0,0.0,0.2,0.2,0.7,0.4,Kool Logistics Business Development Manager,BUSINESS-DEVELOPMENT
+40792022,BUSINESS-DEVELOPMENT,0.4,0.35,0.0,0.0,0.0,0.2,0.4,0.3,Senior Director of Account Management,other
+17095812,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.3,Front End Entry Level,other
+27850777,BUSINESS-DEVELOPMENT,0.5,0.65,0.0,0.0,0.5,0.2,1.0,0.75,Business Development Lead,BUSINESS-DEVELOPMENT
+90629382,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Office Manager & Corporate Culture,other
+34797369,BUSINESS-DEVELOPMENT,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.05,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+98379112,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,AVP-Business Banking Relationship Manager - San Fernando Valley,BANKING
+37521676,BUSINESS-DEVELOPMENT,0.4,0.3,0.0,0.1,0.3,0.3,0.5,0.5,"Manager, MM Non-ERP Steel & Concrete",other
+10501991,BUSINESS-DEVELOPMENT,0.2,0.2,0.0,0.05,0.2,0.1,0.5,0.55,Sales Executive,SALES
+18293620,BUSINESS-DEVELOPMENT,0.5,0.3,0.1,0.1,0.1,0.15,0.5,0.45,Business Development Representative,BUSINESS-DEVELOPMENT
+19557384,BUSINESS-DEVELOPMENT,0.4,0.35,0.0,0.0,0.1,0.2,0.5,0.45,"Senior Manager, Supply Chain",other
+15423153,BUSINESS-DEVELOPMENT,0.2,0.1,0.0,0.0,0.2,0.2,0.1,0.2,Digital Marketing Coordinator,DIGITAL-MEDIA
+20357858,BUSINESS-DEVELOPMENT,0.2,0.35,0.1,0.05,0.2,0.3,0.4,0.25,Business Development Manager,BUSINESS-DEVELOPMENT
+12546838,BUSINESS-DEVELOPMENT,0.6,0.4,0.1,0.05,0.5,0.3,0.2,0.2,Business Development Manager,BUSINESS-DEVELOPMENT
+24647386,BUSINESS-DEVELOPMENT,0.3,0.25,0.1,0.05,0.2,0.1,0.1,0.15,Business Development Lead,BUSINESS-DEVELOPMENT
+23568641,BUSINESS-DEVELOPMENT,0.8,0.65,0.0,0.05,0.5,0.55,0.7,0.65,Associate Acquisition Client Executive,other
+22423839,BUSINESS-DEVELOPMENT,0.3,0.3,0.1,0.05,0.2,0.25,0.4,0.35,Director Global Sales (sell In),SALES
+19738730,BUSINESS-DEVELOPMENT,0.0,0.0,0.1,0.1,0.5,0.4,0.0,0.0,Line Cook,CHEF
+32531824,BUSINESS-DEVELOPMENT,0.2,0.2,0.0,0.0,0.1,0.05,0.0,0.05,Director of Marketing,other
+34046031,BUSINESS-DEVELOPMENT,0.3,0.2,0.2,0.1,0.2,0.25,0.1,0.2,Corporate Recruiter (100% onsite),HR
+14825300,BUSINESS-DEVELOPMENT,0.4,0.3,0.0,0.0,0.3,0.2,0.5,0.4,Business Development Intern,BUSINESS-DEVELOPMENT
+37391947,BUSINESS-DEVELOPMENT,0.0,0.0,0.1,0.1,0.1,0.05,0.0,0.0,Retail Procurement Assistant,other
+26896699,BUSINESS-DEVELOPMENT,0.7,0.6,0.0,0.05,0.5,0.3,0.9,0.75,Sales Executive,SALES
+11289482,BUSINESS-DEVELOPMENT,0.0,0.1,0.1,0.05,0.0,0.1,0.0,0.0,Senior Private Banker,BANKING
+29908929,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.05,0.0,0.05,0.0,0.0,SPEN Producer Assistant,other
+10704573,BUSINESS-DEVELOPMENT,0.2,0.3,0.0,0.0,0.1,0.05,0.4,0.35,Service Now Business Development Director,BUSINESS-DEVELOPMENT
+14990354,BUSINESS-DEVELOPMENT,0.1,0.15,0.0,0.05,0.1,0.15,0.7,0.4,Director of Strategic Alliances,other
+24964303,BUSINESS-DEVELOPMENT,0.6,0.4,0.1,0.05,0.1,0.3,0.5,0.5,Service Now Business Development Director,BUSINESS-DEVELOPMENT
+82118447,BUSINESS-DEVELOPMENT,0.4,0.3,0.0,0.0,0.4,0.3,0.7,0.45,Business Development Lead,BUSINESS-DEVELOPMENT
+18236085,BUSINESS-DEVELOPMENT,0.2,0.2,0.0,0.05,0.1,0.2,0.2,0.25,Territory Manager - GI Sales - Massachusetts,SALES
+29825044,BUSINESS-DEVELOPMENT,0.3,0.45,0.1,0.05,0.5,0.5,0.1,0.05,BRAND MARKETING & COMMUNICATIONS MANAGER (HEATING / WATER HEATING),PUBLIC-RELATIONS
+77576845,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,Aviation Firefighter - Driver/Operator,AVIATION
+39237915,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.1,0.05,0.1,0.15,Relationship Strategist Sr. - PNC Private Bank,BANKING
+28916894,BUSINESS-DEVELOPMENT,0.2,0.2,0.0,0.0,0.4,0.3,0.4,0.3,Business Development - IWP Investment Advisory,BUSINESS-DEVELOPMENT
+26278597,BUSINESS-DEVELOPMENT,0.1,0.1,0.0,0.05,0.1,0.05,0.1,0.05,"Manager, MM Non-ERP Steel & Concrete",other
+80275976,BUSINESS-DEVELOPMENT,0.2,0.15,0.0,0.05,0.1,0.1,0.3,0.3,Product Manager (Construction or Building Materials exp. req.),CONSTRUCTION
+11088337,BUSINESS-DEVELOPMENT,0.2,0.15,0.0,0.0,0.0,0.05,0.1,0.15,Digital Coordinator,other
+23396633,BUSINESS-DEVELOPMENT,0.1,0.15,0.0,0.0,0.1,0.05,0.2,0.1,Head of ISV and Tech Alliances,other
+12814706,BUSINESS-DEVELOPMENT,0.3,0.25,0.1,0.1,0.3,0.2,0.5,0.55,"Sales Representative, Residential Repaint, (Bilingual-Spanish)",SALES
+39875803,BUSINESS-DEVELOPMENT,0.3,0.25,0.0,0.0,0.6,0.35,0.4,0.4,Business Development - IWP Investment Advisory,BUSINESS-DEVELOPMENT
+30938994,BUSINESS-DEVELOPMENT,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.05,Promotional Events Representative - Entry Level,other
+16694152,BUSINESS-DEVELOPMENT,0.6,0.5,0.0,0.0,0.5,0.4,0.9,0.7,Business Development - IWP Investment Advisory,BUSINESS-DEVELOPMENT
+15233524,BUSINESS-DEVELOPMENT,0.3,0.15,0.0,0.05,0.2,0.1,0.1,0.15,Branch Intern,other
+81310245,BUSINESS-DEVELOPMENT,0.5,0.25,0.1,0.05,0.3,0.25,0.1,0.25,Business Development Officer NY/NJ,BUSINESS-DEVELOPMENT
+22025574,BUSINESS-DEVELOPMENT,0.2,0.1,0.0,0.05,0.5,0.35,0.0,0.0,Can't see what you're looking for? Join our Non-Recruiter Community,HR
+13888506,BUSINESS-DEVELOPMENT,0.2,0.3,0.0,0.05,0.0,0.2,0.3,0.3,Digital Media Coordinator,DIGITAL-MEDIA
+79759716,BUSINESS-DEVELOPMENT,0.1,0.15,0.0,0.05,0.1,0.1,0.0,0.0,Public Relations Summer Intern,PUBLIC-RELATIONS
+10541358,BUSINESS-DEVELOPMENT,0.0,0.1,0.0,0.0,0.0,0.05,0.0,0.0,Media Public Relations Specialist,PUBLIC-RELATIONS
+31638814,BUSINESS-DEVELOPMENT,0.2,0.15,0.0,0.05,0.0,0.0,0.7,0.55,Promotional Events Representative - Entry Level,other
+25370801,BUSINESS-DEVELOPMENT,0.5,0.35,0.1,0.05,0.2,0.2,0.3,0.4,Business Development Manager,BUSINESS-DEVELOPMENT
+27796199,BUSINESS-DEVELOPMENT,0.4,0.45,0.0,0.0,0.5,0.4,0.2,0.35,Sales Manager - Hilton Vancouver,SALES
+10289113,BUSINESS-DEVELOPMENT,0.2,0.15,0.0,0.05,0.0,0.15,0.3,0.3,Service Now Business Development Director,BUSINESS-DEVELOPMENT
+27219200,BUSINESS-DEVELOPMENT,0.6,0.6,0.0,0.05,0.4,0.35,0.7,0.6,Power-Business Development Manager,BUSINESS-DEVELOPMENT
+10235211,BUSINESS-DEVELOPMENT,0.0,0.1,0.0,0.0,0.0,0.0,0.1,0.1,Chief Operating Officer - Rebuild Local News,other
+14287992,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Senior Accountant,ACCOUNTANT
+47067533,BUSINESS-DEVELOPMENT,0.8,0.7,0.0,0.05,0.5,0.55,1.0,0.9,Business Development Specialist,BUSINESS-DEVELOPMENT
+14241621,BUSINESS-DEVELOPMENT,0.0,0.0,0.1,0.05,0.0,0.0,0.1,0.1,General Manager,other
+27213082,BUSINESS-DEVELOPMENT,0.1,0.15,0.0,0.0,0.2,0.25,0.0,0.0,"Area Director of Sales, Lodging",SALES
+31813535,BUSINESS-DEVELOPMENT,0.1,0.15,0.0,0.0,0.2,0.2,0.0,0.0,"Area Director of Sales, Lodging",SALES
+17115815,BUSINESS-DEVELOPMENT,0.6,0.45,0.1,0.05,0.2,0.15,0.7,0.75,New Business Development Representative,BUSINESS-DEVELOPMENT
+20317319,BUSINESS-DEVELOPMENT,0.5,0.45,0.0,0.0,0.2,0.3,0.3,0.4,General Manager - Fitness,FITNESS
+38007664,BUSINESS-DEVELOPMENT,0.1,0.25,0.0,0.0,0.2,0.15,0.4,0.3,Sales Manager,SALES
+24412546,BUSINESS-DEVELOPMENT,0.1,0.15,0.1,0.05,0.2,0.15,0.0,0.0,Public Relations Intern,PUBLIC-RELATIONS
+29014805,BUSINESS-DEVELOPMENT,0.0,0.05,0.0,0.0,0.1,0.1,0.2,0.25,Attorney Integration & Professional Development Manager,other
+12377803,BUSINESS-DEVELOPMENT,0.2,0.25,0.0,0.0,0.0,0.1,0.0,0.0,Member Account Specialist,other
+32385553,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.05,0.0,0.05,0.0,0.0,Staff Accountant-Field,ACCOUNTANT
+13199813,BUSINESS-DEVELOPMENT,0.2,0.5,0.1,0.05,0.2,0.3,0.3,0.4,Account Manager,other
+11551946,BUSINESS-DEVELOPMENT,0.2,0.15,0.0,0.0,0.2,0.1,0.3,0.4,Territory Manager - GI Sales - Massachusetts,SALES
+22765255,BUSINESS-DEVELOPMENT,0.1,0.15,0.0,0.0,0.1,0.2,0.0,0.0,Integrated Marketing Manager,other
+20427934,BUSINESS-DEVELOPMENT,0.1,0.1,0.0,0.0,0.1,0.15,0.1,0.15,Public Relations Summer Intern,PUBLIC-RELATIONS
+35673335,BUSINESS-DEVELOPMENT,0.6,0.45,0.0,0.0,0.1,0.1,0.9,0.55,Business Development Representative,BUSINESS-DEVELOPMENT
+16846478,BUSINESS-DEVELOPMENT,0.6,0.6,0.1,0.05,0.6,0.5,0.6,0.5,Associate Acquisition Client Executive,other
+89197180,BUSINESS-DEVELOPMENT,0.2,0.1,0.1,0.05,0.1,0.05,0.2,0.15,Business Development Assistant - Grocery,BUSINESS-DEVELOPMENT
+36574147,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Teller I (Whitestone) 30 Hours,BANKING
+27004930,BUSINESS-DEVELOPMENT,0.5,0.55,0.0,0.0,0.5,0.4,0.7,0.55,"Sales Development Rep - Greenville, NC",SALES
+12230301,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.0,Marketing Coordinator/Content Creator,DIGITAL-MEDIA
+59696315,BUSINESS-DEVELOPMENT,0.5,0.35,0.0,0.0,0.3,0.3,0.8,0.5,Business Development Lead,BUSINESS-DEVELOPMENT
+20633855,BUSINESS-DEVELOPMENT,0.3,0.35,0.1,0.05,0.4,0.4,0.7,0.75,Lead-Inside Sales,SALES
+18311419,BUSINESS-DEVELOPMENT,0.5,0.4,0.0,0.0,0.2,0.3,0.7,0.75,Business Development - IWP Investment Advisory,BUSINESS-DEVELOPMENT
+16091352,BUSINESS-DEVELOPMENT,0.3,0.25,0.0,0.0,0.2,0.2,0.4,0.5,Service Now Business Development Director,BUSINESS-DEVELOPMENT
+27375577,BUSINESS-DEVELOPMENT,0.5,0.3,0.0,0.0,0.5,0.4,0.0,0.15,Summer Intern Business Development,BUSINESS-DEVELOPMENT
+25813953,BUSINESS-DEVELOPMENT,0.1,0.2,0.0,0.05,0.2,0.25,0.3,0.35,"Deputy General Manager, Oman",other
+76916835,BUSINESS-DEVELOPMENT,0.2,0.25,0.0,0.0,0.2,0.1,0.7,0.7,Regional Sales Director,SALES
+17730889,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Client Communications Manager,PUBLIC-RELATIONS
+67501448,BUSINESS-DEVELOPMENT,0.3,0.3,0.1,0.05,0.3,0.25,0.0,0.05,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+17421910,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Public Relations Summer Intern,PUBLIC-RELATIONS
+12632728,BUSINESS-DEVELOPMENT,0.1,0.0,0.0,0.0,0.1,0.0,0.0,0.0,Cost Accountant,ACCOUNTANT
+91467795,BUSINESS-DEVELOPMENT,0.6,0.6,0.1,0.05,0.5,0.45,0.7,0.75,Associate Acquisition Client Executive,other
+13574264,BUSINESS-DEVELOPMENT,0.3,0.35,0.0,0.0,0.1,0.2,0.6,0.35,BRAND MARKETING & COMMUNICATIONS MANAGER (HEATING / WATER HEATING),PUBLIC-RELATIONS
+27139412,BUSINESS-DEVELOPMENT,0.3,0.3,0.1,0.05,0.4,0.25,0.1,0.1,"Area Director of Sales, Lodging",SALES
+14070138,BUSINESS-DEVELOPMENT,0.1,0.25,0.0,0.05,0.0,0.0,0.6,0.45,"Senior Manager, Supply Chain",other
+15811992,BUSINESS-DEVELOPMENT,0.0,0.1,0.1,0.1,0.0,0.0,0.2,0.15,Tax Associate,other
+14871762,BUSINESS-DEVELOPMENT,0.0,0.0,0.1,0.05,0.0,0.05,0.0,0.0,Telecom Business Support Systems Implementation Project Manager,other
+17597372,BUSINESS-DEVELOPMENT,0.1,0.15,0.1,0.05,0.2,0.05,0.0,0.05,Hammer Helper,other
+18937778,BUSINESS-DEVELOPMENT,0.1,0.25,0.0,0.0,0.1,0.2,0.4,0.45,Imaging Digital Solutions Modality Vice President - US & Canada,other
+14861855,BUSINESS-DEVELOPMENT,0.1,0.15,0.1,0.05,0.1,0.05,0.3,0.2,General Manager,other
+36170003,BUSINESS-DEVELOPMENT,0.5,0.55,0.0,0.0,0.6,0.5,0.7,0.65,Business Development Lead,BUSINESS-DEVELOPMENT
+27937592,BUSINESS-DEVELOPMENT,0.1,0.3,0.1,0.05,0.4,0.3,0.0,0.1,Promotional Events Representative - Entry Level,other
+16519708,BUSINESS-DEVELOPMENT,0.4,0.25,0.0,0.05,0.3,0.2,0.3,0.25,Service Now Business Development Director,BUSINESS-DEVELOPMENT
+17602815,BUSINESS-DEVELOPMENT,0.0,0.1,0.1,0.05,0.2,0.1,0.1,0.2,Relationship Strategist Sr. - PNC Private Bank,BANKING
+28337049,BUSINESS-DEVELOPMENT,0.0,0.05,0.1,0.1,0.0,0.05,0.0,0.0,Customer Support Specialist,other
+33424600,BUSINESS-DEVELOPMENT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Universal Banker I/II/III (Lanai Branch),BANKING
+32042584,BUSINESS-DEVELOPMENT,0.1,0.1,0.0,0.0,0.3,0.15,0.1,0.05,Sale & Business Development Manager,BUSINESS-DEVELOPMENT
+14752209,BUSINESS-DEVELOPMENT,0.2,0.3,0.0,0.0,0.1,0.1,0.3,0.3,Director Global Sales (sell In),SALES
+31273310,BUSINESS-DEVELOPMENT,0.4,0.35,0.0,0.0,0.3,0.25,0.6,0.5,"Sales Development Rep - Greenville, NC",SALES
+14055971,BUSINESS-DEVELOPMENT,0.0,0.05,0.0,0.0,0.1,0.05,0.0,0.05,Recreation Assistant - Personal Trainer,FITNESS
+95382114,BUSINESS-DEVELOPMENT,0.4,0.35,0.1,0.05,0.3,0.3,0.5,0.55,Service Now Business Development Director,BUSINESS-DEVELOPMENT
+23617240,HEALTHCARE,0.5,0.35,0.0,0.0,0.3,0.25,0.3,0.35,"Medical Office Receptionist - Family Care - Full-Time, Days",HEALTHCARE
+23138078,HEALTHCARE,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Enterprise Accounts Portfolio Manager,other
+51777546,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Senior Human Resources Generalist,HR
+69199666,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Corporate Recruiter (100% onsite),HR
+93988900,HEALTHCARE,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Afloat Fitness Specialist (Fit Boss),FITNESS
+41910253,HEALTHCARE,0.1,0.05,0.0,0.05,0.0,0.0,0.0,0.1,Regulatory Compliance Specialist,other
+28670024,HEALTHCARE,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Customer Support Specialist,other
+36625776,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Family Reunification Supervisor,other
+96260484,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,Registered Dietitian,other
+11378657,HEALTHCARE,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Admin Assistant Level,other
+34962725,HEALTHCARE,0.8,0.8,0.0,0.0,0.7,0.75,0.4,0.3,RN Long Term Care (LTC) - DAY,HEALTHCARE
+18365443,HEALTHCARE,0.1,0.05,0.1,0.1,0.1,0.05,0.0,0.05,Patient Access Specialist,HEALTHCARE
+26125407,HEALTHCARE,0.5,0.55,0.0,0.0,0.7,0.45,0.3,0.2,CMA/LPN/RN - Carlisle Family Medicine Clinic,HEALTHCARE
+54934269,HEALTHCARE,0.1,0.15,0.0,0.05,0.3,0.15,0.0,0.0,Special Education Specialist,other
+37374340,HEALTHCARE,0.3,0.15,0.0,0.05,0.0,0.05,0.2,0.2,Provider Enrollment Operations Account Manager,other
+25328428,HEALTHCARE,0.5,0.35,0.0,0.0,0.5,0.55,0.3,0.4,Phlebotomist,other
+56520872,HEALTHCARE,0.9,0.75,0.1,0.1,0.6,0.5,0.4,0.5,Emergency Room Registered Nurse,HEALTHCARE
+23944036,HEALTHCARE,0.1,0.15,0.0,0.0,0.0,0.15,0.4,0.3,Clinical Research Assistant,HEALTHCARE
+19090468,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Linux Network and Systems Administrator || C2H,INFORMATION-TECHNOLOGY
+16132195,HEALTHCARE,0.6,0.45,0.1,0.05,0.5,0.55,0.4,0.3,CMA/LPN/RN - Carlisle Family Medicine Clinic,HEALTHCARE
+27030979,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Customer Support Supervisor - Resolution Specialist,other
+17960690,HEALTHCARE,0.3,0.3,0.0,0.05,0.1,0.1,0.6,0.55,RN Emergency Room,HEALTHCARE
+17624934,HEALTHCARE,0.6,0.65,0.0,0.0,0.5,0.45,0.3,0.35,Trainee-Radiation Oncology-12380-006,other
+22008817,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Corporate Communications Manager 2,PUBLIC-RELATIONS
+20835760,HEALTHCARE,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Regional Sales Director,SALES
+87520378,HEALTHCARE,0.0,0.05,0.0,0.05,0.0,0.05,0.0,0.15,Pilates Studio Manager (Full-Time),FITNESS
+58879993,HEALTHCARE,0.0,0.05,0.0,0.0,0.0,0.05,0.1,0.15,Pilates Studio Manager (Full-Time),FITNESS
+64471954,HEALTHCARE,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Insurance Team Leader,other
+18714571,HEALTHCARE,0.3,0.2,0.0,0.0,0.4,0.4,0.2,0.3,Mental Health Specialist - Brockton Behavioral Health Center (Per Diem),other
+20748468,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Senior Compensation Analyst,other
+98300955,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,(only W2) .NET Back End or Full Stack Developer,other
+11653906,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,"Analyst/Manager - Finance Planning & Analysis (FP&A) - Nashville, TN",FINANCE
+10466208,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Territory Manager - GI Sales - Massachusetts,SALES
+13352113,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Customer Service Specialist I,other
+20110597,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Customer Service Specialist I,other
+20211577,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,Technical Support Specialist,INFORMATION-TECHNOLOGY
+12315079,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Power-Business Development Manager,BUSINESS-DEVELOPMENT
+10480456,HEALTHCARE,0.0,0.1,0.1,0.15,0.0,0.0,0.0,0.0,Business Development Manager,BUSINESS-DEVELOPMENT
+75297735,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Senior Private Banker,BANKING
+49325370,HEALTHCARE,0.0,0.0,0.2,0.1,0.0,0.0,0.1,0.15,Shift Supervisor - Tech Company,other
+21866029,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Business Development Assistant - Grocery,BUSINESS-DEVELOPMENT
+14667957,HEALTHCARE,0.6,0.5,0.0,0.0,0.3,0.25,0.8,0.7,Clinical Liaison LPN,HEALTHCARE
+10062724,HEALTHCARE,0.0,0.05,0.0,0.0,0.0,0.05,0.1,0.2,Case Manager - Targeted Case Management (TCM),other
+43994605,HEALTHCARE,0.1,0.1,0.0,0.0,0.0,0.0,0.3,0.3,Public Safety Constable (Nights),other
+23814777,HEALTHCARE,0.1,0.1,0.0,0.0,0.0,0.0,0.5,0.35,Recreation Assistant (Fitness),FITNESS
+28745844,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,General Manager,other
+17864043,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Corporate Recruiter (100% onsite),HR
+16121387,HEALTHCARE,0.0,0.15,0.0,0.0,0.0,0.0,0.1,0.2,"Ecommerce Manager, Operations",other
+10076271,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+80876647,HEALTHCARE,0.1,0.15,0.0,0.0,0.2,0.1,0.0,0.0,PCA,other
+36861863,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Personal Insurance CSR,other
+24025053,HEALTHCARE,0.1,0.05,0.0,0.05,0.0,0.0,0.1,0.1,Staff Accountant,ACCOUNTANT
+17545780,HEALTHCARE,0.3,0.3,0.0,0.0,0.0,0.1,0.4,0.4,MWR Supervisory Recreation Specialist (Fitness Manager),FITNESS
+95011061,HEALTHCARE,0.1,0.1,0.0,0.1,0.1,0.05,0.1,0.15,Patient Services Rep UC - Limerick,HEALTHCARE
+13565152,HEALTHCARE,0.1,0.1,0.0,0.0,0.0,0.0,0.1,0.15,"Foot & Ankle Sales Associate - Chicago, IL",SALES
+75744306,HEALTHCARE,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Helpdesk Representative,INFORMATION-TECHNOLOGY
+26908066,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Corporate Recruiter (100% onsite),HR
+11704150,HEALTHCARE,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Teller (Hire-ahead),BANKING
+27917969,HEALTHCARE,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,IT Business Consultant - DGIT-0423,CONSULTANT
+12613221,HEALTHCARE,0.2,0.3,0.0,0.05,0.1,0.05,0.3,0.3,MRI Technologist I,other
+15680735,HEALTHCARE,0.0,0.15,0.0,0.0,0.0,0.1,0.0,0.1,Sales Representative,SALES
+13575312,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Program Manager,other
+15636923,HEALTHCARE,0.2,0.2,0.1,0.05,0.3,0.3,0.0,0.0,Fitness Trainer,FITNESS
+14062078,HEALTHCARE,0.6,0.45,0.0,0.0,0.1,0.15,0.4,0.45,Patient Care Tech PRN,HEALTHCARE
+37001381,HEALTHCARE,0.1,0.1,0.0,0.05,0.0,0.05,0.2,0.2,Faculty Group Practice Sec I-Intake/Sched (35),other
+32219038,HEALTHCARE,0.0,0.05,0.1,0.05,0.0,0.0,0.1,0.2,Bilingual Spanish Administrative Assistant,other
+10251432,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Office Assistant,other
+28423028,HEALTHCARE,0.0,0.05,0.0,0.0,0.0,0.0,0.3,0.4,Retail Procurement Assistant,other
+46349752,HEALTHCARE,0.8,0.6,0.0,0.05,0.7,0.55,0.6,0.6,Clinical RN - Psych G-PATH -Grossmont Hospital - Night Shift -Full Time,HEALTHCARE
+26958533,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+23110214,HEALTHCARE,0.0,0.0,0.1,0.05,0.0,0.05,0.0,0.0,Retail Procurement Assistant,other
+17963031,HEALTHCARE,0.0,0.05,0.1,0.05,0.0,0.0,0.0,0.0,Lead Software Developer - Secret Clearance,other
+60624892,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.2,0.15,Project Manager,other
+23918545,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,Recreation Assistant - Personal Trainer,FITNESS
+20172393,HEALTHCARE,0.2,0.2,0.0,0.0,0.0,0.0,0.3,0.15,Clinical Research Assistant,HEALTHCARE
+39082090,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.15,Account Executive Saa S - REMOTE,SALES
+98309114,HEALTHCARE,0.5,0.4,0.0,0.0,0.4,0.35,0.3,0.25,Clinical RN - Psych G-PATH -Grossmont Hospital - Night Shift -Full Time,HEALTHCARE
+16702198,HEALTHCARE,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Territory Manager - GI Sales - Massachusetts,SALES
+45907524,HEALTHCARE,0.1,0.1,0.0,0.0,0.0,0.05,0.1,0.25,Customer Service Rep,other
+12333703,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Assistant Area Maintenance Manager - Houston, TX",other
+15499825,HEALTHCARE,0.3,0.15,0.1,0.1,0.1,0.05,0.4,0.25,Faculty Group Practice Sec I-Intake/Sched (35),other
+85417107,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Corporate Recruiter (100% onsite),HR
+33750209,HEALTHCARE,0.0,0.05,0.0,0.05,0.0,0.0,0.0,0.05,"Federal Contracts Group - Victim Advocate, AFMRA Victim Advocate, AFMRA",other
+24548333,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GC Retail Lessons Lead Store 722,other
+16356151,HEALTHCARE,0.7,0.6,0.0,0.0,0.6,0.45,0.7,0.65,Clinical RN - Psych G-PATH -Grossmont Hospital - Night Shift -Full Time,HEALTHCARE
+20736486,HEALTHCARE,0.3,0.25,0.0,0.0,0.1,0.2,0.4,0.25,LVN Intake Coordinator-Home Health,other
+18784594,HEALTHCARE,0.2,0.15,0.1,0.05,0.1,0.05,0.0,0.05,Provider Enrollment Operations Account Manager,other
+85421438,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Digital Marketing Manager,DIGITAL-MEDIA
+33803142,HEALTHCARE,0.6,0.45,0.0,0.0,0.0,0.1,0.3,0.35,General Manager,other
+47996197,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Digital Marketing Manager,DIGITAL-MEDIA
+11605833,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,Advanced IT Support Specialist,INFORMATION-TECHNOLOGY
+25451319,HEALTHCARE,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.0,General Manager,other
+91478356,HEALTHCARE,0.4,0.35,0.0,0.0,0.4,0.55,0.1,0.3,Home Care Aide,other
+29134372,HEALTHCARE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Program Coordinator - Advancement & Development,other
+35579812,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,EXECUTIVE CHEF - Waterfront Restaurant,CHEF
+12938200,HEALTHCARE,0.1,0.1,0.0,0.05,0.0,0.05,0.1,0.1,Mental Health Specialist - Brockton Behavioral Health Center (Per Diem),other
+31926950,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Senior Human Resources Generalist,HR
+32563518,HEALTHCARE,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Network Administrator with Security Clearance,INFORMATION-TECHNOLOGY
+29992154,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Retail Associate,other
+25974844,HEALTHCARE,0.1,0.1,0.0,0.05,0.0,0.0,0.3,0.15,Marketing Intern,other
+18129173,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Business Development Manager,BUSINESS-DEVELOPMENT
+26585242,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Financial Planning and Analysis Manager,FINANCE
+26695839,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Regulatory Compliance Specialist,other
+10568183,HEALTHCARE,0.2,0.1,0.0,0.05,0.0,0.0,0.5,0.35,Admin Assistant Level,other
+24550866,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Project Manager (Client Services),other
+34594746,HEALTHCARE,0.1,0.1,0.0,0.05,0.1,0.1,0.0,0.0,Helpdesk Representative,INFORMATION-TECHNOLOGY
+25834360,HEALTHCARE,0.5,0.45,0.0,0.0,0.4,0.45,0.8,0.6,Dialysis Registered Nurse,HEALTHCARE
+27090089,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Pilates Studio Manager (Full-Time),FITNESS
+35422305,HEALTHCARE,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.2,Marketing Operations Manager,other
+18484846,HEALTHCARE,0.4,0.25,0.0,0.0,0.1,0.1,0.1,0.3,"Store Director- Las Vegas, NV (Bellagio)",other
+18949843,HEALTHCARE,0.1,0.1,0.2,0.15,0.0,0.0,0.2,0.2,Provider Enrollment Operations Account Manager,other
+17539842,HEALTHCARE,0.0,0.0,0.0,0.0,0.2,0.1,0.0,0.05,Special Education Teacher,TEACHER
+36868767,HEALTHCARE,0.0,0.05,0.0,0.05,0.0,0.0,0.2,0.2,Ambassador - Guided Medicare Solutions,other
+97169343,HEALTHCARE,0.0,0.05,0.0,0.0,0.1,0.1,0.0,0.0,Corporate Recruiter (100% onsite),HR
+31395710,HEALTHCARE,0.8,0.65,0.1,0.05,0.4,0.45,0.8,0.75,Dialysis Registered Nurse,HEALTHCARE
+17576030,FITNESS,0.1,0.2,0.0,0.05,0.0,0.0,0.4,0.6,Personal Trainer,FITNESS
+24444525,FITNESS,1.0,0.95,0.0,0.05,0.5,0.25,0.9,0.95,Health Fitness Specialist,FITNESS
+10268614,FITNESS,0.7,0.65,0.1,0.05,0.5,0.3,0.7,0.8,Registered Dietitian,other
+29792535,FITNESS,1.0,0.95,0.0,0.05,0.6,0.35,1.0,0.95,Recreation Specialist - Fitness Center (Bangor),FITNESS
+15932017,FITNESS,0.1,0.1,0.0,0.0,0.0,0.0,0.9,0.6,Veterinary Receptionist,other
+23063986,FITNESS,0.1,0.05,0.0,0.05,0.0,0.0,0.1,0.2,Public Relations Summer Intern,PUBLIC-RELATIONS
+10816645,FITNESS,1.0,1.0,0.0,0.0,0.5,0.4,1.0,1.0,Group Fitness Instructor,FITNESS
+11522068,FITNESS,0.8,0.55,0.0,0.0,0.1,0.1,0.9,0.85,Group Fitness Instructor,FITNESS
+10568350,FITNESS,0.2,0.1,0.0,0.0,0.0,0.0,0.8,0.55,Server,other
+18767449,FITNESS,0.4,0.5,0.1,0.05,0.0,0.0,0.6,0.65,Certified Group Fitness Instructor,FITNESS
+20457611,FITNESS,0.3,0.35,0.0,0.05,0.1,0.05,0.5,0.3,Member Account Specialist,other
+54259150,FITNESS,1.0,0.65,0.0,0.05,0.4,0.2,1.0,0.95,Group Fitness Instructor,FITNESS
+67032711,FITNESS,0.0,0.05,0.0,0.0,0.0,0.0,0.6,0.7,Seasonal Sales Associate,SALES
+12019284,FITNESS,0.5,0.4,0.0,0.0,0.0,0.0,1.0,1.0,Personal Trainer,FITNESS
+38650096,FITNESS,1.0,1.0,0.0,0.0,0.8,0.45,1.0,1.0,Group Fitness Instructor,FITNESS
+32651555,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.6,0.3,Driver Manager - 9:00pm to 6:30am,other
+55746506,FITNESS,0.6,0.4,0.0,0.0,0.0,0.1,0.8,0.85,FITNESS SPECIALIST (FAMILY FITNESS),FITNESS
+10235429,FITNESS,0.1,0.15,0.0,0.0,0.0,0.0,0.3,0.3,Social Media Intern,DIGITAL-MEDIA
+30757456,FITNESS,0.1,0.1,0.0,0.0,0.0,0.0,0.7,0.75,"Deputy General Manager, Oman",other
+19037403,FITNESS,0.9,0.6,0.0,0.0,0.0,0.0,1.0,0.95,Personal Trainer,FITNESS
+32636041,FITNESS,0.9,0.9,0.0,0.0,0.0,0.0,0.9,0.95,Fitness Manager for Corporate Gym,FITNESS
+27974588,FITNESS,1.0,1.0,0.0,0.05,0.7,0.5,1.0,1.0,Certified Group Fitness Instructor,FITNESS
+24251588,FITNESS,1.0,0.95,0.1,0.1,0.0,0.1,1.0,1.0,Personal Trainer,FITNESS
+97123005,FITNESS,0.2,0.1,0.0,0.0,0.0,0.0,0.3,0.2,Enterprise Accounts Portfolio Manager,other
+38642923,FITNESS,0.6,0.35,0.0,0.0,0.0,0.0,1.0,0.95,Personal Trainer,FITNESS
+39805617,FITNESS,0.1,0.1,0.1,0.05,0.1,0.05,0.8,0.65,Full Time - Receiver/Stocker - Overnight,other
+20565486,FITNESS,1.0,0.9,0.0,0.05,0.1,0.15,1.0,1.0,Certified Group Fitness Instructor,FITNESS
+28669770,FITNESS,0.9,0.85,0.0,0.0,0.1,0.05,1.0,1.0,Personal Trainer,FITNESS
+17660419,FITNESS,1.0,0.95,0.0,0.05,0.0,0.0,1.0,1.0,Group Fitness Instructor,FITNESS
+22855060,FITNESS,0.2,0.15,0.0,0.0,0.1,0.05,0.9,0.9,Personal Trainer,FITNESS
+17163375,FITNESS,0.4,0.45,0.0,0.0,0.3,0.35,0.0,0.2,Behavior Technician,other
+35302620,FITNESS,0.0,0.05,0.0,0.0,0.0,0.0,0.3,0.2,Teller,BANKING
+19599699,FITNESS,0.4,0.2,0.0,0.05,0.0,0.05,0.9,0.95,Performance Coach - Maine Celtics,other
+17286050,FITNESS,0.4,0.2,0.0,0.0,0.0,0.0,0.2,0.1,Certified Group Fitness Instructor,FITNESS
+15293959,FITNESS,0.9,0.95,0.0,0.0,0.4,0.3,1.0,1.0,Personal Trainer,FITNESS
+10428916,FITNESS,1.0,0.9,0.0,0.0,0.0,0.05,0.9,0.95,Fitness Manager for Corporate Gym,FITNESS
+52684666,FITNESS,0.0,0.05,0.0,0.05,0.0,0.0,0.0,0.2,"Computed Tomography (CT) Technologist - FT, Evenings",other
+19774173,FITNESS,0.7,0.35,0.1,0.05,0.0,0.0,1.0,1.0,Certified Group Fitness Instructor,FITNESS
+23011221,FITNESS,0.1,0.15,0.1,0.05,0.1,0.15,0.1,0.05,HR Coordinator,HR
+13367322,FITNESS,0.4,0.4,0.0,0.0,0.0,0.0,0.8,0.8,Server,other
+16038911,FITNESS,1.0,0.95,0.0,0.05,0.2,0.1,1.0,1.0,Youth Fitness Instructor,FITNESS
+30990885,FITNESS,0.4,0.3,0.0,0.0,0.3,0.2,0.0,0.0,Quotation Specialist,other
+12923795,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Senior Account Executive,SALES
+20279756,FITNESS,1.0,0.85,0.0,0.0,0.0,0.0,1.0,1.0,Personal Trainer,FITNESS
+25838512,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.1,Outside Sales Representative,SALES
+17431847,FITNESS,0.9,0.95,0.0,0.0,0.5,0.25,0.9,0.9,Personal Trainer,FITNESS
+28321954,FITNESS,0.3,0.15,0.0,0.0,0.0,0.0,0.6,0.65,Personal Trainer,FITNESS
+11332602,FITNESS,0.1,0.05,0.0,0.0,0.0,0.05,0.2,0.25,Member Account Specialist,other
+17166018,FITNESS,0.7,0.5,0.0,0.0,0.5,0.45,0.1,0.15,Youth Fitness Instructor,FITNESS
+29573698,FITNESS,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Inside Sales Representative,SALES
+95769832,FITNESS,0.0,0.05,0.1,0.05,0.1,0.05,0.7,0.45,Leasing Professional - Copper 87,other
+89858892,FITNESS,0.0,0.05,0.1,0.1,0.0,0.05,0.1,0.05,Senior Account Executive,SALES
+22488036,FITNESS,0.1,0.15,0.0,0.0,0.0,0.15,0.0,0.0,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+22093368,FITNESS,0.9,0.9,0.0,0.0,0.7,0.55,0.7,0.65,Recreation Assistant (Fitness),FITNESS
+31042953,FITNESS,1.0,0.9,0.0,0.0,0.2,0.2,1.0,1.0,Personal Trainer,FITNESS
+24994145,FITNESS,0.9,0.65,0.0,0.05,0.0,0.0,1.0,1.0,Personal Trainer,FITNESS
+56286525,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Associate Manager PT under 20,other
+32517106,FITNESS,1.0,0.8,0.0,0.0,0.0,0.0,1.0,1.0,Personal Trainer,FITNESS
+38108845,FITNESS,0.1,0.1,0.1,0.05,0.0,0.0,0.6,0.45,Member Account Specialist,other
+28172023,FITNESS,0.1,0.1,0.0,0.0,0.0,0.0,0.5,0.55,Quotation Specialist,other
+45656814,FITNESS,0.1,0.05,0.0,0.0,0.0,0.05,0.0,0.0,Elementary School Teacher,TEACHER
+24767027,FITNESS,0.1,0.05,0.0,0.05,0.0,0.0,0.1,0.05,Business Development Lead,BUSINESS-DEVELOPMENT
+25507648,FITNESS,0.0,0.05,0.1,0.05,0.0,0.0,0.1,0.1,Market Grille Department Manager,other
+17915015,FITNESS,1.0,0.95,0.0,0.05,0.5,0.4,0.8,0.9,Certified Group Fitness Instructor,FITNESS
+36139251,FITNESS,0.5,0.45,0.2,0.1,0.0,0.0,0.9,0.85,MWR Supervisory Recreation Specialist (Fitness Manager),FITNESS
+16474898,FITNESS,1.0,0.9,0.1,0.05,0.8,0.5,1.0,1.0,Certified Group Fitness Instructor,FITNESS
+25482567,FITNESS,0.7,0.6,0.1,0.05,0.0,0.0,1.0,1.0,Fitness Specialist,FITNESS
+29165698,FITNESS,0.3,0.4,0.1,0.05,0.0,0.0,1.0,1.0,Personal Trainer,FITNESS
+27084878,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Billing Analyst - Finance,FINANCE
+26459032,FITNESS,0.1,0.1,0.0,0.0,0.2,0.15,0.1,0.05,Legal Administrative Assistant - Litigation - 1927959,other
+70603826,FITNESS,0.9,0.95,0.1,0.05,0.7,0.4,0.9,0.9,Personal Trainer,FITNESS
+95085510,FITNESS,0.0,0.05,0.1,0.1,0.0,0.0,0.2,0.2,Inside Sales Representative,SALES
+21238396,FITNESS,0.2,0.3,0.0,0.0,0.0,0.05,0.8,0.9,MANAGEMENT TRAINING - ENTRY LEVEL,other
+20255404,FITNESS,0.0,0.05,0.1,0.1,0.0,0.0,0.2,0.25,Member Account Specialist,other
+69666645,FITNESS,0.0,0.0,0.1,0.05,0.0,0.0,0.1,0.15,Certified Veterinary Technician,other
+19938081,FITNESS,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.05,Member Account Specialist,other
+12092347,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Retail Associate,other
+62870550,FITNESS,0.0,0.0,0.1,0.1,0.0,0.0,0.1,0.05,Store Manager - Chico's,other
+76530505,FITNESS,0.0,0.05,0.0,0.0,0.0,0.1,0.0,0.0,Assistant Teacher,TEACHER
+10333051,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,HOME CARE NURSE,HEALTHCARE
+29319314,FITNESS,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.05,Zapier/Airtable Automation Consultant (Remote) - Education Start-up,CONSULTANT
+77266989,FITNESS,0.1,0.05,0.0,0.0,0.1,0.0,0.0,0.0,Diet Tech Registered,other
+59487170,FITNESS,1.0,0.95,0.0,0.0,0.2,0.35,0.9,0.95,Certified Group Fitness Instructor,FITNESS
+24219583,FITNESS,0.0,0.0,0.1,0.05,0.4,0.25,0.0,0.0,RN PRN,HEALTHCARE
+27397245,FITNESS,0.3,0.2,0.0,0.0,0.0,0.0,1.0,0.95,Certified Personal Trainer,FITNESS
+29425788,FITNESS,0.7,0.75,0.0,0.0,0.0,0.0,1.0,0.95,Fitness Specialist,FITNESS
+11130200,FITNESS,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Construction Laborer,CONSTRUCTION
+10969918,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,PPA,other
+21178545,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Research Technician III,other
+12938389,FITNESS,0.1,0.1,0.0,0.0,0.0,0.0,0.0,0.0,Administrative Assistant,other
+57575888,FITNESS,0.4,0.3,0.1,0.05,0.0,0.05,0.9,0.7,Fitness Center General Manager,FITNESS
+37087824,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,"Manager, Conference Operations",other
+21122155,FITNESS,0.2,0.45,0.1,0.05,0.0,0.05,0.5,0.6,Clinical Research Assistant,HEALTHCARE
+24708621,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Commodity Manager,other
+27903191,FITNESS,0.1,0.1,0.0,0.0,0.0,0.05,0.5,0.6,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+24905947,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,PM Front Desk Agent $17hr,other
+75156649,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Seasonal Associate - Southern Hills,other
+96761538,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,Assistant Store Manager - Meridian,other
+19975121,FITNESS,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Communications Manager,PUBLIC-RELATIONS
+12695799,FITNESS,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Communications Manager,PUBLIC-RELATIONS
+14515954,FITNESS,0.4,0.2,0.0,0.05,0.0,0.0,1.0,0.95,Afloat Fitness Specialist (Fit Boss),FITNESS
+13675377,FITNESS,0.2,0.15,0.0,0.0,0.0,0.0,1.0,0.9,Personal Trainer,FITNESS
+34151183,FITNESS,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Assistant Community Manager - Astra Tower,other
+16605352,FITNESS,0.3,0.2,0.0,0.0,0.2,0.2,0.0,0.05,Recreation Assistant - Personal Trainer,FITNESS
+34792238,FITNESS,0.5,0.35,0.0,0.0,0.0,0.0,1.0,0.95,Group Fitness Instructor,FITNESS
+23004695,FITNESS,0.1,0.1,0.1,0.05,0.1,0.1,0.1,0.15,Body Treatment Provider - Part Time,other
+35164503,FITNESS,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Enterprise Accounts Portfolio Manager,other
+63282405,FITNESS,0.0,0.05,0.0,0.0,0.0,0.0,0.3,0.3,Insurance Team Leader,other
+31556198,FITNESS,0.0,0.05,0.0,0.0,0.0,0.0,0.7,0.45,Inside Sales Representative,SALES
+12791244,FITNESS,0.2,0.15,0.0,0.0,0.1,0.05,0.1,0.05,Market Grille Department Manager,other
+14107571,FITNESS,0.0,0.05,0.0,0.0,0.0,0.0,0.3,0.4,Regulatory Compliance Specialist,other
+17658471,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Assistant Teacher,TEACHER
+80000092,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Server,other
+13037145,FITNESS,0.2,0.1,0.0,0.05,0.0,0.05,0.0,0.0,Social Media Manager,DIGITAL-MEDIA
+23477199,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Sr. Packaging Engineering,ENGINEERING
+29306433,FITNESS,0.0,0.0,0.0,0.0,0.0,0.0,0.9,0.8,Member Account Specialist,other
+90365216,FITNESS,0.1,0.1,0.0,0.0,0.0,0.05,0.7,0.85,Account Relationship Manager (Houston),other
+87118391,SALES,0.2,0.15,0.1,0.05,0.2,0.1,0.0,0.0,Flight Attendant (NJUS),AVIATION
+33578873,SALES,0.3,0.35,0.0,0.05,0.3,0.25,0.3,0.3,Luxury Retail Showroom Manager,other
+27607632,SALES,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Accounts Payable Associate II (ALD),ACCOUNTANT
+23760084,SALES,0.4,0.3,0.1,0.1,0.5,0.3,0.0,0.05,Sales Associate-COMMONS AT CRYSTAL LAKE,SALES
+30083943,SALES,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Dialysis Technician Certified,other
+20552814,SALES,0.1,0.1,0.1,0.15,0.2,0.1,0.0,0.1,"Sales Associate - 352 Long Island City, NY 11101",SALES
+40987524,SALES,0.2,0.2,0.0,0.0,0.2,0.15,0.2,0.1,Seasonal Sales Associate,SALES
+29134721,SALES,0.0,0.05,0.1,0.1,0.1,0.05,0.0,0.0,Help Desk Technician,INFORMATION-TECHNOLOGY
+18062906,SALES,0.2,0.1,0.0,0.0,0.2,0.1,0.0,0.0,Automotive Technician: Ford Lincoln Veteran Careers Program,other
+29399491,SALES,0.6,0.3,0.0,0.1,0.4,0.2,0.1,0.1,Outside Sales Representative,SALES
+19473948,SALES,0.2,0.2,0.1,0.05,0.1,0.15,0.0,0.0,Sr. Treasury Management Officer,FINANCE
+71772815,SALES,0.2,0.2,0.1,0.05,0.2,0.15,0.0,0.0,Sr. Treasury Management Officer,FINANCE
+15765660,SALES,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.05,Marketing Coordinator/Content Creator,DIGITAL-MEDIA
+29184740,SALES,0.0,0.1,0.0,0.0,0.0,0.1,0.1,0.05,Social Media Manager/Specialist,DIGITAL-MEDIA
+17781039,SALES,0.3,0.25,0.0,0.0,0.3,0.15,0.0,0.0,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+19147947,SALES,0.1,0.1,0.1,0.05,0.1,0.1,0.0,0.0,Forklift Operator I,other
+18328743,SALES,0.1,0.05,0.0,0.1,0.1,0.1,0.0,0.0,Quotation Specialist,other
+37540732,SALES,0.2,0.25,0.0,0.0,0.1,0.1,0.3,0.3,Service Now Business Development Director,BUSINESS-DEVELOPMENT
+30608780,SALES,0.3,0.4,0.1,0.05,0.4,0.3,0.2,0.15,Customer Service Consultant - Hybrid (Phoenix),CONSULTANT
+15918496,SALES,0.1,0.2,0.1,0.15,0.1,0.25,0.0,0.0,Loan Officer,BANKING
+16223371,SALES,0.5,0.3,0.0,0.0,0.3,0.3,0.0,0.1,Seasonal Sales Associate,SALES
+79376680,SALES,0.4,0.3,0.0,0.0,0.2,0.2,0.2,0.15,Inside Sales Representative,SALES
+36904300,SALES,0.1,0.05,0.1,0.05,0.1,0.1,0.0,0.0,Teller & CSR,BANKING
+10724818,SALES,0.1,0.15,0.0,0.0,0.1,0.15,0.0,0.0,Administrative Assistant & Office Administrator,other
+26994282,SALES,0.1,0.1,0.0,0.0,0.2,0.1,0.1,0.05,"Service Delivery Coordinator, Washington, DC",other
+20819838,SALES,0.3,0.2,0.0,0.0,0.1,0.2,0.1,0.1,Leasing Professional - Copper 87,other
+16511249,SALES,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Site Supervisor,other
+36074301,SALES,0.7,0.5,0.1,0.05,0.4,0.35,0.6,0.35,Lead-Inside Sales,SALES
+27624540,SALES,0.0,0.2,0.0,0.0,0.0,0.1,0.0,0.0,Recreation Assistant (Fitness),FITNESS
+20423658,SALES,0.9,0.65,0.1,0.1,0.6,0.6,0.3,0.25,Retail Sales Associate,SALES
+98509238,SALES,0.0,0.1,0.0,0.05,0.0,0.0,0.1,0.2,Power-Business Development Manager,BUSINESS-DEVELOPMENT
+25810233,SALES,0.4,0.6,0.0,0.0,0.6,0.6,0.2,0.25,Business Development Intern,BUSINESS-DEVELOPMENT
+15273850,SALES,0.7,0.65,0.0,0.0,0.5,0.45,0.1,0.05,Sales Associate Sunglass Hut,SALES
+26932091,SALES,0.0,0.05,0.1,0.1,0.0,0.0,0.0,0.05,Store Manager - Chico's,other
+13812481,SALES,0.2,0.45,0.0,0.0,0.6,0.5,0.2,0.15,Dry Goods Seasonal Associate,other
+55477468,SALES,0.1,0.15,0.1,0.1,0.2,0.1,0.0,0.0,Patient Services Rep UC - Limerick,HEALTHCARE
+15973307,SALES,0.1,0.05,0.0,0.05,0.1,0.05,0.0,0.05,Quotation Specialist,other
+22047665,SALES,0.3,0.2,0.0,0.0,0.2,0.2,0.1,0.05,Lead Sales Associate Full Time - TOMMY HILFIGER,SALES
+69155584,SALES,0.5,0.4,0.0,0.05,0.3,0.25,0.0,0.2,Brow Waxing Expert,other
+30529547,SALES,0.0,0.05,0.1,0.1,0.0,0.1,0.0,0.0,PM Front Desk Agent $17hr,other
+23296286,SALES,0.5,0.5,0.0,0.0,0.6,0.7,0.1,0.2,"Sales Lead - Part-time Chico's Outlet - Jersey Shore Premium Outlets - Tinton Falls, NJ",SALES
+10603337,SALES,0.8,0.75,0.0,0.0,1.0,0.65,0.3,0.15,Dry Goods Seasonal Associate,other
+22319662,SALES,0.0,0.15,0.0,0.0,0.1,0.1,0.0,0.05,"Store Director- Las Vegas, NV (Bellagio)",other
+15581242,SALES,0.3,0.25,0.0,0.0,0.4,0.3,0.0,0.05,Summer Intern Business Development,BUSINESS-DEVELOPMENT
+90682785,SALES,0.7,0.7,0.0,0.0,0.6,0.5,0.4,0.3,Retail Sales Associate Spanish Bilingual,SALES
+98108571,SALES,0.4,0.3,0.0,0.05,0.1,0.15,0.0,0.0,Packaging Graphic Designer,DESIGNER
+12351749,SALES,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.0,Quotation Specialist,other
+39581020,SALES,0.3,0.45,0.0,0.0,0.3,0.3,0.1,0.05,Lead Sales Associate Full Time - TOMMY HILFIGER,SALES
+14267489,SALES,0.2,0.15,0.0,0.0,0.0,0.05,0.1,0.05,Member Account Specialist,other
+25839123,SALES,0.2,0.4,0.0,0.0,0.3,0.65,0.0,0.0,Inside Sales Representative,SALES
+31454430,SALES,0.4,0.25,0.0,0.0,0.4,0.35,0.0,0.0,Teller & CSR,BANKING
+18368613,SALES,0.5,0.5,0.0,0.0,0.9,0.5,0.3,0.2,Territory Manager - GI Sales - Massachusetts,SALES
+51349448,SALES,0.2,0.1,0.2,0.1,0.0,0.1,0.0,0.0,Recreation Assistant (Fitness),FITNESS
+17509935,SALES,0.8,0.6,0.0,0.0,0.9,0.6,0.0,0.0,Beauty Advisor,other
+21595057,SALES,0.0,0.1,0.0,0.05,0.6,0.3,0.0,0.0,Server,other
+12696104,SALES,0.9,0.7,0.1,0.05,0.6,0.55,0.2,0.35,Optical Sales Associate,SALES
+34303500,SALES,0.1,0.1,0.0,0.05,0.0,0.05,0.0,0.0,"Human Capital Consultant, Mid",CONSULTANT
+10898339,SALES,0.2,0.3,0.1,0.05,0.2,0.2,0.0,0.0,Business Development Manager,BUSINESS-DEVELOPMENT
+25315791,SALES,0.4,0.45,0.0,0.05,0.8,0.65,0.3,0.3,Teller & CSR,BANKING
+36621169,SALES,0.0,0.05,0.1,0.05,0.1,0.05,0.3,0.15,Apparel Designer,DESIGNER
+17378327,SALES,0.9,0.75,0.0,0.05,0.5,0.65,0.3,0.2,Dry Goods Seasonal Associate,other
+33236701,SALES,0.3,0.35,0.0,0.05,0.2,0.2,0.2,0.15,Inside Sales Representative,SALES
+29211919,SALES,0.1,0.2,0.0,0.0,0.2,0.1,0.0,0.0,Helpdesk Representative,INFORMATION-TECHNOLOGY
+16121015,SALES,0.2,0.15,0.1,0.05,0.9,0.55,0.0,0.0,Teller & CSR,BANKING
+19582792,SALES,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Market Grille Department Manager,other
+13348915,SALES,0.4,0.3,0.0,0.05,0.4,0.15,0.2,0.2,Seasonal Sales Associate,SALES
+59422148,SALES,0.3,0.25,0.1,0.05,0.3,0.2,0.0,0.1,General Manager - 1927630,other
+10138632,SALES,0.5,0.3,0.0,0.0,0.4,0.5,0.1,0.15,Commercial Tire Technician,other
+29805310,SALES,0.3,0.45,0.0,0.0,0.4,0.4,0.1,0.1,Beauty Advisor,other
+26425074,SALES,0.2,0.25,0.0,0.0,0.1,0.25,0.0,0.1,Business Development Specialist,BUSINESS-DEVELOPMENT
+10464113,SALES,0.2,0.25,0.0,0.0,0.2,0.2,0.3,0.25,Outside Sales Representative,SALES
+54101961,SALES,0.3,0.3,0.0,0.0,0.5,0.3,0.0,0.0,Inside Sales Representative,SALES
+92200491,SALES,0.0,0.0,0.0,0.05,0.2,0.2,0.0,0.0,Prepared Foods Cook / Food Production - Full Time,CHEF
+26530696,SALES,0.1,0.25,0.0,0.0,0.1,0.2,0.1,0.05,PT Sales Associate,SALES
+29332616,SALES,0.2,0.25,0.0,0.0,0.4,0.25,0.0,0.0,"Sales Associate - 352 Long Island City, NY 11101",SALES
+42304307,SALES,0.2,0.15,0.0,0.05,0.0,0.0,0.0,0.1,GC Retail Operations Associate Store 440,other
+12820557,SALES,0.4,0.25,0.0,0.0,0.1,0.15,0.3,0.15,GC Retail Operations Associate Store 440,other
+13178604,SALES,0.3,0.4,0.0,0.0,0.1,0.35,0.2,0.3,Business Development Lead,BUSINESS-DEVELOPMENT
+23929500,SALES,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Recreation Assistant - Personal Trainer,FITNESS
+37360517,SALES,0.1,0.1,0.0,0.0,0.0,0.05,0.0,0.0,Medical Assistant Supervisor,HEALTHCARE
+28377361,SALES,0.1,0.15,0.0,0.0,0.2,0.15,0.0,0.1,"Sales Associate - 352 Long Island City, NY 11101",SALES
+18171955,SALES,0.0,0.1,0.0,0.0,0.1,0.15,0.0,0.0,"Store Director- Las Vegas, NV (Bellagio)",other
+12082377,SALES,0.7,0.75,0.0,0.0,0.3,0.25,0.4,0.25,Inside Sales Representative,SALES
+28198029,SALES,0.4,0.45,0.0,0.0,0.2,0.25,0.1,0.15,Customer Support Specialist,other
+28867567,SALES,0.3,0.45,0.0,0.0,0.4,0.25,0.0,0.1,Sales Associate-COMMONS AT CRYSTAL LAKE,SALES
+19147494,SALES,0.4,0.35,0.1,0.05,0.2,0.25,0.1,0.25,Retail Associate,other
+14358578,SALES,0.3,0.45,0.1,0.05,0.7,0.6,0.3,0.15,Inside Sales Representative,SALES
+37735467,SALES,0.7,0.5,0.0,0.0,0.4,0.35,0.1,0.2,Inside Sales Representative,SALES
+65456466,SALES,0.6,0.4,0.0,0.0,0.3,0.45,0.1,0.15,Retail Sales Associate,SALES
+32140087,SALES,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Marketing Coordinator/Content Creator,DIGITAL-MEDIA
+17704246,SALES,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.0,Market Grille Department Manager,other
+58428843,SALES,0.4,0.3,0.0,0.0,0.2,0.2,0.3,0.25,Inside Sales Representative,SALES
+70528646,SALES,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.0,Transportation Manager/Wolf Pak DCM,other
+23032182,SALES,0.5,0.4,0.1,0.05,0.1,0.15,0.2,0.1,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+36970996,SALES,0.3,0.3,0.0,0.05,0.0,0.1,0.1,0.15,Beyond Yoga Assistant Store Manager Bellevue WA,FITNESS
+13637605,SALES,0.4,0.4,0.0,0.0,0.4,0.35,0.1,0.05,Inside Sales Representative,SALES
+55097118,SALES,0.1,0.15,0.0,0.0,0.3,0.3,0.0,0.0,Legal Administrative Assistant - Litigation - 1927959,other
+24610685,SALES,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Marketing Support Intern,other
+38087844,SALES,0.1,0.1,0.1,0.05,0.3,0.15,0.1,0.05,Marketing Communications Manager,PUBLIC-RELATIONS
+28139742,SALES,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Store Manager - Chico's,other
+17410700,SALES,0.5,0.5,0.2,0.15,0.7,0.5,0.2,0.15,Lead Sales Associate Full Time - TOMMY HILFIGER,SALES
+20141807,SALES,0.4,0.25,0.0,0.0,0.3,0.15,0.1,0.05,Sales Associate,SALES
+16280971,SALES,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.05,Business Development Executive,BUSINESS-DEVELOPMENT
+34131484,SALES,0.5,0.6,0.0,0.0,0.3,0.3,0.4,0.2,Seasonal Sales Associate,SALES
+18885231,SALES,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Public Relations Summer Intern,PUBLIC-RELATIONS
+15620421,SALES,0.1,0.15,0.0,0.0,0.1,0.15,0.0,0.0,Pilates Studio Manager (Full-Time),FITNESS
+31199035,SALES,0.4,0.3,0.0,0.0,0.1,0.0,0.1,0.1,Dry Goods Seasonal Associate,other
+85918100,SALES,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,Subcontract Administrator,other
+14381464,SALES,0.2,0.3,0.0,0.0,0.2,0.4,0.0,0.05,"Sales Associate - 352 Long Island City, NY 11101",SALES
+23782450,SALES,0.3,0.55,0.0,0.0,0.9,0.65,0.1,0.15,Teller & CSR,BANKING
+37792474,SALES,0.0,0.0,0.0,0.05,0.1,0.05,0.0,0.0,Construction Cost Estimator,CONSTRUCTION
+29928796,SALES,0.3,0.4,0.0,0.05,0.1,0.1,0.0,0.0,Retail Associate,other
+55104715,SALES,0.3,0.2,0.0,0.1,0.3,0.15,0.1,0.1,Business Development Manager,BUSINESS-DEVELOPMENT
+27233183,SALES,0.5,0.55,0.0,0.0,0.5,0.65,0.2,0.1,Dry Goods Seasonal Associate,other
+29815762,SALES,0.3,0.25,0.2,0.1,0.1,0.25,0.4,0.2,Inside Sales Representative,SALES
+19156751,SALES,0.2,0.25,0.0,0.05,0.2,0.25,0.0,0.05,Power-Business Development Manager,BUSINESS-DEVELOPMENT
+27096471,CONSULTANT,0.0,0.05,0.0,0.0,0.1,0.05,0.0,0.0,"Director, Human Resources",HR
+43311839,CONSULTANT,0.0,0.05,0.1,0.1,0.0,0.0,0.0,0.05,Senior Sharepoint Developer,other
+15119529,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Director, Events",other
+88907739,CONSULTANT,0.0,0.1,0.0,0.05,0.2,0.2,0.0,0.15,"Director, Strategic Programs | Remote, USA",other
+31395742,CONSULTANT,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.0,Desktop Support Specialist,INFORMATION-TECHNOLOGY
+93349646,CONSULTANT,0.2,0.2,0.0,0.05,0.2,0.1,0.1,0.2,Oracle Fusion Financial Functional Consultant,CONSULTANT
+25694422,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Sales Executive,SALES
+26291616,CONSULTANT,0.0,0.05,0.0,0.05,0.1,0.05,0.0,0.0,Technical Support Analyst,INFORMATION-TECHNOLOGY
+11020140,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,File Net Developer (remote),other
+93459677,CONSULTANT,0.0,0.05,0.0,0.0,0.0,0.0,0.2,0.15,Accountant,ACCOUNTANT
+18079050,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Senior Assistant Financial Controller,other
+25213006,CONSULTANT,0.1,0.1,0.0,0.05,0.1,0.1,0.0,0.0,Inside Sales Representative,SALES
+14517953,CONSULTANT,0.1,0.1,0.1,0.05,0.0,0.05,0.2,0.2,Lufkin Finance Analyst,FINANCE
+39308779,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Senior Internal Auditor,ACCOUNTANT
+51724595,CONSULTANT,0.1,0.1,0.0,0.0,0.1,0.05,0.2,0.15,Senior Analyst Benefits Management & Design,other
+22259768,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.2,Production Operator (Days),other
+10332998,CONSULTANT,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.0,Trial Attorney BI/UM,other
+24643412,CONSULTANT,0.0,0.05,0.0,0.0,0.1,0.1,0.1,0.05,File Net Developer (remote),other
+69181350,CONSULTANT,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.05,"Community Manger, Online Communities",other
+18856440,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Line Cook,CHEF
+15433732,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Content Marketing & Communications Manager,PUBLIC-RELATIONS
+15281412,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,.NET Software Engineer in Test (SDET),ENGINEERING
+15699744,CONSULTANT,0.0,0.0,0.0,0.05,0.1,0.1,0.0,0.0,Media Public Relations Specialist,PUBLIC-RELATIONS
+28951817,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.05,Legal Administrative Assistant - Litigation - 1927959,other
+38165833,CONSULTANT,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.1,Billing Specialist,other
+13586069,CONSULTANT,0.1,0.15,0.0,0.0,0.2,0.1,0.1,0.05,Marketing Intern,other
+30083884,CONSULTANT,0.1,0.05,0.0,0.05,0.1,0.05,0.0,0.05,Estimator - Commercial Construction,CONSTRUCTION
+51432451,CONSULTANT,0.1,0.15,0.1,0.05,0.2,0.1,0.2,0.15,Systems Administrator,INFORMATION-TECHNOLOGY
+31169070,CONSULTANT,0.2,0.15,0.1,0.05,0.0,0.0,0.0,0.15,"URGENT NEED - SOA Developer @ Chicago, IL - HYBRID",other
+29723311,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+22485475,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Public Relations Summer Intern,PUBLIC-RELATIONS
+22556198,CONSULTANT,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.0,Research Administrator III/IV,other
+30863060,CONSULTANT,0.1,0.15,0.0,0.0,0.1,0.05,0.0,0.1,Senior Systems Administrator- CC&B,INFORMATION-TECHNOLOGY
+78016758,CONSULTANT,0.3,0.25,0.0,0.0,0.1,0.15,0.1,0.15,Technical Support Analyst,INFORMATION-TECHNOLOGY
+12897903,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Human Resources Specialist,HR
+34875813,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Business Development Officer NY/NJ,BUSINESS-DEVELOPMENT
+11333660,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Marketing and Communications Manager,PUBLIC-RELATIONS
+21366189,CONSULTANT,0.2,0.2,0.1,0.1,0.2,0.15,0.2,0.25,Oracle Fusion Financial Functional Consultant,CONSULTANT
+32637306,CONSULTANT,0.0,0.0,0.0,0.05,0.2,0.1,0.0,0.0,Marketing & Public Relations Business Partner,PUBLIC-RELATIONS
+71888547,CONSULTANT,0.1,0.1,0.0,0.0,0.1,0.05,0.3,0.2,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+29770086,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.05,0.0,0.0,Summer Intern - Marketing/Social Media/Project,DIGITAL-MEDIA
+99714410,CONSULTANT,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.0,Materials Manager,other
+39441617,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Systems Administrator,INFORMATION-TECHNOLOGY
+12374933,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Technical Support Analyst,INFORMATION-TECHNOLOGY
+20176584,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Research And Development Manager,other
+32433431,CONSULTANT,0.0,0.05,0.0,0.05,0.1,0.05,0.0,0.0,Sales Executive,SALES
+88691367,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.05,0.0,0.0,Controller,other
+17025292,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Desktop Support Technician,INFORMATION-TECHNOLOGY
+23302948,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.05,Research Associate II,other
+24828381,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,CCT Registered Nurse,HEALTHCARE
+38896303,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Systems Administrator,INFORMATION-TECHNOLOGY
+31217840,CONSULTANT,0.1,0.05,0.0,0.05,0.0,0.05,0.1,0.1,Service Now - Information Technology Manager,INFORMATION-TECHNOLOGY
+38399177,CONSULTANT,0.1,0.05,0.0,0.0,0.0,0.05,0.0,0.0,Lead Route Service Driver,other
+19161572,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+29647215,CONSULTANT,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.05,Desktop Support Technician,INFORMATION-TECHNOLOGY
+73075521,CONSULTANT,0.0,0.0,0.3,0.15,0.0,0.0,0.0,0.0,Manufacturing Associate,other
+17983957,CONSULTANT,0.1,0.05,0.1,0.1,0.0,0.0,0.0,0.05,Network Administrator with Security Clearance,INFORMATION-TECHNOLOGY
+20314980,CONSULTANT,0.2,0.1,0.0,0.0,0.2,0.1,0.0,0.0,Windows Systems Administrator,INFORMATION-TECHNOLOGY
+21512769,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Research Technician III,other
+21568833,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Accountant,ACCOUNTANT
+27726066,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.1,0.05,Human Resources Generalist,HR
+91189201,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.1,0.1,Information Technology Specialist,INFORMATION-TECHNOLOGY
+95429627,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Controller – Washington DC,other
+12526702,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Quality Engineer,ENGINEERING
+92246939,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,SATCOM Analyst,other
+48533663,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Estimator / Project Manager,CONSTRUCTION
+38457612,CONSULTANT,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.0,Network Administrator with Security Clearance,INFORMATION-TECHNOLOGY
+27788376,CONSULTANT,0.1,0.05,0.0,0.0,0.1,0.05,0.2,0.1,Consultant - Government Advisory Services - Remote Eligible,CONSULTANT
+31016926,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.05,"Executive Director of Human Resources, Spaulding Rehabilitation Hospital",HR
+43378989,CONSULTANT,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.0,Technical Support Analyst,INFORMATION-TECHNOLOGY
+13454871,CONSULTANT,0.3,0.25,0.0,0.0,0.1,0.05,0.2,0.25,Oracle Fusion Financial Functional Consultant,CONSULTANT
+19936735,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Digital Marketing Coordinator,DIGITAL-MEDIA
+33919379,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.05,0.2,0.1,"Pharmacy Technician | Out Patient Pharmacy | Day/Evening Shift | $5,000 Sign On Bonus",HEALTHCARE
+95350373,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Behavior Support Specialist II, Part-Time",other
+15602094,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.05,0.0,0.0,Sr. Designer,DESIGNER
+95792386,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Senior Assistant Financial Controller,other
+28243590,CONSULTANT,0.0,0.05,0.1,0.05,0.0,0.0,0.0,0.05,Treasury Analyst I,FINANCE
+14593060,CONSULTANT,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.0,Technical Support Analyst,INFORMATION-TECHNOLOGY
+13313917,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Service Now Business Development Director,BUSINESS-DEVELOPMENT
+12251115,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.0,0.2,0.1,Social Media Manager (Digital Media Experience Required),DIGITAL-MEDIA
+20574232,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Level 2 Help Desk Technician,INFORMATION-TECHNOLOGY
+12955994,CONSULTANT,0.1,0.15,0.1,0.1,0.1,0.05,0.1,0.05,Senior Product Manager - Workers' Compensation (Mid to Large Accounts),other
+16964217,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Computed Tomography (CT) Technologist - FT, Evenings",other
+13215696,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Member Account Specialist,other
+29196643,CONSULTANT,0.1,0.05,0.0,0.0,0.0,0.0,0.2,0.1,Digital Coordinator,other
+22351830,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Full Stack Engineer,ENGINEERING
+11415967,CONSULTANT,0.1,0.05,0.1,0.05,0.0,0.0,0.1,0.15,"District Manager, Atlanta Metro",other
+29297393,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.05,0.0,0.0,Enterprise Accounts Portfolio Manager,other
+18227306,CONSULTANT,0.0,0.0,0.2,0.15,0.0,0.0,0.0,0.0,Member Account Specialist,other
+31201660,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.05,"District Manager, Atlanta Metro",other
+25258040,CONSULTANT,0.0,0.05,0.0,0.0,0.1,0.05,0.0,0.0,"Ecommerce Manager, Operations",other
+56792999,CONSULTANT,0.1,0.1,0.0,0.0,0.0,0.0,0.0,0.05,Head of ISV and Tech Alliances,other
+22571461,CONSULTANT,0.0,0.05,0.0,0.0,0.1,0.05,0.0,0.1,Telecom Business Support Systems Implementation Project Manager,other
+80527194,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,"Area Director of Sales, Lodging",SALES
+37818861,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Event & Production Assistant,other
+91116867,CONSULTANT,0.1,0.1,0.0,0.0,0.0,0.0,0.1,0.15,Universal Banker | Downtown Glenview,BANKING
+14346702,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Overnight Prepared Foods Team Member (Deli Service Counter & Culinary Venues) - Full Time,CHEF
+15083600,CONSULTANT,0.0,0.0,0.0,0.05,0.0,0.1,0.1,0.1,Sr. Treasury Analyst,FINANCE
+63670997,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Sr. Marketing Manager,other
+17307206,CONSULTANT,0.1,0.05,0.0,0.0,0.0,0.0,0.2,0.15,Lead Sales Associate Full Time - TOMMY HILFIGER,SALES
+67406885,CONSULTANT,0.1,0.15,0.0,0.05,0.0,0.05,0.4,0.3,Drilling Superintendent,CONSTRUCTION
+57364820,CONSULTANT,0.1,0.1,0.0,0.0,0.1,0.1,0.2,0.15,Mainframe Consultant with COBOL coding.- 15+ years of experience,CONSULTANT
+79570655,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.05,0.1,0.1,Lab Technician,other
+13569152,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.15,Program/Project Engineering Manager,ENGINEERING
+65062795,CONSULTANT,0.2,0.1,0.0,0.0,0.2,0.1,0.0,0.0,Oracle Fusion Financial Functional Consultant,CONSULTANT
+10984392,CONSULTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.1,0.05,Manufacturing Lead,other
+49777184,CONSULTANT,0.0,0.0,0.0,0.15,0.0,0.05,0.0,0.0,"Deputy General Manager, Oman",other
+11835339,CONSULTANT,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.0,Prep Cook,CHEF
+21156767,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.05,0.1,0.1,(only W2) .NET Back End or Full Stack Developer,other
+26234972,CONSULTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Public Relations Summer Intern,PUBLIC-RELATIONS
+15535920,CONSULTANT,0.1,0.05,0.0,0.0,0.1,0.05,0.0,0.0,Technical Support Analyst,INFORMATION-TECHNOLOGY
+26919036,CONSULTANT,0.0,0.0,0.1,0.1,0.0,0.0,0.0,0.1,"Ecommerce Manager, Operations",other
+57601040,CONSULTANT,0.0,0.05,0.0,0.05,0.0,0.05,0.0,0.0,Commodity Manager,other
+29076405,CONSULTANT,0.3,0.2,0.0,0.0,0.1,0.05,0.3,0.2,Leasing Professional - Copper 87,other
+26167298,CONSULTANT,0.0,0.0,0.0,0.0,0.2,0.1,0.0,0.0,Marketing Coordinator/Content Creator,DIGITAL-MEDIA
+13837784,DIGITAL-MEDIA,0.9,0.85,0.1,0.1,0.3,0.15,0.9,0.95,Digital Marketing Coordinator,DIGITAL-MEDIA
+16509761,DIGITAL-MEDIA,0.9,0.75,0.1,0.05,0.6,0.4,0.8,0.75,Social Media Marketing Intern,DIGITAL-MEDIA
+29915354,DIGITAL-MEDIA,0.1,0.15,0.0,0.05,0.0,0.0,0.4,0.35,Media Consultant/Audio-Visual Technician (underfill),CONSULTANT
+82929064,DIGITAL-MEDIA,0.7,0.7,0.0,0.05,0.0,0.05,0.8,0.7,Digital Marketing Manager,DIGITAL-MEDIA
+10515955,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.2,Account Executive Saa S - REMOTE,SALES
+14945250,DIGITAL-MEDIA,0.0,0.05,0.1,0.05,0.2,0.25,0.0,0.0,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+28609364,DIGITAL-MEDIA,0.2,0.4,0.1,0.05,0.1,0.15,0.7,0.5,Marketing and Communications Manager,PUBLIC-RELATIONS
+19861776,DIGITAL-MEDIA,0.2,0.2,0.0,0.0,0.1,0.1,0.2,0.25,Integrated Marketing Manager,other
+14036515,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Legal Administrative Assistant - Litigation - 1927959,other
+11005406,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,"System Administrator (Direct Hire, On-Site, W2 Only)",other
+17132168,DIGITAL-MEDIA,0.2,0.15,0.0,0.0,0.3,0.3,0.1,0.15,Business Development Representative,BUSINESS-DEVELOPMENT
+15353911,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,Artist Relations,other
+18501746,DIGITAL-MEDIA,0.6,0.6,0.0,0.0,0.1,0.15,0.4,0.55,Digital Marketing Manager,DIGITAL-MEDIA
+26341987,DIGITAL-MEDIA,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Technical Support Analyst,INFORMATION-TECHNOLOGY
+27419236,DIGITAL-MEDIA,0.1,0.15,0.0,0.0,0.0,0.0,0.5,0.55,Digital Marketing Specialist,DIGITAL-MEDIA
+13328680,DIGITAL-MEDIA,0.5,0.45,0.0,0.0,0.0,0.0,0.6,0.65,Events Marketing Lead (Contractor),other
+17584743,DIGITAL-MEDIA,0.4,0.5,0.0,0.1,0.5,0.6,0.1,0.05,Sr. Marketing Manager,other
+14761906,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.2,Part-Time Early Childhood Teacher Intern,TEACHER
+31162167,DIGITAL-MEDIA,0.4,0.4,0.0,0.0,0.2,0.2,0.4,0.6,Digital Media Coordinator,DIGITAL-MEDIA
+15226699,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Customer Service Representative,other
+25525152,DIGITAL-MEDIA,0.3,0.35,0.0,0.0,0.2,0.25,0.4,0.35,Volunteer Multimedia Animation Designer,DESIGNER
+13343786,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Benefits Administrator,HR
+15484097,DIGITAL-MEDIA,0.0,0.0,0.1,0.1,0.0,0.0,0.0,0.05,Media Consultant/Audio-Visual Technician (underfill),CONSULTANT
+25723793,DIGITAL-MEDIA,0.2,0.15,0.0,0.05,0.0,0.0,0.5,0.3,Digital Coordinator,other
+19444529,DIGITAL-MEDIA,0.7,0.65,0.0,0.0,0.4,0.45,0.5,0.45,Digital Marketing Intern,DIGITAL-MEDIA
+33893326,DIGITAL-MEDIA,0.7,0.65,0.0,0.0,0.2,0.3,0.6,0.6,Digital Marketing Coordinator,DIGITAL-MEDIA
+18442517,DIGITAL-MEDIA,0.3,0.2,0.0,0.0,0.2,0.15,0.0,0.05,"Online Store Content Specialist- Marketing Coordinator II Los Angeles ,CA",DIGITAL-MEDIA
+40883703,DIGITAL-MEDIA,0.7,0.75,0.0,0.0,0.3,0.25,0.8,0.8,Digital Marketing Manager,DIGITAL-MEDIA
+27981289,DIGITAL-MEDIA,0.7,0.75,0.0,0.0,0.3,0.25,0.9,0.8,Digital Marketing Coordinator,DIGITAL-MEDIA
+18900722,DIGITAL-MEDIA,0.1,0.05,0.0,0.0,0.0,0.0,0.2,0.2,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+28109594,DIGITAL-MEDIA,0.3,0.35,0.0,0.05,0.0,0.1,0.5,0.6,Communications Manager,PUBLIC-RELATIONS
+31929166,DIGITAL-MEDIA,0.3,0.2,0.1,0.05,0.0,0.05,0.2,0.2,Digital Media Coordinator,DIGITAL-MEDIA
+24574164,DIGITAL-MEDIA,0.2,0.15,0.0,0.0,0.0,0.0,0.5,0.3,Account Executive Saa S - REMOTE,SALES
+23085604,DIGITAL-MEDIA,0.1,0.35,0.0,0.0,0.3,0.25,0.2,0.2,Integrated Marketing Manager,other
+27080812,DIGITAL-MEDIA,0.2,0.2,0.1,0.05,0.0,0.0,0.4,0.4,Power-Business Development Manager,BUSINESS-DEVELOPMENT
+14209965,DIGITAL-MEDIA,0.1,0.05,0.0,0.0,0.0,0.0,0.5,0.5,Senior Media Planner- (Media Agency Side),other
+20330739,DIGITAL-MEDIA,0.1,0.15,0.1,0.05,0.0,0.0,0.3,0.25,"Senior Director, Global Retail Excellence Skin Health & Beauty",other
+37739183,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,Philanthropy Officer,other
+14771530,DIGITAL-MEDIA,0.0,0.05,0.0,0.0,0.0,0.05,0.1,0.15,Event & Production Assistant,other
+62700506,DIGITAL-MEDIA,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Account Executive Saa S - REMOTE,SALES
+34319869,DIGITAL-MEDIA,0.1,0.05,0.0,0.0,0.0,0.0,0.4,0.3,Senior Technical Training Specialist,other
+30999638,DIGITAL-MEDIA,0.2,0.2,0.0,0.05,0.1,0.15,0.0,0.05,Public Relations Summer Intern,PUBLIC-RELATIONS
+11677012,DIGITAL-MEDIA,1.0,0.85,0.0,0.05,0.4,0.4,0.9,0.75,Social Media Manager,DIGITAL-MEDIA
+18525641,DIGITAL-MEDIA,0.8,0.7,0.0,0.0,0.7,0.65,0.3,0.4,Sr. Marketing Manager,other
+91539554,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Online Data Analyst,other
+13503650,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Onsite General Manager - HOA (FAZ2023-6885),other
+23864858,DIGITAL-MEDIA,0.6,0.4,0.1,0.05,0.2,0.15,0.7,0.55,Digital Marketing Specialist,DIGITAL-MEDIA
+24658786,DIGITAL-MEDIA,0.4,0.55,0.0,0.0,0.2,0.3,0.3,0.5,Digital Marketing Strategist,DIGITAL-MEDIA
+39166680,DIGITAL-MEDIA,0.5,0.45,0.1,0.05,0.1,0.15,0.4,0.5,Digital Marketing Analyst,DIGITAL-MEDIA
+25038571,DIGITAL-MEDIA,0.5,0.65,0.1,0.1,0.5,0.4,0.4,0.5,Sr. Marketing Manager,other
+33542483,DIGITAL-MEDIA,0.6,0.4,0.1,0.05,0.5,0.5,0.2,0.25,Digital Marketing Specialist,DIGITAL-MEDIA
+58915642,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,Digital Coordinator,other
+18927233,DIGITAL-MEDIA,0.7,0.55,0.1,0.05,0.4,0.4,0.4,0.35,Digital Marketing Coordinator,DIGITAL-MEDIA
+16893572,DIGITAL-MEDIA,0.7,0.65,0.0,0.0,0.2,0.2,0.8,0.7,Digital Marketing Manager,DIGITAL-MEDIA
+18488289,DIGITAL-MEDIA,0.8,0.7,0.1,0.1,0.3,0.15,0.9,0.7,Marketing Coordinator/Content Creator,DIGITAL-MEDIA
+31909493,DIGITAL-MEDIA,0.8,0.8,0.0,0.0,0.6,0.55,0.7,0.65,Digital Marketing Coordinator,DIGITAL-MEDIA
+29002596,DIGITAL-MEDIA,0.6,0.5,0.1,0.15,0.7,0.55,0.5,0.45,Digital Marketing Coordinator,DIGITAL-MEDIA
+73282756,DIGITAL-MEDIA,0.3,0.2,0.0,0.0,0.0,0.05,0.7,0.45,Digital Marketing Manager,DIGITAL-MEDIA
+94492380,DIGITAL-MEDIA,0.6,0.8,0.0,0.0,0.5,0.55,0.8,0.7,Sr. Marketing Manager,other
+18905648,DIGITAL-MEDIA,0.4,0.3,0.0,0.1,0.1,0.05,0.9,0.75,Communications Manager,PUBLIC-RELATIONS
+70196518,DIGITAL-MEDIA,0.7,0.55,0.0,0.1,0.3,0.2,0.6,0.4,Public Relations Intern,PUBLIC-RELATIONS
+56952849,DIGITAL-MEDIA,0.0,0.05,0.0,0.0,0.2,0.5,0.0,0.0,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+40311088,DIGITAL-MEDIA,0.2,0.4,0.0,0.0,0.8,0.6,0.2,0.15,Communications Coordinator - School of Integrative Biology,PUBLIC-RELATIONS
+19053815,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.15,Program Coordinator - Advancement & Development,other
+10005171,DIGITAL-MEDIA,0.0,0.1,0.0,0.0,0.0,0.0,0.1,0.05,Public Relations Intern,PUBLIC-RELATIONS
+26160200,DIGITAL-MEDIA,0.5,0.6,0.0,0.0,0.4,0.4,0.6,0.35,Digital Marketing Specialist,DIGITAL-MEDIA
+59011090,DIGITAL-MEDIA,0.7,0.7,0.1,0.05,0.3,0.2,1.0,0.9,Digital Media Coordinator,DIGITAL-MEDIA
+34583750,DIGITAL-MEDIA,0.2,0.1,0.0,0.0,0.0,0.05,0.6,0.4,Marketing & Public Relations Business Partner,PUBLIC-RELATIONS
+22380187,DIGITAL-MEDIA,0.7,0.65,0.0,0.0,0.1,0.05,1.0,0.95,Public Relations Summer Intern,PUBLIC-RELATIONS
+24953921,DIGITAL-MEDIA,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Member Account Specialist,other
+20490741,DIGITAL-MEDIA,0.2,0.15,0.0,0.0,0.1,0.05,0.0,0.05,"Sales Development Rep - Greenville, NC",SALES
+21125113,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Desktop Support Technician,INFORMATION-TECHNOLOGY
+11270462,DIGITAL-MEDIA,0.6,0.65,0.1,0.05,0.5,0.55,0.5,0.5,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+90685127,DIGITAL-MEDIA,0.9,0.9,0.0,0.0,0.6,0.6,0.9,0.8,Digital Marketing Coordinator,DIGITAL-MEDIA
+20628003,DIGITAL-MEDIA,0.9,0.8,0.0,0.0,0.4,0.45,0.8,0.85,Digital Marketing Specialist,DIGITAL-MEDIA
+30504149,DIGITAL-MEDIA,0.9,0.8,0.0,0.0,0.5,0.45,0.8,0.8,Digital Marketing Coordinator,DIGITAL-MEDIA
+25706337,DIGITAL-MEDIA,0.8,0.65,0.0,0.0,0.4,0.35,0.9,0.7,Digital Marketing Coordinator,DIGITAL-MEDIA
+91318828,DIGITAL-MEDIA,0.5,0.4,0.0,0.0,0.2,0.15,0.8,0.55,Marketing Content Specialist,DIGITAL-MEDIA
+42156237,DIGITAL-MEDIA,0.0,0.05,0.0,0.0,0.1,0.05,0.1,0.1,Marketing Data Analyst,other
+80679862,DIGITAL-MEDIA,1.0,0.75,0.0,0.0,0.3,0.3,0.8,0.8,Digital Marketing Coordinator,DIGITAL-MEDIA
+16276121,DIGITAL-MEDIA,0.6,0.65,0.1,0.05,0.1,0.25,0.8,0.75,"Sales Development Rep - Greenville, NC",SALES
+27921561,DIGITAL-MEDIA,0.0,0.0,0.0,0.0,0.0,0.05,0.2,0.15,Associate Graphic Design Intern,DESIGNER
+50219114,DIGITAL-MEDIA,0.7,0.7,0.0,0.05,0.4,0.35,0.7,0.7,Digital Marketing Coordinator,DIGITAL-MEDIA
+30864828,DIGITAL-MEDIA,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.05,Office / Production Manager,other
+17562754,DIGITAL-MEDIA,0.9,0.7,0.0,0.0,0.7,0.5,0.3,0.4,Digital Marketing Specialist,DIGITAL-MEDIA
+24679149,DIGITAL-MEDIA,0.1,0.05,0.0,0.0,0.1,0.05,0.5,0.35,Digital Media Coordinator,DIGITAL-MEDIA
+81508860,DIGITAL-MEDIA,0.5,0.45,0.1,0.1,0.2,0.25,0.6,0.4,Marketing Coordinator/Content Creator,DIGITAL-MEDIA
+28679359,DIGITAL-MEDIA,0.3,0.5,0.0,0.0,0.2,0.25,0.8,0.55,Paid Marketing Specialist,other
+14556869,DIGITAL-MEDIA,0.5,0.6,0.0,0.0,0.2,0.1,0.7,0.6,Communications Manager,PUBLIC-RELATIONS
+23810469,DIGITAL-MEDIA,0.9,0.6,0.0,0.0,0.5,0.45,0.7,0.5,Digital Marketing Coordinator,DIGITAL-MEDIA
+16536141,DIGITAL-MEDIA,0.9,0.65,0.0,0.0,0.3,0.3,0.9,0.75,Digital Marketing Coordinator,DIGITAL-MEDIA
+12085736,DIGITAL-MEDIA,0.7,0.55,0.0,0.0,0.2,0.2,0.6,0.6,Digital Marketing Manager,DIGITAL-MEDIA
+20210676,DIGITAL-MEDIA,0.2,0.35,0.0,0.05,0.0,0.1,0.7,0.45,Communications Specialist II,PUBLIC-RELATIONS
+22706174,DIGITAL-MEDIA,0.5,0.45,0.0,0.05,0.2,0.35,0.6,0.6,Marketing and Communications Manager,PUBLIC-RELATIONS
+18354623,DIGITAL-MEDIA,0.7,0.65,0.0,0.05,0.2,0.3,0.8,0.75,Digital Marketing Coordinator,DIGITAL-MEDIA
+17432318,DIGITAL-MEDIA,0.3,0.3,0.0,0.0,0.0,0.0,0.7,0.55,Public Relations Summer Intern,PUBLIC-RELATIONS
+15180322,CHEF,0.0,0.05,0.1,0.1,0.0,0.0,0.2,0.25,"Sales Associate - 352 Long Island City, NY 11101",SALES
+24221960,CHEF,1.0,0.8,0.0,0.0,0.0,0.0,0.9,0.9,Prep Cook,CHEF
+24673903,CHEF,0.2,0.15,0.0,0.05,0.0,0.0,0.9,0.6,Executive Chef,CHEF
+19007667,CHEF,0.9,0.95,0.0,0.0,0.6,0.25,0.9,0.9,Executive Chef,CHEF
+30311202,CHEF,1.0,0.95,0.1,0.05,0.5,0.3,1.0,0.95,Line Cook,CHEF
+11121498,CHEF,1.0,0.9,0.0,0.05,0.0,0.0,1.0,1.0,COOK I - BUFFET,CHEF
+32518109,CHEF,0.7,0.65,0.1,0.05,0.0,0.05,0.7,0.75,Construction Laborer,CONSTRUCTION
+26718039,CHEF,0.9,0.95,0.0,0.0,0.6,0.45,0.9,0.85,Executive Chef,CHEF
+23568731,CHEF,1.0,0.95,0.0,0.0,0.2,0.35,1.0,1.0,Line Cook,CHEF
+14663897,CHEF,0.9,0.7,0.0,0.0,0.3,0.2,0.9,0.9,Prep Cook,CHEF
+21904897,CHEF,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+23591247,CHEF,0.2,0.1,0.1,0.05,0.0,0.0,1.0,0.75,GC Retail Operations Associate Store 440,other
+16594812,CHEF,1.0,1.0,0.1,0.05,0.0,0.05,1.0,1.0,Prep Cook,CHEF
+19831366,CHEF,1.0,0.95,0.0,0.0,0.0,0.0,1.0,1.0,Line Cook,CHEF
+16804396,CHEF,0.9,0.9,0.1,0.05,0.4,0.4,1.0,0.95,COOK LINE SPECIALTY ONDORI,CHEF
+92122785,CHEF,1.0,1.0,0.1,0.05,0.4,0.3,1.0,1.0,Executive Chef,CHEF
+27831220,CHEF,1.0,1.0,0.0,0.0,0.2,0.25,1.0,1.0,Prep Cook,CHEF
+13411858,CHEF,0.0,0.05,0.0,0.0,0.1,0.05,0.1,0.1,Health Fitness Specialist Substitute,FITNESS
+25924968,CHEF,1.0,1.0,0.1,0.05,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+34252537,CHEF,0.7,0.65,0.0,0.1,0.0,0.0,0.8,0.75,General Manager - 1927630,other
+81373857,CHEF,0.1,0.25,0.1,0.05,0.0,0.05,0.7,0.65,Membership Specialist,other
+92985983,CHEF,1.0,0.9,0.0,0.0,0.1,0.05,1.0,1.0,Executive Chef,CHEF
+34452806,CHEF,0.9,0.8,0.1,0.05,0.0,0.05,1.0,1.0,Executive Chef,CHEF
+21611637,CHEF,0.9,0.85,0.0,0.0,0.1,0.2,1.0,1.0,Executive Chef,CHEF
+13095891,CHEF,1.0,0.8,0.0,0.05,0.0,0.0,1.0,1.0,Executive Chef,CHEF
+12717345,CHEF,1.0,0.95,0.0,0.0,0.2,0.2,1.0,1.0,Prep Cook,CHEF
+23841877,CHEF,0.0,0.1,0.0,0.0,0.0,0.0,0.2,0.2,Admin Assistant Level,other
+23032276,CHEF,1.0,0.85,0.0,0.0,0.0,0.0,1.0,1.0,Specialty Chef (Chef de Cuisine)- Main Kitchen- Harrah's Resort So Cal,CHEF
+32605413,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Operations Coordinator,other
+65373280,CHEF,1.0,1.0,0.0,0.0,0.4,0.35,1.0,1.0,Prep Cook,CHEF
+27909372,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.4,Pilates Studio Manager (Full-Time),FITNESS
+47603843,CHEF,0.1,0.1,0.0,0.0,0.0,0.05,0.1,0.4,Line Cook,CHEF
+11444536,CHEF,0.3,0.15,0.0,0.0,0.0,0.0,0.8,0.6,Outside Sales Representative,SALES
+25953797,CHEF,1.0,1.0,0.0,0.0,0.8,0.8,1.0,1.0,Prep Cook,CHEF
+23185829,CHEF,1.0,0.8,0.1,0.05,0.1,0.05,1.0,1.0,Cook Snack Bar,CHEF
+21869994,CHEF,1.0,0.85,0.1,0.05,0.0,0.0,0.8,0.9,Specialty Chef (Chef de Cuisine)- Main Kitchen- Harrah's Resort So Cal,CHEF
+28424982,CHEF,1.0,0.9,0.0,0.0,0.0,0.0,1.0,1.0,Pastry Chef,CHEF
+47317494,CHEF,0.1,0.1,0.0,0.0,0.1,0.05,0.0,0.15,Bilingual Spanish Administrative Assistant,other
+29784524,CHEF,0.8,0.75,0.0,0.0,0.6,0.45,0.8,0.7,Server,other
+10001727,CHEF,0.2,0.2,0.0,0.0,0.1,0.1,0.5,0.5,Sous Chef,CHEF
+74522938,CHEF,1.0,1.0,0.0,0.05,0.1,0.05,1.0,1.0,Prep Cook,CHEF
+91591026,CHEF,0.4,0.55,0.2,0.1,0.0,0.0,1.0,0.8,Executive Chef,CHEF
+21511817,CHEF,0.6,0.7,0.0,0.05,0.2,0.2,1.0,0.9,Chef de Cuisine,CHEF
+35468363,CHEF,1.0,1.0,0.1,0.15,0.0,0.0,1.0,1.0,Executive Chef,CHEF
+37231163,CHEF,1.0,0.95,0.0,0.0,0.6,0.4,1.0,1.0,Prep Cook,CHEF
+16924102,CHEF,0.8,0.4,0.0,0.0,0.0,0.0,1.0,1.0,Executive Chef,CHEF
+28092317,CHEF,1.0,0.9,0.0,0.05,0.2,0.35,1.0,1.0,Executive Chef,CHEF
+16855929,CHEF,0.9,0.9,0.1,0.05,0.0,0.0,0.9,0.9,Cook - St Joseph Village,CHEF
+29211359,CHEF,0.9,0.95,0.0,0.0,0.1,0.1,1.0,0.95,Line Cook,CHEF
+27820360,CHEF,1.0,1.0,0.0,0.1,0.4,0.4,1.0,1.0,Prep Cook,CHEF
+48580330,CHEF,1.0,1.0,0.1,0.05,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+29072179,CHEF,1.0,0.95,0.0,0.0,0.3,0.4,1.0,1.0,Station Cook l - Holiday Inn Corpus Christi,CHEF
+94047639,CHEF,0.9,0.8,0.1,0.05,0.1,0.05,1.0,1.0,Line Cook,CHEF
+21622444,CHEF,0.9,0.9,0.0,0.0,0.2,0.2,0.9,0.9,Line Cook,CHEF
+33964275,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,Communications Manager,PUBLIC-RELATIONS
+21101152,CHEF,1.0,1.0,0.0,0.0,0.3,0.2,1.0,1.0,Prep Cook,CHEF
+25128608,CHEF,1.0,1.0,0.0,0.05,0.2,0.15,1.0,1.0,EXECUTIVE CHEF - Waterfront Restaurant,CHEF
+18825446,CHEF,1.0,1.0,0.1,0.05,0.5,0.45,1.0,1.0,Executive Chef,CHEF
+61322296,CHEF,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+20817322,CHEF,1.0,1.0,0.0,0.05,0.2,0.1,1.0,1.0,Line Cook,CHEF
+29449419,CHEF,0.9,0.75,0.0,0.0,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+20321582,CHEF,1.0,0.95,0.0,0.0,0.1,0.05,1.0,1.0,Prep Cook,CHEF
+19285236,CHEF,1.0,1.0,0.0,0.0,0.3,0.35,1.0,0.95,Executive Chef,CHEF
+13264154,CHEF,1.0,0.9,0.0,0.0,0.0,0.0,1.0,0.95,Assistant Pastry Chef,CHEF
+47729453,CHEF,1.0,0.85,0.0,0.0,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+51554903,CHEF,1.0,0.95,0.1,0.1,0.0,0.1,1.0,1.0,Line Cook,CHEF
+14569498,CHEF,1.0,0.9,0.0,0.0,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+22561438,CHEF,1.0,1.0,0.0,0.0,0.8,0.8,1.0,1.0,Executive Chef,CHEF
+12420359,CHEF,1.0,0.85,0.0,0.0,0.1,0.05,1.0,1.0,Pastry Chef,CHEF
+16248476,CHEF,1.0,1.0,0.0,0.0,0.5,0.4,1.0,1.0,Executive Chef,CHEF
+10653119,CHEF,0.9,0.95,0.0,0.0,0.4,0.4,1.0,1.0,Executive Chef,CHEF
+11209758,CHEF,0.1,0.05,0.1,0.05,0.0,0.0,0.1,0.2,Digital Marketing Manager- Beauty Industry,DIGITAL-MEDIA
+86551046,CHEF,1.0,0.95,0.0,0.0,0.0,0.0,1.0,1.0,Line Cook,CHEF
+23807940,CHEF,1.0,0.75,0.0,0.05,0.1,0.05,1.0,0.9,Sous Chef,CHEF
+29775391,CHEF,0.8,0.85,0.0,0.0,0.1,0.2,1.0,1.0,Executive Chef,CHEF
+53265899,CHEF,1.0,0.75,0.0,0.0,0.0,0.05,1.0,1.0,Pastry Chef,CHEF
+38309905,CHEF,1.0,1.0,0.0,0.05,0.5,0.4,1.0,1.0,Executive Chef,CHEF
+29772450,CHEF,1.0,0.9,0.0,0.1,0.0,0.0,1.0,1.0,Sous Chef,CHEF
+21334981,CHEF,0.8,0.8,0.1,0.1,0.1,0.05,1.0,0.95,Sous Chef,CHEF
+10276858,CHEF,1.0,1.0,0.1,0.05,0.1,0.1,1.0,1.0,Prep Cook,CHEF
+10588874,CHEF,1.0,0.9,0.0,0.05,0.0,0.0,1.0,1.0,Executive Chef,CHEF
+35157762,CHEF,1.0,1.0,0.1,0.1,0.0,0.05,1.0,1.0,Prep Cook,CHEF
+91072502,CHEF,1.0,0.95,0.1,0.05,0.0,0.05,1.0,1.0,Pastry Chef,CHEF
+13212436,CHEF,1.0,0.85,0.0,0.0,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+15261348,CHEF,1.0,0.95,0.0,0.0,0.0,0.05,1.0,1.0,Executive Chef,CHEF
+27662298,CHEF,1.0,1.0,0.1,0.05,0.2,0.25,1.0,1.0,Prep Cook,CHEF
+16066857,CHEF,1.0,1.0,0.0,0.05,0.0,0.05,1.0,1.0,Executive Chef,CHEF
+30337969,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Member Loyalty Representative,other
+10333299,CHEF,0.3,0.2,0.0,0.0,0.0,0.0,0.4,0.3,Market Grille Department Manager,other
+28396528,CHEF,0.0,0.05,0.0,0.0,0.0,0.0,0.2,0.15,CMA/LPN/RN - Carlisle Family Medicine Clinic,HEALTHCARE
+19268120,CHEF,1.0,0.9,0.0,0.0,0.0,0.1,1.0,1.0,Prep Cook,CHEF
+20691949,CHEF,1.0,0.95,0.0,0.05,0.0,0.05,1.0,1.0,Line Cook,CHEF
+26189601,CHEF,1.0,1.0,0.0,0.05,0.7,0.55,1.0,1.0,Chef de Cuisine,CHEF
+30826569,CHEF,0.7,0.7,0.0,0.0,0.1,0.1,0.7,0.75,Diet Tech Registered,other
+91268638,CHEF,1.0,0.95,0.1,0.05,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+18036030,CHEF,0.8,0.75,0.0,0.0,0.0,0.0,0.6,0.65,Dishwasher - Luke's 32 Bridge,other
+36366044,CHEF,0.1,0.05,0.1,0.05,0.0,0.0,0.1,0.05,"Store Director- Las Vegas, NV (Bellagio)",other
+23398733,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Academic Tutor,TEACHER
+29990140,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Public Relations Summer Intern,PUBLIC-RELATIONS
+30128072,CHEF,0.0,0.0,0.2,0.1,0.1,0.1,0.0,0.0,"Trade Publishing Rights/ Cross-Channel, Summer 2024 Intern",other
+28176889,CHEF,0.7,0.6,0.1,0.1,0.1,0.05,0.3,0.2,Prep Cook,CHEF
+10889157,CHEF,1.0,0.9,0.0,0.05,0.0,0.0,1.0,1.0,Station Cook l - Holiday Inn Corpus Christi,CHEF
+19951766,CHEF,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.25,Host/Hostess,other
+57262959,CHEF,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Marketing Representative - Management Opportunity,other
+20033302,CHEF,0.1,0.05,0.0,0.0,0.1,0.05,0.0,0.05,Digital Marketing Manager- Beauty Industry,DIGITAL-MEDIA
+24709432,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GC Retail Operations Associate Store 440,other
+62555739,CHEF,0.4,0.35,0.2,0.1,0.2,0.2,0.4,0.25,Culinary Diet Technician,CHEF
+31547476,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Member Account Specialist,other
+18480859,CHEF,1.0,0.85,0.0,0.0,0.2,0.15,1.0,1.0,Executive Chef,CHEF
+12254068,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Loan Officer,BANKING
+11432686,CHEF,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Business Development Assistant - Grocery,BUSINESS-DEVELOPMENT
+25452321,CHEF,0.6,0.6,0.1,0.05,0.0,0.0,0.5,0.45,Dishwasher - Luke's 32 Bridge,other
+28230807,CHEF,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,Prep Cook,CHEF
+15354126,CHEF,1.0,1.0,0.1,0.05,0.3,0.3,1.0,1.0,Prep Cook,CHEF
+12155206,CHEF,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,Elem. Life Skills Special Education Teacher,TEACHER
+27298953,CHEF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"District Manager, Atlanta Metro",other
+68338341,CHEF,0.9,0.95,0.0,0.0,0.5,0.45,1.0,1.0,Executive Chef,CHEF
+22349169,CHEF,1.0,0.95,0.1,0.05,0.1,0.05,1.0,1.0,Prep Cook,CHEF
+11877150,FINANCE,0.3,0.2,0.1,0.05,0.2,0.1,0.3,0.35,Senior Accountant,ACCOUNTANT
+86549455,FINANCE,0.0,0.0,0.0,0.05,0.1,0.05,0.1,0.05,Compensation & Analytics Manager,other
+26530575,FINANCE,0.2,0.35,0.1,0.1,0.3,0.3,0.1,0.15,Director of Finance,FINANCE
+23955183,FINANCE,0.2,0.1,0.0,0.1,0.0,0.05,0.1,0.15,Acquisition Agent,other
+24854026,FINANCE,0.7,0.55,0.0,0.0,0.3,0.3,0.9,0.9,Financial Analyst,FINANCE
+48285304,FINANCE,0.2,0.3,0.0,0.0,0.2,0.25,0.4,0.4,Materials Manager,other
+14722634,FINANCE,0.3,0.25,0.0,0.0,0.1,0.15,0.3,0.25,Controller,other
+27789372,FINANCE,0.1,0.15,0.0,0.0,0.0,0.1,0.1,0.15,Accountant,ACCOUNTANT
+26767199,FINANCE,0.2,0.1,0.1,0.05,0.2,0.15,0.1,0.15,Senior Assistant Financial Controller,other
+15891494,FINANCE,0.2,0.3,0.0,0.0,0.1,0.2,0.2,0.25,Financial Analyst II (Lab Business Operations - Hybrid),FINANCE
+78229715,FINANCE,0.2,0.15,0.0,0.0,0.0,0.0,0.0,0.05,Accountant,ACCOUNTANT
+22720697,FINANCE,0.1,0.1,0.2,0.1,0.0,0.0,0.0,0.1,Billing Analyst - Finance,FINANCE
+70541112,FINANCE,0.1,0.3,0.0,0.0,0.1,0.15,0.1,0.2,Corporate Controller,other
+20705888,FINANCE,0.0,0.0,0.1,0.1,0.0,0.0,0.1,0.05,Recreation Assistant (Fitness),FITNESS
+28522529,FINANCE,0.3,0.5,0.0,0.0,0.5,0.4,0.5,0.4,Chief Financial Officer (CFO),other
+19147603,FINANCE,0.0,0.1,0.0,0.0,0.0,0.05,0.1,0.1,Staff Accountant,ACCOUNTANT
+11490673,FINANCE,0.2,0.2,0.0,0.05,0.0,0.0,0.3,0.25,Chief Financial Officer,other
+84356308,FINANCE,0.3,0.25,0.1,0.05,0.5,0.45,0.1,0.15,Senior Accountant,ACCOUNTANT
+91564103,FINANCE,0.1,0.15,0.0,0.1,0.3,0.15,0.1,0.1,Senior Accountant,ACCOUNTANT
+22622351,FINANCE,0.1,0.1,0.0,0.0,0.2,0.1,0.2,0.1,Senior Accountant,ACCOUNTANT
+61634281,FINANCE,0.0,0.0,0.0,0.05,0.0,0.05,0.0,0.0,Communications Manager,PUBLIC-RELATIONS
+24530382,FINANCE,0.5,0.4,0.0,0.0,0.4,0.4,0.6,0.5,Sr. Treasury Analyst,FINANCE
+27018361,FINANCE,0.0,0.0,0.1,0.1,0.0,0.1,0.2,0.3,Accountant,ACCOUNTANT
+92524964,FINANCE,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.15,Accountant,ACCOUNTANT
+19405513,FINANCE,0.3,0.25,0.0,0.0,0.1,0.2,0.1,0.25,Accounts Receivable Specialist (Hybrid),ACCOUNTANT
+17775916,FINANCE,0.4,0.4,0.1,0.05,0.5,0.5,0.4,0.5,Chief Financial Officer,other
+18975686,FINANCE,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,Loan Officer,BANKING
+28758002,FINANCE,0.2,0.1,0.0,0.0,0.1,0.05,0.2,0.2,Corporate Controller,other
+59938965,FINANCE,0.2,0.25,0.2,0.1,0.1,0.1,0.2,0.15,"Ecommerce Manager, Operations",other
+28396458,FINANCE,0.0,0.0,0.0,0.05,0.0,0.0,0.2,0.15,"District Manager, Atlanta Metro",other
+27914096,FINANCE,0.5,0.35,0.0,0.0,0.2,0.1,0.1,0.25,Senior Accountant,ACCOUNTANT
+57088974,FINANCE,0.2,0.25,0.0,0.0,0.3,0.2,0.2,0.1,Chief Financial Officer (CFO),other
+26231609,FINANCE,0.3,0.55,0.0,0.0,0.4,0.45,0.5,0.55,Senior Accountant,ACCOUNTANT
+20836112,FINANCE,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.05,Veterinary Student Representative - Western University CVM,other
+28398216,FINANCE,0.0,0.1,0.0,0.0,0.0,0.0,0.1,0.1,Staff Accountant,ACCOUNTANT
+26961846,FINANCE,0.1,0.1,0.0,0.05,0.0,0.0,0.0,0.1,Audit Manager - 1569589,other
+37931076,FINANCE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Member Account Specialist,other
+16426777,FINANCE,0.3,0.25,0.0,0.05,0.0,0.0,0.7,0.75,Senior FP&A Role - Indy - Growing Company; Great Benefits,FINANCE
+26750846,FINANCE,0.2,0.15,0.0,0.0,0.2,0.2,0.1,0.1,Staff Accountant-Field,ACCOUNTANT
+28623782,FINANCE,0.1,0.15,0.0,0.0,0.0,0.05,0.1,0.25,Member Account Specialist,other
+81677620,FINANCE,0.2,0.15,0.0,0.05,0.2,0.15,0.1,0.15,Senior Assistant Financial Controller,other
+14413148,FINANCE,0.1,0.15,0.0,0.0,0.2,0.15,0.2,0.25,Project Coordinator Intern,other
+76454959,FINANCE,0.4,0.45,0.0,0.1,0.1,0.2,0.7,0.75,Senior Financial Analyst,FINANCE
+11441764,FINANCE,0.4,0.35,0.0,0.0,0.1,0.1,0.2,0.15,Financial Analyst II (Lab Business Operations - Hybrid),FINANCE
+24411323,FINANCE,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.15,"Area Director of Sales, Lodging",SALES
+33685988,FINANCE,0.1,0.1,0.0,0.0,0.0,0.0,0.2,0.15,Controller,other
+62850928,FINANCE,0.3,0.25,0.1,0.05,0.3,0.4,0.1,0.2,Director of Finance,FINANCE
+34250007,FINANCE,0.0,0.15,0.0,0.0,0.0,0.05,0.0,0.1,Accountant,ACCOUNTANT
+74849878,FINANCE,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,Administrative Assistant,other
+25497147,FINANCE,0.2,0.25,0.0,0.0,0.5,0.4,0.1,0.1,Accountant,ACCOUNTANT
+31948488,FINANCE,0.3,0.2,0.1,0.05,0.2,0.15,0.1,0.15,Billing Analyst - Finance,FINANCE
+18640927,FINANCE,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.05,Customer Service Consultant - Hybrid (Phoenix),CONSULTANT
+77638654,FINANCE,0.2,0.1,0.0,0.05,0.0,0.0,0.2,0.15,Office Manager & Corporate Culture,other
+38441665,FINANCE,0.3,0.2,0.0,0.0,0.2,0.1,0.2,0.15,Billing Analyst - Finance,FINANCE
+18072085,FINANCE,0.2,0.2,0.1,0.05,0.2,0.25,0.1,0.05,Financial Analyst,FINANCE
+14408510,FINANCE,0.1,0.3,0.0,0.0,0.0,0.05,0.3,0.2,Sr. Cost Accountant,ACCOUNTANT
+12858898,FINANCE,0.7,0.6,0.0,0.0,0.2,0.15,0.8,0.7,Senior Financial Analyst,FINANCE
+24670867,FINANCE,0.1,0.15,0.0,0.0,0.0,0.1,0.0,0.1,Senior Assistant Financial Controller,other
+29648950,FINANCE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Real Estate Agent,other
+27330027,FINANCE,0.7,0.7,0.1,0.05,0.6,0.4,0.6,0.55,Senior FP&A Role - Indy - Growing Company; Great Benefits,FINANCE
+17880988,FINANCE,0.3,0.45,0.0,0.0,0.2,0.2,0.2,0.35,Lufkin Finance Analyst,FINANCE
+15011085,FINANCE,0.6,0.45,0.1,0.05,0.0,0.05,0.5,0.55,Cost Accountant,ACCOUNTANT
+20977412,FINANCE,0.1,0.2,0.2,0.1,0.1,0.15,0.3,0.2,Chief Financial Officer,other
+26013403,FINANCE,0.2,0.1,0.0,0.0,0.0,0.05,0.2,0.25,Vice President Finance,FINANCE
+84373843,FINANCE,0.0,0.05,0.0,0.05,0.0,0.05,0.1,0.15,Personal Banker,BANKING
+21912637,FINANCE,0.3,0.2,0.0,0.1,0.1,0.1,0.4,0.3,Billing Analyst - Finance,FINANCE
+14181049,FINANCE,0.5,0.55,0.1,0.1,0.6,0.35,0.5,0.55,Senior FP&A Role - Indy - Growing Company; Great Benefits,FINANCE
+29998869,FINANCE,0.2,0.3,0.0,0.0,0.2,0.15,0.8,0.55,Shift Lead,other
+18024825,FINANCE,0.5,0.5,0.0,0.05,0.4,0.35,0.4,0.25,Financial Analyst,FINANCE
+28973180,FINANCE,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.1,Director of Marketing,other
+23573064,FINANCE,0.2,0.25,0.0,0.0,0.1,0.15,0.3,0.3,Chief Financial Officer,other
+10549585,FINANCE,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.0,Information Technology Support Specialist,INFORMATION-TECHNOLOGY
+23354541,FINANCE,0.2,0.25,0.0,0.0,0.1,0.05,0.1,0.3,Staff Accountant,ACCOUNTANT
+29494962,FINANCE,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.05,Member Account Specialist,other
+81217013,FINANCE,0.2,0.35,0.0,0.0,0.0,0.05,0.5,0.65,Corporate Controller,other
+39675895,FINANCE,0.2,0.35,0.0,0.0,0.2,0.1,0.4,0.45,Telecom Business Support Systems Implementation Project Manager,other
+12071138,FINANCE,0.2,0.25,0.0,0.05,0.0,0.05,0.3,0.2,Director of Finance,FINANCE
+25330083,FINANCE,0.3,0.3,0.0,0.0,0.2,0.3,0.2,0.2,Director of Finance,FINANCE
+69487178,FINANCE,0.5,0.3,0.0,0.0,0.2,0.1,0.1,0.2,Controller – Washington DC,other
+86595128,FINANCE,0.3,0.15,0.0,0.0,0.2,0.1,0.5,0.3,General Manager,other
+74512244,FINANCE,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.1,Member Account Specialist,other
+25678238,FINANCE,0.1,0.1,0.0,0.0,0.1,0.05,0.2,0.2,Member Account Specialist,other
+38907798,FINANCE,0.3,0.25,0.0,0.0,0.1,0.15,0.2,0.2,Accountant,ACCOUNTANT
+58165257,FINANCE,1.0,0.85,0.0,0.0,0.4,0.35,0.9,0.9,Vice President of Corporate FP&A,FINANCE
+93653247,FINANCE,0.3,0.25,0.0,0.0,0.3,0.25,0.2,0.35,"Senior Manager, Supply Chain",other
+29612672,FINANCE,0.0,0.15,0.0,0.0,0.0,0.1,0.0,0.0,Personal Banker,BANKING
+66741193,FINANCE,0.7,0.45,0.0,0.0,0.5,0.3,0.2,0.35,"Manager, Finance Operations",FINANCE
+24553863,FINANCE,0.1,0.2,0.0,0.05,0.1,0.1,0.3,0.35,PEPI Manager - IT M&A (Open to all US locations),other
+16449850,FINANCE,0.2,0.3,0.0,0.05,0.2,0.25,0.1,0.3,Accountant,ACCOUNTANT
+47410104,FINANCE,0.2,0.1,0.0,0.05,0.0,0.05,0.3,0.45,"Accountant, Sr",ACCOUNTANT
+38225199,FINANCE,0.1,0.15,0.0,0.0,0.0,0.0,0.1,0.1,GC Retail Operations Associate Store 440,other
+14106638,FINANCE,0.2,0.3,0.0,0.0,0.0,0.1,0.3,0.15,Lead Audit Professional,other
+19243556,FINANCE,0.3,0.35,0.0,0.0,0.3,0.3,0.1,0.05,Senior Assistant Financial Controller,other
+20880935,FINANCE,0.1,0.05,0.1,0.05,0.0,0.0,0.3,0.4,Business Development Manager - Automotive F&I,BUSINESS-DEVELOPMENT
+95519832,FINANCE,0.2,0.15,0.0,0.0,0.1,0.05,0.3,0.2,Equipment Finance Collections Specialist II,FINANCE
+39295103,FINANCE,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,Admin Assistant Level,other
+25101183,FINANCE,0.3,0.25,0.0,0.05,0.3,0.2,0.3,0.35,"Senior Manager, Supply Chain",other
+88038965,FINANCE,0.6,0.45,0.0,0.0,0.2,0.15,0.3,0.25,Accountant,ACCOUNTANT
+17392859,FINANCE,0.1,0.2,0.0,0.0,0.0,0.0,0.2,0.15,Accounting Manager,ACCOUNTANT
+20969845,FINANCE,0.1,0.1,0.1,0.05,0.0,0.0,0.4,0.3,Staff Accountant,ACCOUNTANT
+20275356,FINANCE,0.5,0.35,0.1,0.05,0.2,0.15,0.1,0.15,Senior Accountant,ACCOUNTANT
+59818742,FINANCE,0.0,0.2,0.0,0.0,0.0,0.05,0.0,0.15,Chief Financial Officer (CFO),other
+72136463,FINANCE,0.0,0.1,0.0,0.05,0.0,0.0,0.0,0.05,Tax Preparer,other
+98513424,FINANCE,0.6,0.4,0.0,0.0,0.0,0.1,0.9,0.85,Senior FP&A Role - Indy - Growing Company; Great Benefits,FINANCE
+15717923,FINANCE,0.1,0.05,0.0,0.0,0.1,0.05,0.1,0.1,Accountant,ACCOUNTANT
+24833063,FINANCE,0.2,0.15,0.0,0.05,0.0,0.1,0.0,0.05,Accounting Manager,ACCOUNTANT
+15792052,FINANCE,0.2,0.1,0.0,0.1,0.1,0.05,0.2,0.15,Staff Accountant,ACCOUNTANT
+59450123,FINANCE,0.5,0.65,0.0,0.0,0.5,0.6,0.3,0.45,Senior Accountant,ACCOUNTANT
+24611721,FINANCE,0.1,0.05,0.0,0.05,0.0,0.0,0.2,0.15,Member Account Specialist,other
+15224503,FINANCE,0.1,0.05,0.0,0.05,0.1,0.1,0.0,0.05,Billing Analyst - Finance,FINANCE
+27409087,FINANCE,0.2,0.1,0.0,0.0,0.3,0.2,0.1,0.1,Staff Accountant-Field,ACCOUNTANT
+20918464,FINANCE,0.1,0.15,0.0,0.0,0.0,0.05,0.0,0.0,Staff Accountant,ACCOUNTANT
+19540089,FINANCE,0.2,0.3,0.0,0.0,0.2,0.3,0.2,0.3,Senior Cost Accountant,ACCOUNTANT
+28724469,FINANCE,0.1,0.15,0.0,0.0,0.2,0.1,0.0,0.1,Member Account Specialist,other
+18636651,FINANCE,0.5,0.35,0.0,0.0,0.3,0.2,0.5,0.45,Chief Financial Officer,other
+59777056,FINANCE,0.2,0.15,0.0,0.0,0.2,0.1,0.1,0.15,Staff Accountant-Field,ACCOUNTANT
+22492537,FINANCE,0.2,0.15,0.0,0.0,0.0,0.2,0.2,0.15,Controller,other
+24967652,FINANCE,0.0,0.05,0.0,0.0,0.0,0.05,0.1,0.1,Assistant Community Manager - Astra Tower,other
+14206561,ENGINEERING,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.05,Planner,other
+15139979,ENGINEERING,0.1,0.1,0.0,0.0,0.1,0.05,0.0,0.05,"Controls Engineer, Encapsys",ENGINEERING
+44624796,ENGINEERING,0.0,0.1,0.0,0.0,0.0,0.0,0.1,0.1,Apartment Maintenance Tech (Class A property),other
+54227873,ENGINEERING,0.0,0.05,0.0,0.0,0.2,0.1,0.1,0.05,Summer Intern - Hardware Technician,other
+28005884,ENGINEERING,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.05,Aircraft Component Repair Technician,AVIATION
+82246962,ENGINEERING,0.1,0.1,0.0,0.0,0.0,0.0,0.3,0.2,Printed Circuit Board Designer,DESIGNER
+13149176,ENGINEERING,0.1,0.05,0.0,0.0,0.2,0.1,0.1,0.05,IT Service Desk Specialist,other
+12022566,ENGINEERING,0.1,0.05,0.0,0.0,0.0,0.0,0.3,0.15,Event & Production Assistant,other
+20981299,ENGINEERING,0.3,0.2,0.0,0.0,0.1,0.05,0.6,0.5,"Controls Engineer, Encapsys",ENGINEERING
+25919149,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.1,Production Technician,other
+86828820,ENGINEERING,0.1,0.1,0.0,0.05,0.0,0.05,0.1,0.05,CAD Designer,DESIGNER
+28320387,ENGINEERING,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.05,Manufacturing Lead,other
+27756469,ENGINEERING,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.05,Sr. Cost Accountant,ACCOUNTANT
+14049846,ENGINEERING,0.3,0.2,0.0,0.0,0.2,0.15,0.4,0.35,QA Lead,other
+43752620,ENGINEERING,0.2,0.15,0.0,0.0,0.2,0.1,0.2,0.15,VDC Intern (Summer 2024),other
+74236636,ENGINEERING,0.2,0.1,0.0,0.05,0.2,0.1,0.0,0.0,Assistant Superintendent,CONSTRUCTION
+47549345,ENGINEERING,0.2,0.2,0.0,0.0,0.1,0.05,0.4,0.25,"Electrical Engineer, Power",ENGINEERING
+28505854,ENGINEERING,0.1,0.2,0.0,0.0,0.0,0.1,0.1,0.15,Embedded Linux Software Developer,other
+38535335,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Bilingual Spanish Administrative Assistant,other
+25608963,ENGINEERING,0.0,0.05,0.1,0.05,0.1,0.1,0.2,0.15,Production Technician,other
+24647794,ENGINEERING,0.1,0.15,0.0,0.0,0.1,0.1,0.3,0.25,"Electrical Designer/Drafter, Knoxville",DESIGNER
+16803215,ENGINEERING,0.0,0.05,0.0,0.0,0.1,0.1,0.1,0.05,Concrete Carpenter Journeyman,CONSTRUCTION
+37335325,ENGINEERING,0.3,0.2,0.0,0.0,0.2,0.1,0.3,0.25,Sr. SDET,other
+81125166,ENGINEERING,0.0,0.1,0.0,0.0,0.0,0.05,0.2,0.1,Subassembly Technician II,other
+32081266,ENGINEERING,0.0,0.0,0.1,0.05,0.0,0.0,0.1,0.05,HR Digital Solutions Functional Business Analyst,HR
+25797445,ENGINEERING,0.1,0.05,0.0,0.0,0.0,0.0,0.2,0.1,"Controls Engineer, Encapsys",ENGINEERING
+28831378,ENGINEERING,0.3,0.15,0.0,0.0,0.1,0.05,0.2,0.2,Mechanical Technician,other
+50328713,ENGINEERING,0.1,0.15,0.1,0.1,0.1,0.15,0.2,0.2,Remote opportunity for P&C Insurance Data Scientist/Actuary - PR12690A,other
+27040860,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Business Development Account Manager,BUSINESS-DEVELOPMENT
+21807224,ENGINEERING,0.0,0.05,0.0,0.05,0.0,0.0,0.2,0.3,Sr. Process Excellence Consultant,CONSULTANT
+17926546,ENGINEERING,0.3,0.2,0.1,0.05,0.1,0.05,0.7,0.4,Subassembly Technician II,other
+20882041,ENGINEERING,0.3,0.15,0.0,0.05,0.1,0.05,0.4,0.35,Maintenance Superintendent,CONSTRUCTION
+56691064,ENGINEERING,0.1,0.05,0.0,0.0,0.1,0.05,0.0,0.15,"Electrical Engineer, Power",ENGINEERING
+64755882,ENGINEERING,0.3,0.25,0.0,0.0,0.2,0.1,0.3,0.2,Assistant Chief Engineer,ENGINEERING
+30097175,ENGINEERING,0.0,0.1,0.1,0.1,0.0,0.0,0.4,0.3,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+28628090,ENGINEERING,0.1,0.1,0.1,0.05,0.0,0.05,0.3,0.2,"Controls Engineer, Encapsys",ENGINEERING
+19612167,ENGINEERING,0.0,0.0,0.2,0.1,0.0,0.0,0.4,0.25,Production Technician,other
+21298336,ENGINEERING,0.1,0.05,0.0,0.0,0.0,0.0,0.1,0.1,Civil Construction Estimator,CONSTRUCTION
+25930778,ENGINEERING,0.0,0.1,0.0,0.0,0.2,0.1,0.0,0.0,CAD Designer,DESIGNER
+31684925,ENGINEERING,0.1,0.1,0.0,0.05,0.0,0.0,0.1,0.15,Transportation Technician I,other
+39855211,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Maintenance Technician - Presidium Regal,other
+12518008,ENGINEERING,0.1,0.05,0.0,0.0,0.1,0.05,0.4,0.25,Sr. Packaging Engineering,ENGINEERING
+20566550,ENGINEERING,0.1,0.05,0.0,0.05,0.1,0.05,0.2,0.2,CAD Designer,DESIGNER
+55953734,ENGINEERING,0.2,0.2,0.0,0.05,0.1,0.15,0.1,0.25,Printed Circuit Board Designer,DESIGNER
+23234047,ENGINEERING,0.2,0.15,0.1,0.05,0.1,0.05,0.4,0.25,"Electrical Engineer, Power",ENGINEERING
+38314236,ENGINEERING,0.2,0.15,0.0,0.0,0.1,0.1,0.3,0.2,CAD Designer,DESIGNER
+25425322,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,"Sr. Continuous Improvement Specialist - Colorado Springs, CO",other
+55595908,ENGINEERING,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.1,Production Technician,other
+28631840,ENGINEERING,0.1,0.05,0.1,0.05,0.1,0.05,0.1,0.05,Program/Project Engineering Manager,ENGINEERING
+23438227,ENGINEERING,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.05,Data Entry Operator,other
+35737840,ENGINEERING,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Shop Trailer Technician I,other
+90280583,ENGINEERING,0.0,0.05,0.1,0.1,0.0,0.0,0.2,0.1,National Director of Cost Accounting,ACCOUNTANT
+51588273,ENGINEERING,0.2,0.25,0.0,0.0,0.3,0.25,0.2,0.35,File Net Developer (remote),other
+15601399,ENGINEERING,0.0,0.1,0.0,0.0,0.0,0.05,0.2,0.2,Maintenance Technician,other
+64468610,ENGINEERING,0.2,0.3,0.1,0.05,0.2,0.1,0.2,0.15,C++ Developer - Algorithmic Trading,other
+28078163,ENGINEERING,0.2,0.25,0.0,0.0,0.2,0.1,0.2,0.15,C++ Developer - Algorithmic Trading,other
+31677347,ENGINEERING,0.1,0.05,0.0,0.0,0.0,0.05,0.2,0.15,"IT Manager, Central Services",INFORMATION-TECHNOLOGY
+28762662,ENGINEERING,0.1,0.15,0.0,0.05,0.0,0.1,0.2,0.1,Webflow Developer,other
+15858254,ENGINEERING,0.0,0.05,0.0,0.0,0.2,0.1,0.1,0.1,Printed Circuit Board Designer,DESIGNER
+16911115,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Associate Director of Graduate Student Services,other
+27152464,ENGINEERING,0.2,0.3,0.0,0.0,0.3,0.2,0.3,0.2,Linux Admin,other
+35651876,ENGINEERING,0.2,0.15,0.0,0.0,0.2,0.05,0.2,0.1,Journeyman HVAC/R Service Technician,other
+19124258,ENGINEERING,0.0,0.05,0.0,0.0,0.1,0.05,0.1,0.15,Materials Manager,other
+24322804,ENGINEERING,0.3,0.2,0.1,0.05,0.1,0.1,0.2,0.25,"Controls Engineer, Encapsys",ENGINEERING
+12488356,ENGINEERING,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.05,PEPI Manager - IT M&A (Open to all US locations),other
+26834746,ENGINEERING,0.1,0.15,0.0,0.0,0.0,0.0,0.1,0.15,"Assistant Area Maintenance Manager - Houston, TX",other
+32985311,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.15,Event & Production Assistant,other
+39835894,ENGINEERING,0.3,0.35,0.0,0.0,0.1,0.15,0.4,0.3,Sr. Principal Layout Designer,DESIGNER
+21847415,ENGINEERING,0.1,0.15,0.0,0.0,0.1,0.1,0.1,0.2,QA Lead,other
+30288581,ENGINEERING,0.0,0.05,0.0,0.0,0.1,0.05,0.2,0.15,Academic Tutor,TEACHER
+36149549,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Digital Coordinator,other
+17103000,ENGINEERING,0.2,0.2,0.0,0.0,0.0,0.0,0.5,0.35,Event & Production Assistant,other
+12011623,ENGINEERING,0.0,0.0,0.1,0.1,0.0,0.0,0.0,0.05,Data Scientist Lead – Telematics (Remote),other
+12748557,ENGINEERING,0.0,0.1,0.1,0.05,0.1,0.05,0.2,0.25,Director Application Development & Support,other
+28923650,ENGINEERING,0.1,0.05,0.0,0.0,0.2,0.15,0.2,0.35,CAD Designer,DESIGNER
+30542184,ENGINEERING,0.1,0.05,0.0,0.05,0.2,0.1,0.1,0.05,Receiving Inspector (Aviation),AVIATION
+19396040,ENGINEERING,0.1,0.05,0.0,0.0,0.0,0.0,0.2,0.2,Materials Manager,other
+35389360,ENGINEERING,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.05,Level 2 Help Desk Technician,INFORMATION-TECHNOLOGY
+36517781,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Location Services Coordinator II / Front Desk Administrator,other
+15941675,ENGINEERING,0.1,0.15,0.0,0.0,0.0,0.1,0.4,0.3,Lab Technician,other
+19397727,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Service Technician,other
+47919212,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,IT System Administrator - Managed Services,other
+10712803,ENGINEERING,0.0,0.05,0.1,0.05,0.0,0.0,0.1,0.1,Plant Technician I - Renewables,other
+14554542,ENGINEERING,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.05,Mechanical Technician,other
+22605864,ENGINEERING,0.0,0.05,0.1,0.05,0.1,0.05,0.0,0.0,Desktop Support Specialist,INFORMATION-TECHNOLOGY
+49127329,ENGINEERING,0.0,0.05,0.2,0.15,0.0,0.0,0.3,0.2,Telecom Business Support Systems Implementation Project Manager,other
+10219099,ENGINEERING,0.1,0.05,0.0,0.0,0.1,0.05,0.1,0.05,"RS Avionics Technician Lead-(1st Shift)-Savannah, GA",AVIATION
+82125182,ENGINEERING,0.2,0.2,0.0,0.0,0.0,0.1,0.4,0.4,HR Digital Solutions Functional Business Analyst,HR
+22890839,ENGINEERING,0.0,0.05,0.0,0.0,0.0,0.0,0.1,0.05,Desktop Support Specialist,INFORMATION-TECHNOLOGY
+17108676,ENGINEERING,0.0,0.0,0.1,0.1,0.0,0.0,0.1,0.1,Special Education Specialist,other
+17488801,ENGINEERING,0.3,0.25,0.0,0.0,0.0,0.1,0.6,0.55,Project Manager,other
+23497307,ENGINEERING,0.1,0.05,0.0,0.0,0.0,0.05,0.2,0.15,Digital Coordinator,other
+19553067,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Billing Analyst - Finance,FINANCE
+11981094,ENGINEERING,0.4,0.3,0.0,0.0,0.2,0.1,0.2,0.15,C++ Developer - Algorithmic Trading,other
+17043822,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,Desktop Support Specialist,INFORMATION-TECHNOLOGY
+21038022,ENGINEERING,0.1,0.15,0.0,0.0,0.0,0.0,0.1,0.2,"Senior Project Manager, Operations",other
+60004873,ENGINEERING,0.0,0.15,0.0,0.05,0.0,0.05,0.2,0.15,"Air Med Pilot King Air BE200PL21 - PIC San Antonio, TX",AVIATION
+38220146,ENGINEERING,0.0,0.05,0.1,0.05,0.0,0.0,0.1,0.15,Post Process Developer,other
+47276718,ENGINEERING,0.0,0.1,0.1,0.1,0.0,0.0,0.3,0.25,Subassembly Technician II,other
+28630325,ENGINEERING,0.2,0.15,0.0,0.05,0.2,0.1,0.2,0.1,Information Technology Application Manager,INFORMATION-TECHNOLOGY
+13264796,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,Director of Product Management,other
+96029688,ENGINEERING,0.1,0.1,0.2,0.15,0.1,0.1,0.3,0.35,CNC Machinist III - Aviation & Aerospace,AVIATION
+32802563,ENGINEERING,0.0,0.0,0.0,0.05,0.0,0.05,0.0,0.0,File Clerk/Admin/Receptionist,other
+18753367,ENGINEERING,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.0,"RS Avionics Electrical Technician Lead - Brunswick, GA",AVIATION
+26456899,ENGINEERING,0.1,0.15,0.0,0.05,0.1,0.05,0.2,0.3,Help Desk Analyst 2,INFORMATION-TECHNOLOGY
+10985403,ENGINEERING,0.1,0.05,0.0,0.05,0.0,0.05,0.3,0.25,CAD Designer,DESIGNER
+10030015,ENGINEERING,0.0,0.05,0.1,0.1,0.0,0.05,0.1,0.05,Shock and Vibration Laboratory Technician,other
+86209934,ENGINEERING,0.1,0.15,0.1,0.05,0.0,0.0,0.3,0.25,CAD Designer,DESIGNER
+11890896,ENGINEERING,0.0,0.0,0.1,0.1,0.0,0.0,0.0,0.0,"Manager, Council Operations",other
+10624813,ENGINEERING,0.2,0.1,0.1,0.05,0.0,0.05,0.1,0.25,PHP Developer-Herndon VA,other
+61579998,ENGINEERING,0.5,0.45,0.0,0.0,0.3,0.15,0.6,0.4,Senior Structures Engineer,ENGINEERING
+62071407,ENGINEERING,0.1,0.1,0.0,0.0,0.1,0.1,0.2,0.15,GENERATOR SHOP TECHNICIAN,other
+12472574,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.2,QA Analyst - Product Development,other
+31694970,ENGINEERING,0.1,0.05,0.0,0.05,0.1,0.05,0.3,0.3,Materials Manager,other
+33685075,ENGINEERING,0.4,0.35,0.0,0.0,0.2,0.1,0.4,0.5,CNC Machinist III - Aviation & Aerospace,AVIATION
+77828437,ENGINEERING,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.35,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+35172961,ENGINEERING,0.3,0.25,0.0,0.0,0.0,0.0,0.3,0.3,Computational Designer (Grasshopper),DESIGNER
+21629057,ENGINEERING,0.1,0.05,0.0,0.05,0.0,0.0,0.3,0.15,Test Engineer,ENGINEERING
+15906625,ACCOUNTANT,0.6,0.75,0.0,0.05,0.1,0.25,1.0,0.85,Accountant,ACCOUNTANT
+30361788,ACCOUNTANT,0.6,0.7,0.1,0.05,0.4,0.4,1.0,0.8,Finance Manager,FINANCE
+21031285,ACCOUNTANT,0.8,0.6,0.0,0.0,0.1,0.05,1.0,0.85,Senior Accountant,ACCOUNTANT
+25749150,ACCOUNTANT,0.4,0.4,0.0,0.0,0.0,0.1,0.7,0.6,Accounts Payable Associate II (ALD),ACCOUNTANT
+12338274,ACCOUNTANT,0.7,0.75,0.0,0.05,0.4,0.35,0.8,0.8,Accountant,ACCOUNTANT
+33527446,ACCOUNTANT,0.6,0.6,0.1,0.05,0.0,0.1,0.9,0.7,Member Account Specialist,other
+12442909,ACCOUNTANT,0.1,0.1,0.0,0.0,0.0,0.05,0.6,0.6,Member Account Specialist,other
+37997506,ACCOUNTANT,0.7,0.5,0.0,0.0,0.2,0.1,0.8,0.65,Staff Accountant-Field,ACCOUNTANT
+37370455,ACCOUNTANT,0.6,0.6,0.0,0.0,0.2,0.15,0.7,0.75,Accounting Manager,ACCOUNTANT
+10554236,ACCOUNTANT,0.4,0.4,0.0,0.0,0.1,0.15,0.4,0.4,Senior Assistant Financial Controller,other
+31602598,ACCOUNTANT,0.7,0.7,0.0,0.05,0.0,0.1,0.9,0.9,Accounting Manager,ACCOUNTANT
+19545827,ACCOUNTANT,0.1,0.15,0.1,0.05,0.2,0.1,0.8,0.7,Member Account Specialist,other
+14470533,ACCOUNTANT,0.6,0.4,0.1,0.1,0.3,0.25,0.8,0.8,Staff Tax Accountant,ACCOUNTANT
+43685045,ACCOUNTANT,0.7,0.65,0.0,0.0,0.2,0.3,0.7,0.8,Accountant,ACCOUNTANT
+18365791,ACCOUNTANT,0.5,0.35,0.1,0.05,0.1,0.05,0.9,0.9,Member Account Specialist,other
+14224370,ACCOUNTANT,0.7,0.7,0.1,0.1,0.4,0.25,0.8,0.8,Tax Associate,other
+21794875,ACCOUNTANT,0.8,0.65,0.0,0.0,0.2,0.3,0.9,0.75,Senior Accountant,ACCOUNTANT
+23734441,ACCOUNTANT,0.8,0.55,0.1,0.05,0.1,0.05,0.8,0.85,Billing Analyst - Finance,FINANCE
+39115899,ACCOUNTANT,0.6,0.35,0.0,0.05,0.1,0.1,0.9,0.8,Senior Accountant,ACCOUNTANT
+23139819,ACCOUNTANT,0.3,0.35,0.1,0.1,0.0,0.1,0.5,0.4,Billing Analyst - Finance,FINANCE
+42487883,ACCOUNTANT,0.9,0.7,0.0,0.0,0.3,0.25,1.0,0.85,Cost Accountant,ACCOUNTANT
+23636277,ACCOUNTANT,0.7,0.65,0.0,0.0,0.3,0.35,0.8,0.75,Accountant,ACCOUNTANT
+21338490,ACCOUNTANT,0.7,0.7,0.0,0.0,0.0,0.05,1.0,0.8,Accountant,ACCOUNTANT
+14491649,ACCOUNTANT,0.8,0.75,0.0,0.0,0.5,0.25,0.8,0.9,Sr. Cost Accountant,ACCOUNTANT
+17407184,ACCOUNTANT,0.0,0.0,0.0,0.0,0.0,0.05,0.1,0.2,Senior Instructional Designer,DESIGNER
+30813919,ACCOUNTANT,0.1,0.1,0.0,0.0,0.2,0.1,0.3,0.25,Technical Accounting Manager,ACCOUNTANT
+78403342,ACCOUNTANT,0.6,0.4,0.1,0.05,0.1,0.2,0.7,0.75,Billing Analyst - Finance,FINANCE
+20393721,ACCOUNTANT,0.5,0.45,0.1,0.05,0.3,0.2,0.7,0.75,Assistant Controller,other
+24817041,ACCOUNTANT,0.6,0.75,0.0,0.0,0.3,0.4,0.9,0.9,Staff Accountant,ACCOUNTANT
+27980446,ACCOUNTANT,0.5,0.55,0.1,0.05,0.1,0.15,0.8,0.75,Sr. Cost Accountant,ACCOUNTANT
+25462793,ACCOUNTANT,0.8,0.7,0.0,0.0,0.3,0.3,1.0,0.75,Staff Accountant,ACCOUNTANT
+29456173,ACCOUNTANT,0.7,0.6,0.0,0.0,0.0,0.0,0.9,0.85,Senior Accountant,ACCOUNTANT
+59403481,ACCOUNTANT,0.7,0.65,0.1,0.05,0.1,0.15,0.8,0.8,Accountant,ACCOUNTANT
+13491889,ACCOUNTANT,0.5,0.6,0.0,0.0,0.5,0.3,0.8,0.7,Staff Accountant,ACCOUNTANT
+25846894,ACCOUNTANT,0.6,0.7,0.0,0.0,0.3,0.25,0.8,0.8,Billing Analyst - Finance,FINANCE
+53640713,ACCOUNTANT,0.5,0.6,0.0,0.0,0.2,0.15,0.7,0.75,Accountant,ACCOUNTANT
+11163645,ACCOUNTANT,0.2,0.25,0.0,0.05,0.0,0.0,0.9,0.8,Customer Service Rep,other
+23513618,ACCOUNTANT,0.6,0.55,0.0,0.0,0.3,0.15,0.8,0.75,Accounting Manager,ACCOUNTANT
+75286906,ACCOUNTANT,0.6,0.55,0.1,0.05,0.0,0.05,0.9,0.85,Member Account Specialist,other
+20253563,ACCOUNTANT,0.7,0.6,0.0,0.0,0.6,0.55,0.8,0.65,Teller & CSR,BANKING
+16237710,ACCOUNTANT,0.5,0.4,0.0,0.0,0.0,0.15,0.8,0.8,Sr. Mechanical Engineer,ENGINEERING
+13294301,ACCOUNTANT,0.6,0.35,0.0,0.0,0.0,0.05,0.7,0.65,Accountant,ACCOUNTANT
+13130984,ACCOUNTANT,0.7,0.65,0.0,0.1,0.2,0.25,0.8,0.8,Director of Finance,FINANCE
+25127518,ACCOUNTANT,0.7,0.75,0.0,0.0,0.2,0.2,0.8,0.85,Billing Analyst - Finance,FINANCE
+24799301,ACCOUNTANT,0.8,0.85,0.0,0.05,0.6,0.6,1.0,0.9,Staff Accountant,ACCOUNTANT
+25067742,ACCOUNTANT,0.8,0.9,0.0,0.05,0.4,0.25,1.0,0.95,Staff Accountant,ACCOUNTANT
+15821633,ACCOUNTANT,0.6,0.55,0.0,0.05,0.3,0.35,0.8,0.7,Billing Analyst - Finance,FINANCE
+15363277,ACCOUNTANT,0.4,0.35,0.0,0.05,0.2,0.15,0.3,0.3,Accounting Manager,ACCOUNTANT
+18132924,ACCOUNTANT,0.7,0.55,0.0,0.1,0.1,0.25,0.8,0.7,Accountant,ACCOUNTANT
+63137898,ACCOUNTANT,0.8,0.8,0.0,0.0,0.4,0.25,0.9,0.75,Accountant,ACCOUNTANT
+21763056,ACCOUNTANT,1.0,0.8,0.0,0.05,0.3,0.3,0.9,0.9,Accountant,ACCOUNTANT
+20624984,ACCOUNTANT,0.7,0.7,0.0,0.0,0.2,0.15,0.9,0.8,Accountant,ACCOUNTANT
+25935030,ACCOUNTANT,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.15,Seasonal Associate - Southern Hills,other
+17556527,ACCOUNTANT,0.8,0.7,0.0,0.0,0.2,0.25,0.9,0.9,Staff Accountant-Field,ACCOUNTANT
+28939941,ACCOUNTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Business Development Assistant - Grocery,BUSINESS-DEVELOPMENT
+28359817,ACCOUNTANT,0.8,0.7,0.1,0.05,0.4,0.2,1.0,0.85,Accountant,ACCOUNTANT
+20345168,ACCOUNTANT,0.4,0.45,0.1,0.05,0.1,0.1,0.6,0.6,Tax Associate,other
+14496667,ACCOUNTANT,0.2,0.1,0.0,0.05,0.0,0.1,0.1,0.3,Staff Accountant-Field,ACCOUNTANT
+25862026,ACCOUNTANT,0.6,0.65,0.0,0.0,0.1,0.1,0.9,0.8,Staff Accountant,ACCOUNTANT
+23246831,ACCOUNTANT,0.0,0.0,0.1,0.05,0.0,0.0,0.4,0.35,Member Account Specialist,other
+49204385,ACCOUNTANT,0.6,0.65,0.1,0.05,0.4,0.2,0.8,0.65,Accounting Manager,ACCOUNTANT
+12802330,ACCOUNTANT,0.6,0.45,0.0,0.0,0.3,0.15,0.8,0.7,Senior Accountant,ACCOUNTANT
+22925443,ACCOUNTANT,0.6,0.6,0.0,0.0,0.3,0.25,0.8,0.6,Staff Accountant,ACCOUNTANT
+28614791,ACCOUNTANT,0.1,0.15,0.0,0.0,0.1,0.15,0.1,0.25,GC Retail Operations Associate Store 440,other
+30304575,ACCOUNTANT,0.6,0.7,0.0,0.0,0.2,0.25,0.8,0.8,Staff Accountant,ACCOUNTANT
+26065877,ACCOUNTANT,0.8,0.85,0.0,0.0,0.4,0.3,0.8,0.85,Accountant,ACCOUNTANT
+29821051,ACCOUNTANT,0.6,0.5,0.0,0.0,0.1,0.1,0.9,0.7,Senior Assistant Financial Controller,other
+29999135,ACCOUNTANT,0.7,0.85,0.0,0.05,0.5,0.25,0.9,0.85,Staff Accountant,ACCOUNTANT
+21853199,ACCOUNTANT,0.6,0.65,0.0,0.0,0.1,0.1,0.7,0.75,Accountant,ACCOUNTANT
+39674178,ACCOUNTANT,0.6,0.7,0.2,0.1,0.2,0.3,0.8,0.65,Chief Financial Officer,other
+14449423,ACCOUNTANT,0.2,0.3,0.0,0.0,0.0,0.1,0.7,0.75,Tax Associate,other
+25547145,ACCOUNTANT,0.0,0.0,0.1,0.1,0.2,0.25,0.0,0.0,Personal Banker,BANKING
+14055988,ACCOUNTANT,0.4,0.55,0.0,0.1,0.0,0.0,0.7,0.8,Accountant,ACCOUNTANT
+27637576,ACCOUNTANT,0.4,0.4,0.0,0.05,0.2,0.2,0.6,0.65,Controller,other
+49997097,ACCOUNTANT,0.9,0.85,0.0,0.05,0.3,0.35,0.9,0.75,Accountant,ACCOUNTANT
+27558837,ACCOUNTANT,0.8,0.7,0.0,0.0,0.3,0.25,0.9,0.75,Staff Accountant,ACCOUNTANT
+14126433,ACCOUNTANT,0.7,0.6,0.0,0.0,0.2,0.2,0.8,0.8,Senior Accountant,ACCOUNTANT
+34198885,ACCOUNTANT,0.6,0.6,0.0,0.05,0.2,0.15,0.8,0.8,Accountant,ACCOUNTANT
+62809577,ACCOUNTANT,0.7,0.7,0.0,0.0,0.5,0.25,0.9,0.9,Billing Analyst - Finance,FINANCE
+12065211,ACCOUNTANT,0.9,0.8,0.0,0.0,0.4,0.25,1.0,0.9,Senior Accountant,ACCOUNTANT
+23416654,ACCOUNTANT,0.8,0.7,0.0,0.0,0.1,0.1,0.9,0.8,Accountant,ACCOUNTANT
+38847011,ACCOUNTANT,0.5,0.5,0.0,0.0,0.6,0.3,0.4,0.4,Staff Accountant-Field,ACCOUNTANT
+27573855,ACCOUNTANT,0.7,0.7,0.0,0.0,0.0,0.1,0.9,0.75,Accountant,ACCOUNTANT
+15592167,ACCOUNTANT,0.7,0.6,0.0,0.05,0.2,0.1,1.0,0.75,Tax Associate,other
+20082776,ACCOUNTANT,0.5,0.55,0.1,0.05,0.2,0.15,0.8,0.7,Tax Manager,other
+10674770,ACCOUNTANT,0.6,0.55,0.1,0.1,0.1,0.1,1.0,0.75,Accountant,ACCOUNTANT
+24294778,ACCOUNTANT,0.6,0.55,0.1,0.15,0.0,0.0,0.8,0.7,Billing Analyst - Finance,FINANCE
+11759079,ACCOUNTANT,0.6,0.65,0.1,0.1,0.7,0.6,0.8,0.6,Senior Accountant - Fort Worth,ACCOUNTANT
+18669563,ACCOUNTANT,0.6,0.55,0.0,0.0,0.2,0.15,0.8,0.7,Accounts Receivable Specialist,ACCOUNTANT
+18569929,ACCOUNTANT,0.6,0.55,0.0,0.05,0.1,0.15,0.9,0.85,Staff Accountant-Field,ACCOUNTANT
+80053367,ACCOUNTANT,0.0,0.0,0.0,0.0,0.2,0.1,0.1,0.05,Licensed Practical Nurse (LPN)/ School Aide,HEALTHCARE
+87635012,ACCOUNTANT,0.7,0.65,0.0,0.1,0.2,0.1,0.7,0.7,Accountant,ACCOUNTANT
+24703009,ACCOUNTANT,0.6,0.65,0.0,0.0,0.4,0.3,0.8,0.65,Accountant,ACCOUNTANT
+25867805,ACCOUNTANT,0.8,0.65,0.0,0.0,0.1,0.2,1.0,0.8,Accountant,ACCOUNTANT
+35554162,ACCOUNTANT,0.5,0.65,0.0,0.0,0.1,0.2,0.7,0.8,Billing Analyst - Finance,FINANCE
+13701259,ACCOUNTANT,0.4,0.4,0.0,0.05,0.0,0.05,0.7,0.7,Senior Accountant,ACCOUNTANT
+12202337,ACCOUNTANT,0.4,0.3,0.0,0.0,0.2,0.1,0.4,0.45,Senior Accountant,ACCOUNTANT
+19446337,ACCOUNTANT,0.5,0.5,0.0,0.0,0.1,0.05,0.7,0.75,Senior Accountant,ACCOUNTANT
+15289348,ACCOUNTANT,0.7,0.6,0.0,0.0,0.3,0.15,0.8,0.8,Senior Assistant Financial Controller,other
+28969385,ACCOUNTANT,0.5,0.65,0.0,0.05,0.2,0.3,0.8,0.8,Senior Accountant,ACCOUNTANT
+36425270,ACCOUNTANT,0.7,0.7,0.0,0.0,0.2,0.2,0.6,0.75,Billing Analyst - Finance,FINANCE
+78257294,ACCOUNTANT,0.5,0.45,0.0,0.0,0.2,0.2,0.7,0.8,Accountant,ACCOUNTANT
+23438112,ACCOUNTANT,0.8,0.75,0.0,0.0,0.4,0.35,1.0,0.95,Accountant,ACCOUNTANT
+98559931,ACCOUNTANT,0.5,0.6,0.0,0.0,0.2,0.25,0.4,0.5,Billing Analyst - Finance,FINANCE
+17306905,ACCOUNTANT,0.3,0.4,0.0,0.0,0.1,0.25,0.8,0.75,Senior Accountant,ACCOUNTANT
+12780508,ACCOUNTANT,0.5,0.6,0.0,0.0,0.3,0.2,0.6,0.7,Accountant,ACCOUNTANT
+26975573,ACCOUNTANT,0.3,0.35,0.0,0.0,0.2,0.1,0.6,0.55,Billing Analyst - Finance,FINANCE
+28298773,ACCOUNTANT,0.7,0.75,0.0,0.0,0.1,0.25,0.8,0.8,Accountant,ACCOUNTANT
+29050809,ACCOUNTANT,0.7,0.7,0.1,0.05,0.2,0.15,0.8,0.8,Senior Assistant Financial Controller,other
+34816637,ACCOUNTANT,0.2,0.5,0.0,0.05,0.0,0.0,0.7,0.6,Tax Preparer,other
+22465498,ACCOUNTANT,0.1,0.2,0.0,0.0,0.1,0.15,0.7,0.6,Teller & CSR,BANKING
+24103168,ACCOUNTANT,0.7,0.7,0.0,0.0,0.3,0.15,0.8,0.9,Sr. Cost Accountant,ACCOUNTANT
+36024962,ACCOUNTANT,0.8,0.7,0.1,0.1,0.4,0.2,1.0,0.85,Financial Analyst,FINANCE
+18635654,ACCOUNTANT,1.0,0.85,0.0,0.0,0.5,0.3,1.0,0.95,Accountant,ACCOUNTANT
+50222417,ACCOUNTANT,0.7,0.65,0.1,0.05,0.1,0.2,1.0,0.8,Accountant,ACCOUNTANT
+23387174,ACCOUNTANT,0.9,0.8,0.0,0.0,0.2,0.25,0.9,0.95,Accountant,ACCOUNTANT
+13072019,ACCOUNTANT,0.1,0.05,0.2,0.15,0.2,0.1,0.1,0.1,Maintenance Lead,other
+82649935,ACCOUNTANT,0.6,0.65,0.0,0.05,0.3,0.15,0.9,0.65,Staff Accountant-Field,ACCOUNTANT
+99433371,CONSTRUCTION,0.0,0.0,0.0,0.05,0.0,0.05,0.1,0.1,Apparel Designer,DESIGNER
+10734870,CONSTRUCTION,0.0,0.05,0.0,0.0,0.1,0.1,0.0,0.1,Front of House Administrator,other
+18472240,CONSTRUCTION,0.3,0.25,0.1,0.1,0.0,0.1,0.3,0.25,Aircraft Painter,AVIATION
+71576860,CONSTRUCTION,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Sr. Systems Architect/VP,other
+29087505,CONSTRUCTION,0.3,0.25,0.1,0.1,0.1,0.05,0.3,0.35,"Client Engagement Manager, Google Global Network",other
+22965804,CONSTRUCTION,0.4,0.4,0.0,0.0,0.0,0.0,0.4,0.2,Construction Worker,CONSTRUCTION
+33141415,CONSTRUCTION,0.0,0.1,0.2,0.1,0.1,0.1,0.0,0.0,Webflow Developer,other
+26509539,CONSTRUCTION,0.1,0.1,0.0,0.0,0.2,0.1,0.7,0.6,Communications - Communications Coordinator Lv3,PUBLIC-RELATIONS
+36331163,CONSTRUCTION,0.4,0.3,0.2,0.1,0.0,0.05,0.7,0.55,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+25656981,CONSTRUCTION,0.6,0.6,0.0,0.05,0.0,0.05,1.0,0.9,Site Supervisor,other
+26091595,CONSTRUCTION,0.3,0.3,0.1,0.05,0.1,0.25,0.5,0.5,OSP Construction Coordinator,CONSTRUCTION
+11393213,CONSTRUCTION,0.3,0.2,0.0,0.0,0.1,0.05,0.3,0.35,Construction Laborer,CONSTRUCTION
+14900898,CONSTRUCTION,0.6,0.65,0.0,0.0,0.2,0.1,0.8,0.6,"Facilities Manager, 1st shift, Salt Lake City",other
+25098739,CONSTRUCTION,0.5,0.4,0.0,0.0,0.1,0.05,0.4,0.55,Construction Worker,CONSTRUCTION
+78114950,CONSTRUCTION,0.9,0.8,0.0,0.05,0.3,0.2,0.9,0.9,Estimator / Project Manager,CONSTRUCTION
+35971546,CONSTRUCTION,0.7,0.5,0.0,0.05,0.4,0.25,0.8,0.8,Construction Manager,CONSTRUCTION
+22019500,CONSTRUCTION,0.3,0.2,0.0,0.0,0.1,0.1,0.8,0.65,OSP Construction Coordinator,CONSTRUCTION
+12839152,CONSTRUCTION,0.8,0.75,0.1,0.1,0.7,0.4,0.8,0.75,Construction Manager,CONSTRUCTION
+16353584,CONSTRUCTION,0.9,0.6,0.1,0.05,0.2,0.25,0.8,0.8,Construction Worker,CONSTRUCTION
+29878348,CONSTRUCTION,0.1,0.15,0.0,0.0,0.1,0.05,0.1,0.05,Construction Worker,CONSTRUCTION
+28815362,CONSTRUCTION,0.3,0.25,0.0,0.1,0.1,0.05,0.5,0.55,Construction Inspector,CONSTRUCTION
+15564893,CONSTRUCTION,0.5,0.3,0.0,0.0,0.1,0.05,0.3,0.3,Carpenter,CONSTRUCTION
+12491898,CONSTRUCTION,0.1,0.2,0.0,0.0,0.5,0.25,0.0,0.0,Cook I-Cedar & Sage Grillhouse,CHEF
+29574501,CONSTRUCTION,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Member Account Specialist,other
+32799518,CONSTRUCTION,0.1,0.15,0.1,0.1,0.1,0.05,0.1,0.05,Construction Laborer,CONSTRUCTION
+28942221,CONSTRUCTION,0.0,0.05,0.0,0.0,0.1,0.05,0.3,0.15,Public Safety Constable (Nights),other
+10176013,CONSTRUCTION,0.5,0.4,0.0,0.05,0.2,0.1,1.0,0.85,Project Manager,other
+16378091,CONSTRUCTION,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Sales Associate - 352 Long Island City, NY 11101",SALES
+16203589,CONSTRUCTION,0.2,0.15,0.0,0.0,0.0,0.0,0.6,0.75,Interior Design Junior Designer,DESIGNER
+63145386,CONSTRUCTION,0.0,0.0,0.1,0.1,0.0,0.0,0.3,0.35,Billing Analyst - Finance,FINANCE
+13907230,CONSTRUCTION,0.3,0.15,0.0,0.0,0.2,0.1,0.8,0.6,Bilingual Spanish Administrative Assistant,other
+21586858,CONSTRUCTION,0.4,0.4,0.0,0.05,0.1,0.05,0.9,0.75,Senior Vice President Construction,CONSTRUCTION
+61065616,CONSTRUCTION,0.3,0.3,0.1,0.05,0.1,0.15,0.4,0.35,Construction Inspector,CONSTRUCTION
+19471144,CONSTRUCTION,0.2,0.25,0.0,0.0,0.0,0.0,0.9,0.75,EHS Specialist,other
+17342969,CONSTRUCTION,0.3,0.2,0.0,0.0,0.2,0.1,0.2,0.35,"Sr. Continuous Improvement Specialist - Colorado Springs, CO",other
+10041713,CONSTRUCTION,0.3,0.15,0.0,0.05,0.0,0.0,0.7,0.65,Business Development Manager,BUSINESS-DEVELOPMENT
+24770846,CONSTRUCTION,0.6,0.4,0.0,0.0,0.3,0.25,0.6,0.6,Site Supervisor,other
+24740005,CONSTRUCTION,0.4,0.5,0.0,0.0,0.1,0.05,1.0,0.85,Assistant Project Manager - Construction,CONSTRUCTION
+14585273,CONSTRUCTION,0.0,0.1,0.0,0.05,0.0,0.0,0.3,0.15,Property Supervisor,other
+28756444,CONSTRUCTION,0.1,0.1,0.0,0.0,0.2,0.15,0.2,0.15,Carpenter - Traveling,CONSTRUCTION
+10281555,CONSTRUCTION,0.5,0.4,0.0,0.0,0.1,0.1,1.0,0.85,Heavy Civil Superintendent,CONSTRUCTION
+48549972,CONSTRUCTION,0.1,0.05,0.1,0.1,0.0,0.0,0.6,0.4,Construction Worker,CONSTRUCTION
+17252448,CONSTRUCTION,0.5,0.4,0.0,0.05,0.1,0.1,0.8,0.8,Vice President of Construction Operations,CONSTRUCTION
+15721849,CONSTRUCTION,0.7,0.5,0.0,0.0,0.1,0.15,0.9,0.85,Construction Project Manager,CONSTRUCTION
+56525735,CONSTRUCTION,0.1,0.25,0.0,0.0,0.0,0.0,0.7,0.65,Mechanical Estimator,CONSTRUCTION
+51638201,CONSTRUCTION,0.1,0.2,0.0,0.0,0.1,0.05,0.8,0.75,"Facility Associate, Project Role",other
+94503308,CONSTRUCTION,0.4,0.45,0.0,0.05,0.0,0.0,0.8,0.75,Sr. Construction Project Coordinator (Direct Hire),CONSTRUCTION
+27835351,CONSTRUCTION,0.1,0.1,0.0,0.0,0.1,0.1,0.1,0.2,Carpenter - Traveling,CONSTRUCTION
+38946032,CONSTRUCTION,0.0,0.0,0.1,0.1,0.0,0.05,0.0,0.0,Staff Accountant,ACCOUNTANT
+39674782,CONSTRUCTION,0.4,0.25,0.2,0.15,0.1,0.05,0.1,0.1,"Assistant Vice President, Water/Wastewater State lead",other
+29193505,CONSTRUCTION,0.3,0.15,0.0,0.05,0.3,0.2,0.7,0.75,Recreation Assistant (Fitness),FITNESS
+12890045,CONSTRUCTION,0.0,0.0,0.1,0.1,0.0,0.0,0.3,0.35,Branch Intern,other
+29894080,CONSTRUCTION,0.5,0.45,0.0,0.0,0.1,0.1,0.5,0.65,Mechanical Estimator,CONSTRUCTION
+32025286,CONSTRUCTION,0.8,0.6,0.1,0.05,0.2,0.35,0.9,0.75,Assistant Superintendent,CONSTRUCTION
+21567392,CONSTRUCTION,0.3,0.5,0.0,0.0,0.1,0.05,0.7,0.8,Construction Management Specialist,CONSTRUCTION
+32265203,CONSTRUCTION,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Merchandise Manager,other
+27246366,CONSTRUCTION,0.5,0.55,0.1,0.05,0.1,0.05,0.9,0.85,Construction Manager,CONSTRUCTION
+27066370,CONSTRUCTION,0.0,0.05,0.0,0.0,0.0,0.0,0.3,0.2,Billing Analyst - Finance,FINANCE
+21363048,CONSTRUCTION,0.4,0.35,0.0,0.05,0.0,0.0,0.5,0.4,"Facilities Manager, 1st shift, Salt Lake City",other
+21782152,CONSTRUCTION,0.0,0.0,0.1,0.1,0.0,0.0,0.1,0.05,Regional Management Director,other
+16626724,CONSTRUCTION,0.5,0.45,0.1,0.1,0.1,0.15,0.8,0.75,Construction Project Manager,CONSTRUCTION
+25224998,CONSTRUCTION,0.2,0.25,0.0,0.0,0.1,0.1,0.2,0.4,Dump Truck Driver,other
+28803888,CONSTRUCTION,0.1,0.1,0.1,0.1,0.2,0.1,0.2,0.25,Lead Electrical Designer,DESIGNER
+25187733,CONSTRUCTION,0.1,0.1,0.0,0.0,0.0,0.0,0.1,0.1,Regulated Services Manager,other
+88859947,CONSTRUCTION,0.4,0.45,0.0,0.05,0.0,0.0,0.4,0.45,Assistant Superintendent,CONSTRUCTION
+17570634,CONSTRUCTION,0.3,0.15,0.0,0.0,0.0,0.0,0.5,0.45,Information Technology Support Specialist,INFORMATION-TECHNOLOGY
+10149490,CONSTRUCTION,0.4,0.25,0.0,0.0,0.0,0.0,0.8,0.6,Corrective Maintenance Foreman,CONSTRUCTION
+19364677,CONSTRUCTION,0.7,0.6,0.0,0.0,0.2,0.2,0.5,0.7,Construction Project Manager,CONSTRUCTION
+22983516,CONSTRUCTION,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.05,Seasonal Associate - Southern Hills,other
+31850269,CONSTRUCTION,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Recreation Assistant (Fitness),FITNESS
+27243670,CONSTRUCTION,0.8,0.6,0.0,0.0,0.1,0.1,0.8,0.8,Assistant Project Manager - Construction,CONSTRUCTION
+44147689,CONSTRUCTION,0.5,0.5,0.0,0.0,0.0,0.0,1.0,0.7,Project Manager,other
+12654876,CONSTRUCTION,0.1,0.1,0.0,0.0,0.1,0.1,0.2,0.15,"Assistant Area Maintenance Manager - Houston, TX",other
+49685006,CONSTRUCTION,0.0,0.0,0.1,0.1,0.0,0.0,0.0,0.0,Executive Assistant,other
+12212468,CONSTRUCTION,0.7,0.75,0.0,0.0,0.3,0.2,0.7,0.75,Heavy Civil Superintendent,CONSTRUCTION
+29483501,CONSTRUCTION,0.1,0.05,0.0,0.0,0.0,0.0,0.3,0.2,"Sr. Continuous Improvement Specialist - Colorado Springs, CO",other
+69764348,CONSTRUCTION,0.1,0.1,0.0,0.0,0.1,0.1,0.0,0.05,Service Technician,other
+18882984,CONSTRUCTION,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Property Supervisor,other
+45475027,CONSTRUCTION,0.6,0.4,0.0,0.0,0.2,0.2,0.5,0.45,Construction Project Manager,CONSTRUCTION
+34544955,CONSTRUCTION,0.3,0.25,0.0,0.05,0.1,0.1,0.3,0.45,Construction Inspector,CONSTRUCTION
+93436805,CONSTRUCTION,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.05,Executive Assistant,other
+39908485,CONSTRUCTION,0.3,0.4,0.0,0.0,0.0,0.0,0.9,0.8,Mechanical Estimator,CONSTRUCTION
+39566718,CONSTRUCTION,0.5,0.4,0.0,0.0,0.1,0.05,0.7,0.75,Assistant Superintendent,CONSTRUCTION
+12666174,CONSTRUCTION,0.5,0.6,0.1,0.05,0.2,0.05,0.8,0.9,Civil Construction Estimator,CONSTRUCTION
+20565849,CONSTRUCTION,0.3,0.3,0.1,0.1,0.0,0.0,0.7,0.55,Carpenter,CONSTRUCTION
+12693146,CONSTRUCTION,0.7,0.5,0.0,0.0,0.0,0.0,0.8,0.9,Assistant Project Manager - Construction,CONSTRUCTION
+14849103,CONSTRUCTION,0.3,0.3,0.2,0.1,0.1,0.1,0.4,0.45,"Manager, Counsel - Real Estate",other
+10100240,CONSTRUCTION,0.7,0.5,0.0,0.0,0.1,0.15,0.9,0.6,Carpenter,CONSTRUCTION
+22894544,CONSTRUCTION,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.15,Patient Service Representative,HEALTHCARE
+19928941,CONSTRUCTION,0.0,0.05,0.1,0.1,0.0,0.0,0.5,0.45,Can't see what you're looking for? Join our Non-Recruiter Community,HR
+39027764,CONSTRUCTION,0.5,0.5,0.0,0.0,0.0,0.0,0.9,0.85,Superintendent,CONSTRUCTION
+23818675,CONSTRUCTION,0.4,0.45,0.0,0.0,0.0,0.1,0.5,0.5,Construction Project Manager,CONSTRUCTION
+24953126,CONSTRUCTION,0.5,0.65,0.0,0.0,0.3,0.35,0.7,0.75,Structural (Bridge) Team Lead,other
+22718826,CONSTRUCTION,0.8,0.45,0.1,0.05,0.4,0.25,0.9,0.9,Heavy Civil Superintendent,CONSTRUCTION
+24361598,CONSTRUCTION,0.4,0.35,0.1,0.1,0.0,0.0,0.8,0.75,Sr. Construction Project Coordinator (Direct Hire),CONSTRUCTION
+20681037,CONSTRUCTION,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.05,Quotation Specialist,other
+16924279,CONSTRUCTION,0.1,0.1,0.0,0.0,0.1,0.1,0.1,0.1,Automotive Technical Support Line Manager,INFORMATION-TECHNOLOGY
+30311725,CONSTRUCTION,0.7,0.65,0.0,0.0,0.1,0.15,1.0,0.75,Assistant Project Manager - Construction,CONSTRUCTION
+29061628,CONSTRUCTION,0.2,0.1,0.0,0.0,0.0,0.1,0.4,0.4,Transportation Technician I,other
+33023370,CONSTRUCTION,0.1,0.1,0.0,0.0,0.0,0.05,0.2,0.3,Pipefitter / Fabricator (Maintenance),other
+32773331,CONSTRUCTION,0.1,0.05,0.0,0.0,0.0,0.0,0.6,0.6,"Electrical Engineer, Power",ENGINEERING
+10820510,CONSTRUCTION,0.2,0.15,0.2,0.1,0.1,0.05,0.7,0.7,Field Technical Support,INFORMATION-TECHNOLOGY
+28949406,CONSTRUCTION,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Leasing Professional - Copper 87,other
+12826414,CONSTRUCTION,0.6,0.55,0.1,0.05,0.1,0.05,0.7,0.65,Land Development Project Manager,other
+63083944,CONSTRUCTION,0.4,0.45,0.0,0.05,0.1,0.1,0.9,0.75,Construction Manager,CONSTRUCTION
+22546476,CONSTRUCTION,0.5,0.45,0.0,0.0,0.1,0.15,0.7,0.55,Site Supervisor,other
+90032884,CONSTRUCTION,0.9,0.65,0.0,0.05,0.3,0.2,0.9,0.8,Construction Laborer,CONSTRUCTION
+27187994,CONSTRUCTION,0.1,0.05,0.0,0.0,0.0,0.0,0.1,0.05,Construction Worker,CONSTRUCTION
+30397268,CONSTRUCTION,0.1,0.05,0.0,0.0,0.0,0.0,0.4,0.25,Member Account Specialist,other
+78298706,CONSTRUCTION,0.2,0.1,0.1,0.05,0.0,0.05,0.2,0.3,Construction Laborer,CONSTRUCTION
+11650031,CONSTRUCTION,0.1,0.1,0.1,0.05,0.0,0.0,0.1,0.15,Team Member (Full Time & Part Time Storewide Opportunities),other
+12695537,CONSTRUCTION,0.1,0.05,0.0,0.0,0.0,0.0,0.1,0.15,Manufacturing Associate,other
+31392754,PUBLIC-RELATIONS,0.1,0.15,0.0,0.05,0.1,0.05,0.3,0.4,Account Executive Saa S - REMOTE,SALES
+23143731,PUBLIC-RELATIONS,0.6,0.4,0.0,0.05,0.2,0.1,0.9,0.9,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+26130673,PUBLIC-RELATIONS,0.0,0.0,0.0,0.0,0.0,0.0,0.8,0.75,Lead Sales Associate Full Time - TOMMY HILFIGER,SALES
+25070914,PUBLIC-RELATIONS,0.9,0.95,0.2,0.1,0.4,0.25,0.9,0.95,Public Relations Intern,PUBLIC-RELATIONS
+37913536,PUBLIC-RELATIONS,0.8,0.65,0.0,0.0,0.7,0.45,0.5,0.65,Communications Coordinator,PUBLIC-RELATIONS
+14278888,PUBLIC-RELATIONS,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.0,Financial Analyst II (Lab Business Operations - Hybrid),FINANCE
+28831442,PUBLIC-RELATIONS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Veterinary Student Representative - Western University CVM,other
+98086373,PUBLIC-RELATIONS,0.7,0.6,0.0,0.0,0.5,0.3,0.8,0.7,Communication Information Specialist,other
+23673025,PUBLIC-RELATIONS,0.9,0.85,0.0,0.0,0.0,0.15,1.0,1.0,Public Relations Intern,PUBLIC-RELATIONS
+10070224,PUBLIC-RELATIONS,1.0,0.95,0.1,0.05,0.7,0.45,0.9,0.95,"Director, Public Relations",PUBLIC-RELATIONS
+28290448,PUBLIC-RELATIONS,1.0,0.7,0.0,0.0,0.4,0.45,0.9,0.95,Communications Specialist II,PUBLIC-RELATIONS
+24559558,PUBLIC-RELATIONS,0.6,0.55,0.2,0.1,0.1,0.2,0.7,0.75,"Director, Public Relations",PUBLIC-RELATIONS
+28862054,PUBLIC-RELATIONS,0.3,0.15,0.0,0.0,0.0,0.1,0.4,0.4,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+14536764,PUBLIC-RELATIONS,0.9,0.8,0.0,0.0,0.0,0.15,1.0,1.0,Public Relations Intern,PUBLIC-RELATIONS
+37087371,PUBLIC-RELATIONS,0.9,0.45,0.0,0.05,0.0,0.0,0.9,0.95,Public Relations Intern,PUBLIC-RELATIONS
+12191094,PUBLIC-RELATIONS,0.8,0.65,0.0,0.0,0.2,0.1,0.9,0.9,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+12920612,PUBLIC-RELATIONS,1.0,1.0,0.2,0.1,0.9,0.55,0.9,0.9,Public Relations Manager,PUBLIC-RELATIONS
+14009087,PUBLIC-RELATIONS,1.0,1.0,0.0,0.0,0.5,0.6,1.0,1.0,Public Relations Intern,PUBLIC-RELATIONS
+91197243,PUBLIC-RELATIONS,0.9,0.9,0.0,0.0,0.5,0.55,1.0,0.95,Public Relations Summer Intern,PUBLIC-RELATIONS
+12545844,PUBLIC-RELATIONS,1.0,0.85,0.1,0.05,0.2,0.25,1.0,0.9,Public Relations Intern,PUBLIC-RELATIONS
+31292364,PUBLIC-RELATIONS,0.9,0.85,0.0,0.0,0.4,0.45,0.8,0.8,Communications Specialist II,PUBLIC-RELATIONS
+11902276,PUBLIC-RELATIONS,0.2,0.1,0.0,0.0,0.0,0.1,0.0,0.0,Regional Sales Director,SALES
+18436190,PUBLIC-RELATIONS,0.7,0.6,0.0,0.0,0.3,0.25,0.8,0.9,Communications Manager,PUBLIC-RELATIONS
+23771896,PUBLIC-RELATIONS,1.0,1.0,0.1,0.1,0.8,0.55,1.0,1.0,Public Relations Intern,PUBLIC-RELATIONS
+25413261,PUBLIC-RELATIONS,0.8,0.9,0.0,0.0,0.1,0.2,0.9,0.9,Communications Specialist II,PUBLIC-RELATIONS
+49119887,PUBLIC-RELATIONS,0.6,0.55,0.1,0.05,0.2,0.2,0.9,0.85,General Manager,other
+27000192,PUBLIC-RELATIONS,1.0,0.9,0.0,0.0,0.7,0.5,0.9,0.95,Public Relations Summer Intern,PUBLIC-RELATIONS
+27257013,PUBLIC-RELATIONS,1.0,1.0,0.1,0.05,0.8,0.55,1.0,1.0,"Director, Public Relations",PUBLIC-RELATIONS
+45900271,PUBLIC-RELATIONS,0.9,0.6,0.0,0.1,0.3,0.2,0.7,0.75,Marketing and Communications Manager,PUBLIC-RELATIONS
+22560013,PUBLIC-RELATIONS,0.7,0.5,0.0,0.0,0.7,0.6,0.1,0.35,Communications Manager,PUBLIC-RELATIONS
+24977396,PUBLIC-RELATIONS,0.2,0.1,0.1,0.05,0.2,0.15,0.0,0.0,Human Resources Generalist,HR
+14364597,PUBLIC-RELATIONS,0.2,0.1,0.0,0.0,0.0,0.05,0.2,0.15,Branch Intern,other
+59346975,PUBLIC-RELATIONS,0.5,0.55,0.0,0.0,0.1,0.05,0.9,0.85,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+11850315,PUBLIC-RELATIONS,1.0,1.0,0.0,0.0,0.7,0.55,1.0,0.95,Public Relations Intern,PUBLIC-RELATIONS
+24710433,PUBLIC-RELATIONS,0.7,0.65,0.0,0.0,0.3,0.25,0.8,0.5,Communications Manager,PUBLIC-RELATIONS
+21297828,PUBLIC-RELATIONS,1.0,1.0,0.0,0.0,0.8,0.5,1.0,0.95,Public Relations Summer Intern,PUBLIC-RELATIONS
+26330995,PUBLIC-RELATIONS,0.1,0.2,0.0,0.0,0.1,0.1,0.1,0.35,Chief Storyteller - GRANT SERVICES SPECIALIST IV,BANKING
+30642458,PUBLIC-RELATIONS,0.5,0.4,0.1,0.05,0.0,0.1,0.6,0.6,Public Relations Intern,PUBLIC-RELATIONS
+19503224,PUBLIC-RELATIONS,0.4,0.5,0.0,0.05,0.6,0.6,0.3,0.25,Communications Manager,PUBLIC-RELATIONS
+36107065,PUBLIC-RELATIONS,0.3,0.35,0.0,0.0,0.2,0.25,0.0,0.05,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+10554045,PUBLIC-RELATIONS,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Staff Accountant-Field,ACCOUNTANT
+29525715,PUBLIC-RELATIONS,0.3,0.25,0.0,0.0,0.5,0.45,0.0,0.0,Marketing and Communications Manager,PUBLIC-RELATIONS
+15917885,PUBLIC-RELATIONS,1.0,0.85,0.0,0.0,0.4,0.45,1.0,0.85,Public Relations Manager,PUBLIC-RELATIONS
+12567516,PUBLIC-RELATIONS,0.8,0.7,0.0,0.0,0.4,0.3,0.9,0.9,Public Relations Summer Intern,PUBLIC-RELATIONS
+21478007,PUBLIC-RELATIONS,0.6,0.65,0.0,0.05,0.6,0.35,1.0,0.8,Communications Manager,PUBLIC-RELATIONS
+24590489,PUBLIC-RELATIONS,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,"Supervisor, Billing",other
+14667659,PUBLIC-RELATIONS,0.2,0.1,0.0,0.0,0.0,0.0,0.6,0.55,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+19929506,PUBLIC-RELATIONS,0.9,0.9,0.0,0.0,0.5,0.5,0.9,0.95,Public Relations Intern,PUBLIC-RELATIONS
+31220062,PUBLIC-RELATIONS,0.6,0.6,0.1,0.05,0.2,0.3,0.9,0.95,Marketing and Communications Manager,PUBLIC-RELATIONS
+26173524,PUBLIC-RELATIONS,0.7,0.45,0.0,0.0,0.3,0.1,0.7,0.7,Project Support Specialist / Graphic Designer,DESIGNER
+85973397,PUBLIC-RELATIONS,0.7,0.8,0.0,0.0,0.0,0.1,0.9,0.9,Lead Communications Director,PUBLIC-RELATIONS
+18133495,PUBLIC-RELATIONS,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.1,Technical Support Analyst,INFORMATION-TECHNOLOGY
+14128006,PUBLIC-RELATIONS,0.5,0.6,0.0,0.0,0.1,0.15,0.8,0.8,Public Relations Intern,PUBLIC-RELATIONS
+16620172,PUBLIC-RELATIONS,0.4,0.3,0.0,0.0,0.3,0.3,0.2,0.1,Digital Media Coordinator,DIGITAL-MEDIA
+25001005,PUBLIC-RELATIONS,0.8,0.8,0.1,0.05,0.6,0.25,1.0,0.95,"Director, Public Relations",PUBLIC-RELATIONS
+19497420,PUBLIC-RELATIONS,0.9,0.6,0.0,0.0,0.3,0.15,0.7,0.7,Marketing and Communications Manager,PUBLIC-RELATIONS
+37375999,PUBLIC-RELATIONS,0.7,0.6,0.0,0.0,0.3,0.35,0.9,0.9,Marketing and Communications Manager,PUBLIC-RELATIONS
+11160414,PUBLIC-RELATIONS,0.4,0.45,0.1,0.1,0.0,0.1,0.3,0.6,Digital Marketing Coordinator,DIGITAL-MEDIA
+85766635,PUBLIC-RELATIONS,0.3,0.15,0.0,0.0,0.0,0.1,0.9,0.75,Communications Manager,PUBLIC-RELATIONS
+16226743,PUBLIC-RELATIONS,0.9,0.85,0.2,0.1,0.4,0.4,1.0,0.95,Senior Public Relations Manager,PUBLIC-RELATIONS
+61319162,PUBLIC-RELATIONS,0.9,0.7,0.0,0.0,0.2,0.2,0.9,0.85,Communications Specialist II,PUBLIC-RELATIONS
+38056161,PUBLIC-RELATIONS,1.0,0.95,0.0,0.0,0.4,0.25,1.0,0.95,Communications Manager,PUBLIC-RELATIONS
+65237556,PUBLIC-RELATIONS,0.7,0.35,0.0,0.0,0.0,0.05,0.4,0.55,Power-Business Development Manager,BUSINESS-DEVELOPMENT
+75329822,PUBLIC-RELATIONS,0.9,0.85,0.0,0.05,0.5,0.4,1.0,0.9,Public Relations Intern,PUBLIC-RELATIONS
+11624880,PUBLIC-RELATIONS,0.7,0.7,0.0,0.05,0.4,0.3,1.0,0.7,Communications Manager,PUBLIC-RELATIONS
+31211074,PUBLIC-RELATIONS,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Beauty Advisor,other
+21669215,PUBLIC-RELATIONS,0.1,0.35,0.0,0.0,0.2,0.3,0.7,0.6,Public Relations Intern,PUBLIC-RELATIONS
+19558834,PUBLIC-RELATIONS,0.8,0.55,0.0,0.0,0.1,0.1,0.8,0.5,Public Relations Manager,PUBLIC-RELATIONS
+53701275,PUBLIC-RELATIONS,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Human Resources Manager,HR
+22455205,PUBLIC-RELATIONS,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,"Manager, Council Operations",other
+20966771,PUBLIC-RELATIONS,0.7,0.6,0.1,0.05,0.5,0.25,0.7,0.75,Communications Manager,PUBLIC-RELATIONS
+19072267,PUBLIC-RELATIONS,0.4,0.35,0.1,0.1,0.2,0.2,0.5,0.35,Communications Manager,PUBLIC-RELATIONS
+21321598,PUBLIC-RELATIONS,0.1,0.25,0.0,0.0,0.2,0.2,0.4,0.4,Social Media Manager,DIGITAL-MEDIA
+11842274,PUBLIC-RELATIONS,0.0,0.0,0.1,0.1,0.0,0.0,0.0,0.0,Server,other
+21549195,PUBLIC-RELATIONS,0.9,0.75,0.0,0.0,0.4,0.15,1.0,0.9,Marketing and Communications Manager,PUBLIC-RELATIONS
+36671891,PUBLIC-RELATIONS,0.6,0.55,0.1,0.05,0.0,0.0,1.0,0.9,Graphics & Communications Coordinator,PUBLIC-RELATIONS
+51415089,PUBLIC-RELATIONS,1.0,1.0,0.0,0.0,0.2,0.2,1.0,0.95,Public Relations Intern,PUBLIC-RELATIONS
+28531493,PUBLIC-RELATIONS,0.9,0.85,0.0,0.0,0.6,0.4,1.0,0.95,"Director, Public Relations",PUBLIC-RELATIONS
+16103783,PUBLIC-RELATIONS,0.1,0.05,0.0,0.0,0.1,0.05,0.0,0.05,Pilates Studio Manager (Full-Time),FITNESS
+11635137,PUBLIC-RELATIONS,0.5,0.55,0.1,0.05,0.2,0.15,0.8,0.8,"Director, Marketing, Communication, and Public Relations",PUBLIC-RELATIONS
+13129275,PUBLIC-RELATIONS,0.8,0.85,0.0,0.1,0.7,0.5,0.9,0.9,Communications Coordinator,PUBLIC-RELATIONS
+20470943,PUBLIC-RELATIONS,0.5,0.4,0.1,0.05,0.5,0.4,0.3,0.35,Media Public Relations Specialist,PUBLIC-RELATIONS
+23015611,PUBLIC-RELATIONS,0.5,0.55,0.0,0.0,0.1,0.1,0.9,0.95,"Director, Public Relations",PUBLIC-RELATIONS
+34712719,PUBLIC-RELATIONS,0.6,0.3,0.0,0.0,0.8,0.5,0.3,0.4,Communications Manager,PUBLIC-RELATIONS
+14910300,PUBLIC-RELATIONS,1.0,0.85,0.1,0.1,0.9,0.6,1.0,0.95,Marketing Communications Manager,PUBLIC-RELATIONS
+21386255,PUBLIC-RELATIONS,0.5,0.4,0.2,0.1,0.3,0.3,0.3,0.45,Media Public Relations Specialist,PUBLIC-RELATIONS
+88651471,PUBLIC-RELATIONS,0.1,0.05,0.0,0.0,0.1,0.05,0.0,0.0,Field Marketing Partner - Baton Rouge,other
+22861181,PUBLIC-RELATIONS,0.4,0.2,0.0,0.0,0.2,0.15,0.0,0.05,Pilates Studio Manager (Full-Time),FITNESS
+45462344,PUBLIC-RELATIONS,0.9,0.85,0.0,0.05,0.4,0.45,0.9,0.9,Communications Manager,PUBLIC-RELATIONS
+24677466,PUBLIC-RELATIONS,0.5,0.55,0.0,0.0,0.4,0.45,0.9,0.6,Communications Manager,PUBLIC-RELATIONS
+23602130,PUBLIC-RELATIONS,0.4,0.55,0.0,0.0,0.4,0.35,0.7,0.75,Public Relations Intern,PUBLIC-RELATIONS
+13915715,PUBLIC-RELATIONS,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Legal Assistant,other
+13727873,PUBLIC-RELATIONS,0.4,0.35,0.0,0.0,0.2,0.2,0.1,0.1,Attorney Integration & Professional Development Manager,other
+93828034,PUBLIC-RELATIONS,0.5,0.3,0.0,0.0,0.2,0.3,0.4,0.35,Marketing Coordinator/Content Creator,DIGITAL-MEDIA
+24491862,PUBLIC-RELATIONS,0.6,0.65,0.1,0.05,0.2,0.25,0.7,0.7,Public Relations Summer Intern,PUBLIC-RELATIONS
+29329075,PUBLIC-RELATIONS,0.5,0.3,0.2,0.1,0.1,0.05,0.1,0.15,Human Resources Manager,HR
+33072201,PUBLIC-RELATIONS,0.6,0.55,0.1,0.1,0.3,0.25,0.8,0.9,Media Public Relations Specialist,PUBLIC-RELATIONS
+23631724,PUBLIC-RELATIONS,0.9,0.9,0.1,0.1,0.8,0.6,0.9,0.9,"Director, Public Relations",PUBLIC-RELATIONS
+14611516,PUBLIC-RELATIONS,0.5,0.4,0.1,0.1,0.2,0.1,1.0,0.9,Public Relations Intern,PUBLIC-RELATIONS
+32441790,PUBLIC-RELATIONS,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.05,Member Account Specialist,other
+12237267,PUBLIC-RELATIONS,0.2,0.15,0.0,0.05,0.0,0.1,0.3,0.35,Inside Sales Representative,SALES
+42332765,PUBLIC-RELATIONS,0.7,0.6,0.1,0.1,0.0,0.1,0.9,0.9,BRAND MARKETING & COMMUNICATIONS MANAGER (HEATING / WATER HEATING),PUBLIC-RELATIONS
+26127853,PUBLIC-RELATIONS,0.0,0.0,0.1,0.1,0.0,0.0,0.2,0.3,Recreation Assistant (Fitness),FITNESS
+10926726,PUBLIC-RELATIONS,0.6,0.6,0.0,0.0,0.7,0.6,0.4,0.4,Communications Manager,PUBLIC-RELATIONS
+14966165,PUBLIC-RELATIONS,0.5,0.45,0.1,0.05,0.1,0.1,0.1,0.25,Volunteer: Grant Research/Writing Volunteer,other
+22754014,PUBLIC-RELATIONS,0.4,0.5,0.0,0.05,0.5,0.35,0.4,0.4,Public Relations Summer Intern,PUBLIC-RELATIONS
+28975482,PUBLIC-RELATIONS,0.0,0.1,0.0,0.0,0.0,0.0,0.9,0.85,Marketing Representative - Management Opportunity,other
+21663616,PUBLIC-RELATIONS,0.0,0.05,0.0,0.05,0.0,0.0,0.6,0.6,Senior VP of Construction Operations,CONSTRUCTION
+10873344,PUBLIC-RELATIONS,0.8,0.75,0.0,0.0,0.5,0.45,0.8,0.9,Communications Manager,PUBLIC-RELATIONS
+41590605,PUBLIC-RELATIONS,0.7,0.6,0.0,0.0,0.6,0.45,0.9,0.95,Media Public Relations Specialist,PUBLIC-RELATIONS
+23048999,PUBLIC-RELATIONS,0.8,0.8,0.0,0.0,0.0,0.1,0.6,0.55,Assistant Professor of Finance,FINANCE
+74552449,BANKING,0.3,0.35,0.1,0.05,0.0,0.1,1.0,0.85,Teller & CSR,BANKING
+79041971,BANKING,0.0,0.1,0.0,0.0,0.1,0.1,0.0,0.05,ASSISTANT STORE MANAGER,other
+77156708,BANKING,0.1,0.05,0.0,0.0,0.0,0.0,0.2,0.2,Marketing and Communications Manager,PUBLIC-RELATIONS
+24580361,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.3,Manufacturing Associate,other
+34953092,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Technical Artist - Scenes & Objects (HYBRID),other
+17189156,BANKING,1.0,1.0,0.1,0.05,0.7,0.6,0.8,0.9,Personal Banker - Roving Southeast Alaska District,BANKING
+19920687,BANKING,0.5,0.5,0.0,0.0,0.0,0.0,1.0,0.95,Insurance Team Leader,other
+26579709,BANKING,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,Customer Support Supervisor - Resolution Specialist,other
+29093426,BANKING,0.9,0.65,0.0,0.0,0.2,0.2,0.9,0.65,Senior Private Banker,BANKING
+33286293,BANKING,0.3,0.35,0.0,0.0,0.2,0.2,0.3,0.15,Lufkin Finance Analyst,FINANCE
+29552167,BANKING,1.0,0.85,0.0,0.0,0.1,0.05,1.0,1.0,Universal Banker,BANKING
+69243180,BANKING,0.8,0.6,0.0,0.0,0.0,0.05,0.9,0.8,Mortgage Loan Officer,BANKING
+26987539,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+17276884,BANKING,0.1,0.1,0.2,0.1,0.0,0.0,0.1,0.05,Funds Collection Tax Accountant,ACCOUNTANT
+22615491,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,Group Fitness Instructor,FITNESS
+45167858,BANKING,0.8,0.65,0.0,0.0,0.1,0.1,1.0,0.95,Teller & CSR,BANKING
+13982572,BANKING,0.5,0.5,0.0,0.0,0.0,0.05,0.5,0.6,Teller,BANKING
+3547447,BANKING,0.5,0.35,0.0,0.0,0.0,0.0,0.7,0.6,Internal Auditor – Lennar Mortgage,ACCOUNTANT
+98965485,BANKING,0.0,0.1,0.0,0.05,0.0,0.0,0.4,0.3,Field Marketing Partner - Baton Rouge,other
+38897568,BANKING,0.1,0.1,0.0,0.0,0.0,0.0,0.1,0.05,Associate Team Leader,other
+12021752,BANKING,0.2,0.15,0.0,0.0,0.0,0.05,0.3,0.3,Vice President Investment Banking,BANKING
+19149865,BANKING,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.05,"Ecommerce Manager, Operations",other
+29839396,BANKING,0.3,0.2,0.1,0.05,0.0,0.05,0.3,0.15,Summer Intern - Hardware Technician,other
+15856762,BANKING,0.2,0.1,0.0,0.0,0.0,0.0,0.3,0.25,Financial Analyst,FINANCE
+18208580,BANKING,0.7,0.5,0.0,0.0,0.0,0.0,0.7,0.75,Senior Private Banker,BANKING
+17396388,BANKING,0.9,0.6,0.0,0.05,0.1,0.1,0.9,0.85,Universal Banker I/II/III (Lanai Branch),BANKING
+28419927,BANKING,0.3,0.25,0.1,0.05,0.0,0.0,0.7,0.65,Commercial Relationship Manager,other
+87867370,BANKING,0.6,0.4,0.0,0.0,0.0,0.0,0.8,0.8,Senior Private Banker,BANKING
+27120528,BANKING,0.3,0.15,0.1,0.05,0.0,0.0,0.6,0.5,Helpdesk Representative,INFORMATION-TECHNOLOGY
+70667011,BANKING,1.0,0.8,0.0,0.0,0.0,0.1,0.9,0.85,Mortgage Loan Officer,BANKING
+36302399,BANKING,0.8,0.55,0.1,0.05,0.4,0.4,0.9,0.8,Relationship Banker,BANKING
+89049979,BANKING,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.05,Regulatory Compliance Specialist,other
+43375498,BANKING,0.2,0.15,0.0,0.05,0.2,0.1,0.3,0.15,Sales Manager - Hilton Vancouver,SALES
+30713796,BANKING,0.7,0.65,0.1,0.05,0.1,0.05,1.0,1.0,Teller & CSR,BANKING
+18805506,BANKING,0.1,0.1,0.1,0.1,0.0,0.0,0.4,0.35,Business Development - IWP Investment Advisory,BUSINESS-DEVELOPMENT
+39247950,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Senior Sharepoint Developer,other
+30127072,BANKING,0.3,0.25,0.0,0.0,0.0,0.0,0.4,0.4,SBA Loan Specialist IV (US),other
+11065180,BANKING,0.0,0.05,0.1,0.05,0.0,0.0,0.2,0.1,Regulated Services Manager,other
+11637468,BANKING,0.3,0.15,0.0,0.0,0.0,0.0,0.6,0.5,Commercial Relationship Manager,other
+54421668,BANKING,1.0,0.85,0.0,0.0,0.0,0.05,0.8,0.9,Universal Banker I/II/III (Lanai Branch),BANKING
+13393401,BANKING,0.2,0.15,0.1,0.05,0.0,0.0,0.6,0.65,Senior Private Banker,BANKING
+71422121,BANKING,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Test Engineer,ENGINEERING
+18457785,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,QAD Support Analyst,other
+21856577,BANKING,0.7,0.6,0.0,0.0,0.2,0.35,1.0,0.95,Universal Banker I/II/III (Lanai Branch),BANKING
+21645690,BANKING,0.5,0.35,0.0,0.05,0.0,0.0,0.9,0.7,Universal Banker III | Sheridan,BANKING
+25780596,BANKING,0.4,0.35,0.1,0.1,0.0,0.05,0.4,0.45,Enterprise Accounts Portfolio Manager,other
+34185495,BANKING,0.3,0.15,0.0,0.05,0.0,0.0,0.3,0.3,Investment Banking Associate,BANKING
+35483925,BANKING,0.0,0.1,0.0,0.0,0.0,0.0,0.2,0.15,Marketing Coordinator,other
+19374660,BANKING,0.0,0.0,0.2,0.1,0.0,0.1,0.1,0.1,Personal Trainer,FITNESS
+34758680,BANKING,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,Financial Analyst,FINANCE
+21297521,BANKING,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,System Architect,other
+23323001,BANKING,0.0,0.05,0.0,0.05,0.0,0.0,0.1,0.15,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+25080805,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Epidemiologist,other
+27606527,BANKING,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Help Desk Technician,INFORMATION-TECHNOLOGY
+33872500,BANKING,0.0,0.05,0.0,0.05,0.0,0.0,0.2,0.1,Chief Financial Officer (CFO),other
+18172739,BANKING,0.0,0.0,0.0,0.05,0.0,0.0,0.2,0.2,Senior Staff Analyst,other
+32980197,BANKING,0.5,0.4,0.0,0.0,0.0,0.0,0.7,0.7,Teller & CSR,BANKING
+11672279,BANKING,0.9,0.65,0.0,0.0,0.6,0.5,0.2,0.15,Business Controls Senior Specialist - Treasury Management,FINANCE
+33135102,BANKING,0.1,0.15,0.0,0.05,0.2,0.1,0.0,0.0,Grants Coordinator,other
+20850529,BANKING,0.4,0.35,0.1,0.05,0.2,0.1,0.7,0.5,Relationship Banker,BANKING
+34783330,BANKING,0.6,0.4,0.0,0.0,0.5,0.3,0.3,0.35,Relationship Banker,BANKING
+33370664,BANKING,0.4,0.4,0.0,0.0,0.0,0.1,0.5,0.6,Universal Banker I/II/III (Lanai Branch),BANKING
+17823436,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Enterprise Integration Manager,other
+15553584,BANKING,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,Legal Administrative Assistant - Litigation - 1927959,other
+39569771,BANKING,0.2,0.15,0.0,0.1,0.0,0.05,0.0,0.0,SAS Analyst III,other
+11842348,BANKING,0.6,0.4,0.0,0.0,0.1,0.0,0.8,0.6,Universal Banker,BANKING
+36905896,BANKING,0.7,0.65,0.0,0.0,0.0,0.0,0.9,0.9,Teller & CSR,BANKING
+13173522,BANKING,0.0,0.05,0.0,0.0,0.0,0.0,0.2,0.1,Communications Manager- Brand Strategies and Campaigns,PUBLIC-RELATIONS
+25624652,BANKING,0.0,0.2,0.0,0.0,0.1,0.15,0.0,0.15,Office Assistant,other
+11262933,BANKING,0.3,0.3,0.0,0.0,0.0,0.05,0.2,0.4,Personal Banker,BANKING
+10909673,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.25,Senior Vice President Construction,CONSTRUCTION
+98348532,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Database Developer,other
+19176318,BANKING,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.0,Senior FP&A Role - Indy - Growing Company; Great Benefits,FINANCE
+17818707,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Field Marketing Partner - Baton Rouge,other
+17213671,BANKING,0.2,0.2,0.1,0.1,0.0,0.0,0.5,0.6,Teller & CSR,BANKING
+31025785,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.15,Lufkin Finance Analyst,FINANCE
+60489316,BANKING,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Oracle Fusion Financial Functional Consultant,CONSULTANT
+60182829,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Construction Contracts Manager,CONSTRUCTION
+21796843,BANKING,0.0,0.1,0.0,0.0,0.0,0.0,0.1,0.5,"Executive Director of Human Resources, Spaulding Rehabilitation Hospital",HR
+65864767,BANKING,1.0,0.7,0.1,0.1,0.0,0.05,0.6,0.7,Bilingual Associate Personal Banker - Camden,BANKING
+11773925,BANKING,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Business Development Manager,BUSINESS-DEVELOPMENT
+26673507,BANKING,0.4,0.5,0.0,0.05,0.0,0.0,0.9,0.85,Lufkin Finance Analyst,FINANCE
+72876163,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+18824120,BANKING,0.1,0.05,0.1,0.1,0.0,0.0,0.1,0.15,Lufkin Finance Analyst,FINANCE
+27884470,BANKING,0.5,0.6,0.0,0.0,0.0,0.0,0.3,0.25,Enterprise Accounts Portfolio Manager,other
+64589506,BANKING,0.2,0.1,0.0,0.0,0.0,0.0,0.4,0.3,ASSOCIATE ATTORNEY/PRIVATE EQUITY/DEBT FINANCE,FINANCE
+29406313,BANKING,0.8,0.6,0.0,0.0,0.5,0.25,0.5,0.5,Senior Private Banker,BANKING
+16300459,BANKING,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.1,Financial Consultant - Remote,CONSULTANT
+20992320,BANKING,0.3,0.15,0.0,0.0,0.0,0.0,0.3,0.15,Investment Banking Associate,BANKING
+73157997,BANKING,0.4,0.5,0.0,0.05,0.0,0.0,0.8,0.85,Power-Business Development Manager,BUSINESS-DEVELOPMENT
+28895997,BANKING,1.0,0.9,0.1,0.1,0.1,0.05,1.0,1.0,Personal Banker,BANKING
+28051330,BANKING,0.0,0.05,0.0,0.0,0.1,0.05,0.2,0.3,Store Manager - Chico's,other
+25162378,BANKING,0.1,0.1,0.0,0.0,0.0,0.05,0.0,0.1,"Manager, Council Operations",other
+99124477,BANKING,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.0,File Net Developer (remote),other
+17131084,BANKING,0.1,0.15,0.0,0.0,0.0,0.0,0.4,0.25,Investment Banking Associate,BANKING
+19437318,BANKING,1.0,0.95,0.0,0.05,0.0,0.15,1.0,0.95,Teller & CSR,BANKING
+35564026,BANKING,0.5,0.4,0.0,0.0,0.0,0.0,0.9,0.85,Personal Banker,BANKING
+16407619,BANKING,0.1,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Personal Insurance CSR,other
+10329506,BANKING,0.5,0.55,0.1,0.05,0.0,0.0,1.0,0.95,Account Manager,other
+19911786,BANKING,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Business Growth Strategy Consultant,CONSULTANT
+96493528,BANKING,1.0,0.8,0.0,0.0,0.6,0.6,0.7,0.8,Personal Banker - Roving Southeast Alaska District,BANKING
+35492909,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Tax Preparer,other
+25200253,BANKING,0.4,0.25,0.1,0.05,0.0,0.0,0.9,0.65,Funds Collection Tax Accountant,ACCOUNTANT
+68781345,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Integrated Marketing Manager,other
+14391434,BANKING,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Communications - Communications Coordinator Lv3,PUBLIC-RELATIONS
+14626780,BANKING,0.0,0.1,0.0,0.0,0.0,0.0,0.1,0.1,Chief Financial Officer (CFO),other
+28989677,BANKING,0.8,0.65,0.0,0.0,0.0,0.0,0.6,0.6,Universal Banker I/II/III (Lanai Branch),BANKING
+41651672,BANKING,0.1,0.15,0.0,0.0,0.1,0.1,0.1,0.15,Senior Relationship Banker - Dual Highway Branch/ Hagerstown MD,BANKING
+18645964,BANKING,0.3,0.25,0.0,0.0,0.0,0.0,0.8,0.65,"Supervisor, Billing",other
+18278509,BANKING,0.3,0.15,0.0,0.0,0.0,0.0,0.2,0.15,Investment Banking Associate,BANKING
+18369400,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Music Teacher at Propel Montour Middle School,TEACHER
+11266906,BANKING,0.7,0.7,0.0,0.0,0.2,0.1,0.9,0.75,AVP-Business Banking Relationship Manager - San Fernando Valley,BANKING
+31710562,BANKING,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Staff Accountant,ACCOUNTANT
+39142536,BANKING,0.3,0.15,0.0,0.0,0.0,0.05,0.5,0.35,"Area Director of Sales, Lodging",SALES
+21756639,BANKING,0.1,0.1,0.0,0.0,0.0,0.0,0.1,0.15,Digital Marketing Specialist,DIGITAL-MEDIA
+69458502,AVIATION,0.2,0.3,0.0,0.0,0.2,0.1,0.3,0.3,Printed Circuit Board Designer,DESIGNER
+82738323,AVIATION,1.0,0.9,0.0,0.05,0.3,0.25,1.0,1.0,Airframe and Powerplant Mechanic,AVIATION
+16833515,AVIATION,0.0,0.1,0.1,0.05,0.0,0.05,0.0,0.0,Administrative Assistant,other
+11804712,AVIATION,0.5,0.55,0.0,0.0,0.0,0.1,1.0,1.0,"RS Avionics Technician Lead-(1st Shift)-Savannah, GA",AVIATION
+21287405,AVIATION,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.0,Line Cook PT,CHEF
+10176815,AVIATION,0.5,0.5,0.0,0.0,0.1,0.1,0.8,0.75,Avionics Technician III- 2nd shift,AVIATION
+29221006,AVIATION,0.0,0.05,0.0,0.0,0.1,0.05,0.0,0.0,"Associate Director of Policy Initiatives, SEO - 22342",DIGITAL-MEDIA
+23761385,AVIATION,0.2,0.2,0.0,0.0,0.2,0.1,0.2,0.1,Senior Human Resources Clerk,HR
+38355831,AVIATION,0.8,0.7,0.0,0.0,0.2,0.3,1.0,1.0,Aircraft Mechanic,AVIATION
+24773845,AVIATION,0.6,0.6,0.0,0.0,0.2,0.1,1.0,0.85,Pilot in Command Phenom 300,AVIATION
+17876954,AVIATION,0.1,0.15,0.0,0.0,0.0,0.1,0.1,0.1,Package Handler,other
+36252245,AVIATION,0.2,0.2,0.0,0.0,0.1,0.1,0.5,0.4,Assistant Community Manager - Paragon at Columbia Overlook,other
+32720816,AVIATION,0.4,0.25,0.0,0.0,0.0,0.0,0.7,0.75,Service Advisor,other
+36727173,AVIATION,0.4,0.25,0.0,0.0,0.0,0.0,0.7,0.85,Aviation Firefighter I,AVIATION
+91431878,AVIATION,0.8,0.85,0.0,0.1,0.3,0.25,1.0,1.0,Aircraft Maintenance Technician Gulfstream G200,AVIATION
+42546558,AVIATION,0.3,0.3,0.0,0.05,0.0,0.0,1.0,0.95,Recreation Assistant - Personal Trainer,FITNESS
+87826037,AVIATION,0.2,0.1,0.0,0.0,0.0,0.0,0.7,0.7,Special Education Specialist,other
+17483843,AVIATION,0.4,0.35,0.1,0.05,0.2,0.15,1.0,0.95,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+22232367,AVIATION,0.4,0.25,0.0,0.0,0.1,0.05,0.5,0.4,Desktop Support Specialist,INFORMATION-TECHNOLOGY
+70198580,AVIATION,0.3,0.15,0.0,0.05,0.2,0.25,0.1,0.05,Chief Operations Officer for Transportation,other
+67631413,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.15,Retail Procurement Assistant,other
+26819872,AVIATION,0.0,0.1,0.0,0.0,0.0,0.0,0.4,0.45,"Facility Associate, Project Role",other
+13234267,AVIATION,0.8,0.65,0.0,0.1,0.0,0.05,1.0,0.95,Flight Instructor,AVIATION
+26888302,AVIATION,0.0,0.05,0.1,0.05,0.0,0.05,0.0,0.1,Production Operator (Days),other
+13195436,AVIATION,0.5,0.55,0.2,0.1,0.0,0.1,1.0,0.9,Aircraft Mechanic,AVIATION
+81588968,AVIATION,0.2,0.15,0.0,0.05,0.1,0.05,0.2,0.15,Afloat Fitness Specialist (Fit Boss),FITNESS
+18268860,AVIATION,1.0,0.95,0.0,0.0,0.5,0.35,1.0,1.0,"CBA Aircraft Mechanic (DEPOT- Structures) (ISR) - T-45 Kingsville, TX",AVIATION
+14790629,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.7,0.45,Sr. Treasury Management Officer,FINANCE
+12144825,AVIATION,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.0,Senior Cassandra Consultant,CONSULTANT
+90318913,AVIATION,0.2,0.1,0.0,0.05,0.2,0.15,0.0,0.0,Mechanical Technician,other
+26279402,AVIATION,0.3,0.35,0.0,0.0,0.3,0.2,0.1,0.35,Millwright - 1936392,other
+94137171,AVIATION,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.05,Materials Manager,other
+27902692,AVIATION,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.0,Level 2 Help Desk Technician,INFORMATION-TECHNOLOGY
+28186635,AVIATION,0.5,0.3,0.0,0.0,0.0,0.0,1.0,0.75,Senior Program Analyst (Aviation Inventory Support),AVIATION
+42641525,AVIATION,0.5,0.6,0.0,0.0,0.0,0.0,0.9,0.9,Remote Pilot Operator at ORD,AVIATION
+34419403,AVIATION,0.1,0.15,0.0,0.0,0.0,0.0,0.5,0.6,PM Front Desk Agent $17hr,other
+43720116,AVIATION,0.1,0.05,0.0,0.05,0.1,0.1,0.1,0.15,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+15618327,AVIATION,0.2,0.2,0.1,0.05,0.0,0.0,0.5,0.6,Recreation Assistant (Fitness),FITNESS
+14589288,AVIATION,1.0,1.0,0.0,0.15,0.1,0.25,1.0,1.0,"CBA Aircraft Mechanic (DEPOT- Structures) (ISR) - T-45 Kingsville, TX",AVIATION
+43408471,AVIATION,0.5,0.5,0.0,0.0,0.0,0.1,0.6,0.6,Senior Program Analyst (Aviation Inventory Support),AVIATION
+38154903,AVIATION,0.9,0.7,0.0,0.0,0.3,0.3,1.0,0.95,Aircraft Technician,AVIATION
+29167286,AVIATION,1.0,0.85,0.1,0.05,0.3,0.4,1.0,1.0,Aircraft Mechanic,AVIATION
+11169163,AVIATION,0.5,0.35,0.1,0.1,0.0,0.05,0.7,0.8,Senior Program Analyst (Aviation Inventory Support),AVIATION
+28383893,AVIATION,0.3,0.15,0.0,0.0,0.0,0.0,0.6,0.6,Flight Instructor,AVIATION
+20026169,AVIATION,0.6,0.7,0.0,0.05,0.1,0.1,0.9,0.95,Flight Instructor,AVIATION
+38047274,AVIATION,0.7,0.6,0.0,0.05,0.1,0.15,0.9,0.8,"RS Avionics Technician Lead-(1st Shift)-Savannah, GA",AVIATION
+16449694,AVIATION,0.2,0.2,0.0,0.1,0.0,0.0,0.5,0.35,Senior Program Analyst (Aviation Inventory Support),AVIATION
+11137306,AVIATION,0.6,0.5,0.0,0.0,0.2,0.3,0.8,0.65,"RS Avionics Electrical Technician Lead - Brunswick, GA",AVIATION
+19818707,AVIATION,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.1,Analyst – Financial Planning and Analysis,FINANCE
+17274759,AVIATION,0.2,0.1,0.0,0.0,0.2,0.1,0.2,0.15,"Facility Associate, Project Role",other
+19506295,AVIATION,0.0,0.05,0.0,0.0,0.0,0.0,0.0,0.1,Subassembly Technician II,other
+50775901,AVIATION,0.0,0.1,0.0,0.05,0.0,0.0,0.1,0.15,Executive Assistant,other
+22990761,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,CMA/LPN/RN - Carlisle Family Medicine Clinic,HEALTHCARE
+10945968,AVIATION,0.4,0.2,0.1,0.1,0.0,0.05,0.2,0.25,IT Technician - Bilingual,INFORMATION-TECHNOLOGY
+12192507,AVIATION,0.8,0.75,0.0,0.0,0.1,0.1,0.8,0.85,Flight Instructor,AVIATION
+24154692,AVIATION,0.2,0.1,0.0,0.0,0.0,0.1,0.0,0.0,Regulated Services Manager,other
+23985183,AVIATION,0.1,0.25,0.0,0.0,0.0,0.0,0.7,0.5,"Senior Manager, Supply Chain",other
+29161565,AVIATION,0.3,0.4,0.1,0.1,0.1,0.1,0.9,0.85,"Maintenance Assistant - Weekend Shift - Wadsworth, OH",other
+11333001,AVIATION,0.3,0.2,0.2,0.1,0.2,0.15,0.2,0.2,Manufacturing Associate,other
+25718772,AVIATION,0.0,0.05,0.0,0.05,0.0,0.05,0.0,0.0,Desktop Support Specialist,INFORMATION-TECHNOLOGY
+65219288,AVIATION,0.7,0.55,0.0,0.1,0.4,0.4,0.5,0.4,Skill Bridge Rotor Pilot (AEL),AVIATION
+27502951,AVIATION,0.9,0.85,0.0,0.0,0.0,0.05,1.0,0.9,Airframe and Powerplant Mechanic,AVIATION
+15823995,AVIATION,0.3,0.35,0.2,0.1,0.0,0.0,0.9,0.8,Senior Human Resources Clerk,HR
+22650051,AVIATION,0.6,0.45,0.0,0.0,0.0,0.0,1.0,0.9,Aviation Product Support Specialist 1 (Sunday - Wednesday 7 AM - 6 PM),AVIATION
+24668861,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.05,"Sr. Continuous Improvement Specialist - Colorado Springs, CO",other
+42427521,AVIATION,0.6,0.4,0.0,0.05,0.1,0.1,1.0,0.8,"Facility Associate, Project Role",other
+96457008,AVIATION,0.1,0.1,0.0,0.0,0.0,0.05,0.2,0.2,Aircraft Painter,AVIATION
+38989376,AVIATION,0.1,0.1,0.0,0.0,0.2,0.1,0.0,0.0,Billing Specialist (8:00 am – 5:00 pm. ET) - (Hybrid Schedule),other
+13405229,AVIATION,0.1,0.1,0.1,0.05,0.0,0.0,0.9,0.75,Recreation Assistant - Personal Trainer,FITNESS
+17686472,AVIATION,0.5,0.45,0.0,0.0,0.0,0.1,0.7,0.65,Airframe and Powerplant Mechanic,AVIATION
+54232810,AVIATION,0.0,0.15,0.0,0.15,0.0,0.0,0.5,0.4,Teller,BANKING
+25719936,AVIATION,0.1,0.1,0.0,0.0,0.1,0.1,0.0,0.15,"Controls Engineer, Encapsys",ENGINEERING
+68216398,AVIATION,0.6,0.5,0.0,0.0,0.0,0.1,1.0,0.85,Maintenance Technician,other
+17983430,AVIATION,0.1,0.1,0.0,0.0,0.1,0.05,0.2,0.25,"Facility Associate, Project Role",other
+92283635,AVIATION,0.5,0.5,0.1,0.05,0.3,0.25,0.8,0.65,Mechanical Technician,other
+11614114,AVIATION,0.1,0.1,0.0,0.0,0.0,0.0,0.2,0.25,Aviation Logistics Manager,AVIATION
+61315605,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Level 2 Help Desk Technician,INFORMATION-TECHNOLOGY
+16850314,AVIATION,0.2,0.1,0.0,0.0,0.0,0.05,0.2,0.3,"Facility Associate, Project Role",other
+11959428,AVIATION,0.8,0.75,0.0,0.05,0.3,0.15,1.0,1.0,Aircraft Mechanic,AVIATION
+10395944,AVIATION,0.8,0.75,0.0,0.0,0.0,0.0,0.9,0.85,C208 Pilot,AVIATION
+10189110,AVIATION,0.1,0.1,0.0,0.0,0.0,0.0,0.5,0.45,Sr Customer Service Representative,other
+10567764,AVIATION,0.6,0.75,0.0,0.0,0.2,0.3,1.0,0.95,Aircraft Painter,AVIATION
+30148777,AVIATION,0.0,0.05,0.0,0.0,0.0,0.05,0.0,0.05,Trust and Estates Paralegal-1920015,other
+24544244,AVIATION,0.0,0.05,0.0,0.05,0.0,0.0,0.5,0.4,PT Sales Associate,SALES
+19284293,AVIATION,0.8,0.7,0.0,0.0,0.1,0.1,0.9,0.9,Airframe and Powerplant Mechanic,AVIATION
+11752500,AVIATION,0.8,0.7,0.0,0.0,0.1,0.2,1.0,1.0,"CBA Aircraft Mechanic (DEPOT- Electrician) (SLEP)- T-45 Kingsville, TX",AVIATION
+31536294,AVIATION,0.4,0.4,0.0,0.0,0.2,0.1,0.6,0.75,"RS Avionics Electrical Technician Lead - Brunswick, GA",AVIATION
+22442947,AVIATION,0.0,0.05,0.0,0.0,0.0,0.0,0.5,0.35,Office Assistant,other
+27512470,AVIATION,0.0,0.0,0.1,0.05,0.0,0.0,0.2,0.15,Member Account Specialist,other
+14874322,AVIATION,0.0,0.05,0.0,0.0,0.1,0.05,0.0,0.05,Airport Customer Service Agent (Part-Time Seasonal Agent),other
+23464505,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Information Technology Specialist II,INFORMATION-TECHNOLOGY
+12504278,AVIATION,0.1,0.05,0.0,0.0,0.0,0.0,0.5,0.4,Help Desk Manager,INFORMATION-TECHNOLOGY
+58048626,AVIATION,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.0,Assistant Community Manager - Astra Tower,other
+15684810,AVIATION,0.3,0.2,0.0,0.0,0.0,0.05,0.7,0.65,Fountain Installer (MEM),other
+17694572,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Customer Service Rep,other
+22168194,AVIATION,0.0,0.0,0.1,0.05,0.0,0.0,0.0,0.05,Airport Customer Service Agent (Part-Time Seasonal Agent),other
+29595906,AVIATION,0.3,0.25,0.1,0.15,0.0,0.05,0.0,0.15,Applicator - Agriculture (CDL w/ Hazmat & Tanker Required) - Seasonal,other
+77626587,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.25,National Meetings and Membership Coordinator,other
+98389424,AVIATION,0.1,0.05,0.0,0.05,0.0,0.05,0.1,0.05,Technical Support Analyst,INFORMATION-TECHNOLOGY
+38663892,AVIATION,0.0,0.0,0.0,0.05,0.0,0.0,0.0,0.05,Director of Finance,FINANCE
+17152392,AVIATION,0.0,0.0,0.0,0.0,0.0,0.05,0.1,0.1,Materials Manager,other
+49646155,AVIATION,0.3,0.25,0.0,0.05,0.1,0.2,0.5,0.45,Aviation MRO Maintenance Manager,AVIATION
+33627938,AVIATION,0.4,0.45,0.1,0.1,0.2,0.15,0.1,0.15,Airframe and Powerplant Mechanic,AVIATION
+12904972,AVIATION,1.0,0.95,0.0,0.05,0.4,0.25,1.0,1.0,Aviation MRO Maintenance Manager,AVIATION
+12239749,AVIATION,0.0,0.1,0.0,0.05,0.0,0.0,0.7,0.6,Digital Coordinator,other
+16279537,AVIATION,0.1,0.25,0.0,0.0,0.1,0.15,0.5,0.5,Driver Manager - 9:00pm to 6:30am,other
+17008356,AVIATION,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Chief Operations Officer for Transportation,other
+28020046,AVIATION,0.1,0.05,0.0,0.0,0.0,0.05,0.0,0.05,Materials Manager,other
+25625173,AVIATION,0.1,0.1,0.0,0.0,0.0,0.05,0.1,0.05,Senior Program Analyst (Aviation Inventory Support),AVIATION
+29534737,AVIATION,0.5,0.4,0.0,0.0,0.4,0.25,0.3,0.3,CNC Machinist III - Aviation & Aerospace,AVIATION
+17655479,AVIATION,0.0,0.0,0.0,0.0,0.1,0.05,0.0,0.0,Full Time - CDL Delivery Driver,other
+12043694,AVIATION,0.2,0.25,0.0,0.0,0.0,0.1,0.5,0.5,Information Technology Specialist,INFORMATION-TECHNOLOGY
+99416532,AVIATION,0.0,0.05,0.0,0.0,0.0,0.0,0.3,0.25,Onsite General Manager - HOA (FAZ2023-6885),other
+24589765,AVIATION,0.0,0.0,0.0,0.05,0.0,0.0,0.1,0.05,Communications Specialist,PUBLIC-RELATIONS
+31605080,AVIATION,0.4,0.35,0.0,0.0,0.2,0.25,0.0,0.15,IT Support Specialist Level 2,INFORMATION-TECHNOLOGY
+21190805,AVIATION,0.0,0.05,0.1,0.05,0.0,0.0,0.1,0.2,Pilates Studio Manager (Full-Time),FITNESS
+37473139,AVIATION,0.2,0.1,0.1,0.05,0.1,0.05,0.2,0.3,"Facility Associate, Project Role",other
