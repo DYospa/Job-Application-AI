@@ -20,6 +20,7 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 ├── data/
 │   ├── README.md              where to get the raw data, links to the processed data
 │   └── v1/                    first merged dataset (Doron), kept for reference
+├── models/                    trained models: fraud, ghost job, match-score word weights
 ├── src/
 │   ├── data/
 │   │   ├── flatten_techmap.py       Techmap 4.4 GB JSON -> flat CSV
@@ -93,7 +94,7 @@ python run_pipeline.py --resume tests/fixtures/resumes/data_scientist.txt \
 python app.py                                         # web app at http://127.0.0.1:5000
 ```
 
-Trained models go in `models/` (not in git). Copies are on the team Google Drive.
+The trained models are in `models/` (in git, about 5 MB), so the app runs right after cloning.
 
 ## Results
 
@@ -186,6 +187,37 @@ credit for meeting the years asked even on unrelated jobs. Fixing both took prec
 0.66 to 0.89. The full score ranks about as well as text similarity alone but also says why:
 missing skills, years and degree.
 
+**Test on real resumes** (`src/models/eval_matcher_resumes.py`, Kaggle "Resume Dataset" by
+snehaanbhawal, `data/raw/resumes/Resume.csv`): 2,045 real resumes in 18 job categories each
+ranked the same 3,785 LinkedIn postings (about 100 per category plus 2,000 others). Six
+categories were left out because they mix unrelated jobs under one label (Advocate, Arts,
+Agriculture, Apparel, Automobile, BPO). A batch version of the scorer was checked against the
+real matcher on 300 random pairs (identical scores).
+
+| Score used for ranking (real resumes) | Precision@10 | Precision@20 |
+|---|---|---|
+| Random | 0.03 | 0.03 |
+| Required skills only | 0.14 | 0.13 |
+| **Full score** | **0.35** | **0.33** |
+| Text similarity only | 0.43 | 0.42 |
+
+What this shows:
+- The full score ranks 12 times better than random, and the top match is in the resume's own
+  category 40% of the time. It works best for clear occupations (Chef 0.68, Teacher 0.64,
+  Accountant 0.55, PR 0.51) and is near random for broad labels (Consultant 0.04, Engineering
+  0.10, Healthcare 0.12), where one category covers very different jobs.
+- The six-resume test above (0.89) was too optimistic: those resumes were written by us and
+  were clean and clearly in one field.
+- The test is strict. Many misses are near misses (Finance resumes matched to Accountant jobs,
+  Business Development to Sales, Digital Media to PR) or relevant jobs whose titles the
+  category rules don't catch.
+- On real resumes, text similarity alone ranks better than the full score, and required
+  skills alone are weak. The skill vocabulary is strongest for tech and data jobs, so for many
+  occupations the skills part adds noise to ranking. It is still useful for explaining fit
+  (which required skills are missing).
+
+![Match score on real resumes](reports/figures/matcher_eval_resumes.png)
+
 There is also a strict matcher from PR #4 (`JobAI/ai/job_matcher.py`, endpoint `/match-job`)
 for a careful check of one job: requirements are typed in, only the resume's Skills list
 counts, and years/degree only count if the user confirms them. Both matchers return
@@ -221,7 +253,8 @@ jobs, the wrong school and 26 junk projects. The combined parser gets all 3 jobs
 ## Team workflow
 
 - Work on a branch, open a pull request, have one teammate review.
-- Keep data and model files out of git (`.gitignore` handles this); share them on Google Drive.
+- Keep data files out of git (`.gitignore` handles this); share them on Google Drive.
+  The small trained models in `models/` are the exception and are committed.
 - Write Google-style docstrings for every function.
 
 ## Round 6 integration

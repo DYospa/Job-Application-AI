@@ -1,7 +1,7 @@
-# data and models (share on Google Drive instead)
+# data (share on Google Drive instead)
+# the trained models in models/ ARE in git: they are small (about 5 MB) and the app needs them
 data/raw/
 data/processed/
-/models/
 output/
 
 # experiment tracking runs (synced to wandb.ai)
