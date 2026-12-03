@@ -107,7 +107,7 @@ def load_ds1(raw):
     """Load the labeled real/fraud postings (ds1).
 
     Prefers the original Kaggle file ``fake_job_postings.csv`` (EMSCAD format).
-    Falls back to the ds1 rows inside Doron's ``balanced_all.csv``, which only
+    Falls back to the ds1 rows inside the v1 ``balanced_all.csv``, which only
     has a sample of ds1's real postings.
     """
     full = raw / "fake_job_postings.csv"
@@ -129,7 +129,7 @@ def load_ds1(raw):
             "location": d["location"], "employment_type": d["employment_type"],
             "experience": d["experience"], "salary_raw": d["salary"],
             "description": d["description"], "fraudulent": d["fraudulent"].astype(int)})
-        note = "sample from Doron's balanced_all.csv"
+        note = "sample from the v1 balanced_all.csv"
     out["source"] = "ds1_labeled"
     out["label_source"] = "labeled"
     print(f"ds1 ({note}): {len(out):,} rows, fraud={out.fraudulent.sum():,}")

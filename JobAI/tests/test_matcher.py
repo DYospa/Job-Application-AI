@@ -79,7 +79,7 @@ def test_bridge_to_strict_matcher():
 
 
 def test_strict_matcher_only_trusts_listed_skills():
-    """Yannik's matcher never infers skills: 'Data Analyst' in a job title requires
+    """The strict matcher never infers skills: 'Data Analyst' in a job title requires
     'Data Analysis', and only the resume's Skills list counts as evidence."""
     from ai.job_matcher import match_job
     from ai.job_parser import to_requirements

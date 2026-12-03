@@ -1,2 +1,0 @@
-# Round 2
-Added asymmetric multi-page column detection, visual block ordering, heading aliases, company-first dated employment parsing, dated project titles, wrapped certifications and school-first education parsing. Preserved existing profile schema. Added real complex PDF regression. Limitations: heuristic layout and skill parsing, only two bundled real resumes, single education entry, no OCR, no full API validation. Fraud model unchanged.

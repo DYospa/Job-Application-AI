@@ -32,7 +32,7 @@ def test_profile_integration():
     assert profile.experience == raw['experience']
     assert raw['skills'] == ['ML','Machine Learning','Excel']
 
-@pytest.mark.parametrize('filename',['sample_resume.pdf','DoronResume.pdf'])
+@pytest.mark.parametrize('filename',['sample_resume.pdf','two_column_resume.pdf'])
 def test_real_pdf_profile(filename):
     raw = parse_resume(str(Path(__file__).resolve().parents[1] / filename))
     profile = build_candidate_profile(raw)

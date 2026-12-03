@@ -176,7 +176,7 @@ def match_jobs():
 
 @app.route("/match-job", methods=["POST"])
 def match_job_endpoint():
-    """Strict match against structured requirements (Yannik's matcher, ai/job_matcher.py)."""
+    """Strict match against structured requirements (ai/job_matcher.py)."""
     if not request.is_json:
         return jsonify({"error": "Expected application/json"}), 415
     try:

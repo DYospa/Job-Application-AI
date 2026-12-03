@@ -19,7 +19,7 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 ├── requirements.txt           packages for the data + model code (includes JobAI/requirements.txt)
 ├── data/
 │   ├── README.md              where to get the raw data, links to the processed data
-│   └── v1/                    first merged dataset (Doron), kept for reference
+│   └── v1/                    first merged dataset, kept for reference
 ├── models/                    trained models: fraud, ghost job, match-score word weights
 ├── src/
 │   ├── data/
@@ -29,7 +29,7 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 │   │   └── build_ghost_dataset.py   builds the ghost-job dataset (weak labels from activity)
 │   ├── models/
 │   │   ├── train_baseline.py        fraud models + metrics, logged to Weights & Biases
-│   │   ├── optimize_fraud.py        fraud hyperparameter + threshold search (Yannik)
+│   │   ├── optimize_fraud.py        fraud hyperparameter + threshold search
 │   │   ├── train_ghost.py           ghost-job models + metrics, logged to Weights & Biases
 │   │   ├── build_match_index.py     TF-IDF vocabulary for resume/job similarity
 │   │   └── eval_matcher.py          ranking test for the match score
@@ -44,13 +44,13 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 │   ├── ghost_results.csv, ghost_summary.json     ghost model metrics, CV, feature importance
 │   ├── matcher_eval.csv, matcher_eval.json       match score ranking test
 │   ├── fraud_tuning_v2/             optimize_fraud.py run on the real V2 splits
-│   ├── round4/                      optimize_fraud.py exploratory run on a V1 sample
+│   ├── fraud_tuning_v1_sample/      optimize_fraud.py exploratory run on a V1 sample
 │   ├── figures/checkpoint1/, figures/v2/, figures/ghost/
 │   └── v1_eda/                      charts from the first pipeline
 ├── docs/
 │   ├── dataset_card.md              fraud dataset
-│   └── ghost_dataset_card.md        ghost-job dataset
-├── ROUND1-6_CHANGES.md        Yannik's notes on his six rounds of JobAI changes
+│   ├── ghost_dataset_card.md        ghost-job dataset
+│   └── dev_notes.md                 notes from the six rounds of app changes
 └── JobAI/                     the app: resume parser, job parser, screening, two matchers,
                                autofill, browser agent, Flask app (see JobAI/README.md)
 ```
@@ -236,9 +236,9 @@ live pages through Playwright, and never clicks submit.
 
 ### 5. Resume parser
 
-Main fix from PR #4 (Yannik): finds the gap between columns from text blocks, so two-column
+Main fix from PR #4: finds the gap between columns from text blocks, so two-column
 and sidebar resumes come out in reading order, and knows more headings ("Work History",
-"Core Competencies", ...). On Doron's two-column resume the earlier parser found no skills, no
+"Core Competencies", ...). On a two-column test resume the earlier parser found no skills, no
 jobs, the wrong school and 26 junk projects. The combined parser gets all 3 jobs with dates,
 3 projects, 3 certifications and the right education.
 
@@ -256,8 +256,3 @@ jobs, the wrong school and 26 junk projects. The combined parser gets all 3 jobs
 - Keep data files out of git (`.gitignore` handles this); share them on Google Drive.
   The small trained models in `models/` are the exception and are committed.
 - Write Google-style docstrings for every function.
-
-## Round 6 integration
-See [ROUND6_CHANGES.md](ROUND6_CHANGES.md) for Yannik's API notes. Since then, PR #4 and PR #5
-were combined: the V2 fraud check he asked for was run (results above), and the API tests
-run with Flask installed.
