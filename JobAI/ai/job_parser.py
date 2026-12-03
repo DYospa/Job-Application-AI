@@ -141,7 +141,7 @@ def parse_job(posting):
 
 
 def to_requirements(job):
-    """Turn a parsed JobPosting into Yannik's JobRequirements (ai/job_matcher.py).
+    """Turn a parsed JobPosting into JobRequirements (ai/job_matcher.py).
 
     Lets the strict matcher (/match-job) score a raw posting: skills, years and
     degree level come from this parser instead of being typed in by hand.

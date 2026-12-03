@@ -65,7 +65,7 @@ class MatchResult:
     missing_preferred: list = field(default_factory=list)
     candidate_years: float = 0.0
     reasons: list = field(default_factory=list)
-    # from Yannik's matcher: flag anything the user should look at before applying,
+    # from the strict matcher: flag anything the user should look at before applying,
     # and how much of the full weight the posting gave us something to check
     requires_review: bool = False
     evidence_coverage: float = 0.0

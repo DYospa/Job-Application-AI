@@ -29,7 +29,7 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 │   │   └── build_ghost_dataset.py   builds the ghost-job dataset (weak labels from activity)
 │   ├── models/
 │   │   ├── train_baseline.py        fraud models + metrics, logged to Weights & Biases
-│   │   ├── optimize_fraud.py        fraud hyperparameter + threshold search (Yannik)
+│   │   ├── optimize_fraud.py        fraud hyperparameter + threshold search
 │   │   ├── train_ghost.py           ghost-job models + metrics, logged to Weights & Biases
 │   │   ├── build_match_index.py     TF-IDF vocabulary for resume/job similarity
 │   │   └── eval_matcher.py          ranking test for the match score
@@ -50,7 +50,7 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 ├── docs/
 │   ├── dataset_card.md              fraud dataset
 │   └── ghost_dataset_card.md        ghost-job dataset
-├── ROUND1-6_CHANGES.md        Yannik's notes on his six rounds of JobAI changes
+├── ROUND1-6_CHANGES.md        notes on the six rounds of JobAI changes
 └── JobAI/                     the app: resume parser, job parser, screening, two matchers,
                                autofill, browser agent, Flask app (see JobAI/README.md)
 ```
@@ -236,7 +236,7 @@ live pages through Playwright, and never clicks submit.
 
 ### 5. Resume parser
 
-Main fix from PR #4 (Yannik): finds the gap between columns from text blocks, so two-column
+Main fix from PR #4: finds the gap between columns from text blocks, so two-column
 and sidebar resumes come out in reading order, and knows more headings ("Work History",
 "Core Competencies", ...). On Doron's two-column resume the earlier parser found no skills, no
 jobs, the wrong school and 26 junk projects. The combined parser gets all 3 jobs with dates,
@@ -258,6 +258,6 @@ jobs, the wrong school and 26 junk projects. The combined parser gets all 3 jobs
 - Write Google-style docstrings for every function.
 
 ## Round 6 integration
-See [ROUND6_CHANGES.md](ROUND6_CHANGES.md) for Yannik's API notes. Since then, PR #4 and PR #5
+See [ROUND6_CHANGES.md](ROUND6_CHANGES.md) for the API notes. Since then, PR #4 and PR #5
 were combined: the V2 fraud check he asked for was run (results above), and the API tests
 run with Flask installed.

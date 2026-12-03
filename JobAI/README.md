@@ -9,7 +9,7 @@ It never submits an application.
 ```
 resume (.pdf/.txt)
   -> ai/resume_parser.py      text + sections (name, email, skills, education, experience)
-                              handles one/two-column and sidebar layouts (Yannik)
+                              handles one/two-column and sidebar layouts
   -> ai/candidate_profile.py  CandidateProfile, skill names normalized (ai/skill_normalizer.py)
   -> ai/autofill.py           applicant_data(): values forms ask for (first name, school, ...)
 
@@ -19,7 +19,7 @@ each posting (link, dict or text)
   -> ai/screening.py          fraud model + ghost model + plain-English red flags
                               verdict: ok | caution (ghost risk) | blocked (likely fraud)
   -> ai/matcher.py            0-100 match score with reasons, missing skills, review flag
-  (or ai/job_matcher.py)      strict matcher for typed-in requirements (Yannik, /match-job)
+  (or ai/job_matcher.py)      strict matcher for typed-in requirements (/match-job)
 
 chosen posting + application form
   -> ai/autofill.py           fill plan: fill / upload / review / sensitive / skip
