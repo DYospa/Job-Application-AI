@@ -26,13 +26,16 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 │   │   ├── flatten_techmap.py       Techmap 4.4 GB JSON -> flat CSV
 │   │   ├── merge_linkedin_tables.py LinkedIn postings + lookup tables -> one table
 │   │   ├── build_dataset.py         builds the v2 ML-ready fraud dataset
-│   │   └── build_ghost_dataset.py   builds the ghost-job dataset (weak labels from activity)
+│   │   ├── build_ghost_dataset.py   builds the ghost-job dataset (weak labels from activity)
+│   │   ├── validate_datasets.py     dataset integrity, leakage checks and reproducibility audit
+│   │   └── test_validate_datasets.py automated dataset validation tests
 │   ├── models/
 │   │   ├── train_baseline.py        fraud models + metrics, logged to Weights & Biases
 │   │   ├── optimize_fraud.py        fraud hyperparameter + threshold search
 │   │   ├── train_ghost.py           ghost-job models + metrics, logged to Weights & Biases
 │   │   ├── build_match_index.py     TF-IDF vocabulary for resume/job similarity
-│   │   └── eval_matcher.py          ranking test for the match score
+│   │   ├── eval_matcher.py          ranking test for the match score
+│   │   └── eval_matcher_resumes.py  ranking evaluation using real resumes
 │   └── v1/                    first pipeline (merge, balance, clean), kept for reference
 ├── notebooks/
 │   ├── 01_eda_checkpoint1.ipynb     EDA on raw LinkedIn + Techmap data
@@ -43,6 +46,7 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 │   ├── baseline_results.csv         fraud model metrics
 │   ├── ghost_results.csv, ghost_summary.json     ghost model metrics, CV, feature importance
 │   ├── matcher_eval.csv, matcher_eval.json       match score ranking test
+│   ├── data_validation.json         dataset integrity audit and SHA-256 fingerprints
 │   ├── fraud_tuning_v2/             optimize_fraud.py run on the real V2 splits
 │   ├── fraud_tuning_v1_sample/      optimize_fraud.py exploratory run on a V1 sample
 │   ├── figures/checkpoint1/, figures/v2/, figures/ghost/
@@ -50,6 +54,8 @@ postings ─> parse ─> fraud + ghost screening ─> match score ─> ranked li
 ├── docs/
 │   ├── dataset_card.md              fraud dataset
 │   ├── ghost_dataset_card.md        ghost-job dataset
+│   ├── data_validation.md           dataset validation methodology and audit documentation
+│   ├── experiment_tracking.md       W&B experiment tracking and reproducibility
 │   └── dev_notes.md                 notes from the six rounds of app changes
 └── JobAI/                     the app: resume parser, job parser, screening, two matchers,
                                autofill, browser agent, Flask app (see JobAI/README.md)
@@ -77,17 +83,20 @@ python src/data/flatten_techmap.py --zip data/raw/us_jobpostings_kaggle.zip --ou
 python src/data/build_dataset.py --with-synthetic     # fraud dataset, about 2 min
 python src/data/build_ghost_dataset.py                # ghost dataset, about 1.5 min
 
-# 2. train and evaluate
+# 2. validate the processed datasets
+python src/data/validate_datasets.py                  # dataset integrity and leakage audit
+
+# 3. train and evaluate
 python src/models/train_baseline.py                   # fraud model, about 2.5 min
 python src/models/train_ghost.py                      # ghost model, about 15 min (CV included)
 python src/models/build_match_index.py                # matcher vocabulary, under 1 min
 python src/models/eval_matcher.py                     # match score ranking test, about 4 min
 
-# 3. upload logged runs to Weights & Biases
+# 4. upload logged runs to Weights & Biases
 wandb login
 wandb sync reports/wandb/offline-run-*
 
-# 4. run the app (see JobAI/README.md)
+# 5. run the app (see JobAI/README.md)
 cd JobAI
 python run_pipeline.py --resume tests/fixtures/resumes/data_scientist.txt \
     --jobs tests/fixtures/sample_jobs.json --form tests/fixtures/sample_application_form.html
@@ -95,6 +104,70 @@ python app.py                                         # web app at http://127.0.
 ```
 
 The trained models are in `models/` (in git, about 5 MB), so the app runs right after cloning.
+
+## Dataset Quality and Validation
+
+The fraud and ghost-job datasets are validated before model training to help identify
+data quality issues, inconsistent labels and potential data leakage.
+
+Run the standalone validation utility from the repository root after building the
+processed datasets:
+
+```bash
+python src/data/validate_datasets.py
+```
+
+The validation utility performs the following checks:
+
+- Required columns and dataset schema integrity.
+- Binary target label validity.
+- Company overlap across training, validation and test splits.
+- Duplicate posting identifiers and cross-split text duplication.
+- Class distributions and missing values.
+- Ghost-job label consistency against the original labeling signals.
+- The maximum of 30 postings per company in the ghost-job dataset.
+- Fraud label distributions across data sources.
+
+Both dataset builders also report company overlap across all three split combinations:
+train/test, train/validation and validation/test.
+
+The validation utility generates SHA-256 fingerprints of the processed dataset files.
+These fingerprints allow experiments to be compared across repository versions and
+execution environments to determine whether the same input files were used.
+
+The audit report is saved to `reports/data_validation.json`. Review any reported
+errors or warnings before proceeding with model training. The utility does not modify
+the underlying datasets or trained models.
+
+See [Dataset Validation](docs/data_validation.md) for additional methodology and
+documentation.
+
+### Automated validation tests
+
+Run the dataset validation unit tests from the repository root:
+
+```bash
+python -m unittest discover -s src/data -p "test_validate_datasets.py" -v
+```
+
+The tests use synthetic fixtures to evaluate dataset integrity checks, invalid labels,
+missing splits, company overlap, ghost-label consistency and duplicate text detection.
+They do not require downloading the original datasets or retraining the models.
+
+### Experiment tracking and reproducibility
+
+Weights & Biases (W&B) is used to track model training configurations, evaluation metrics
+and experiments across repository iterations.
+
+The team's experiments are organized in a shared W&B project, with tags used to
+distinguish different repository iterations. Dataset fingerprints provide an additional
+way to identify differences in training inputs when comparing experiment results.
+
+Comparisons between runs should account for dataset construction, model configuration,
+classification thresholds and software dependency versions.
+
+See [Experiment Tracking and Reproducibility](docs/experiment_tracking.md) for
+authentication, synchronization, experiment organization and reproducibility instructions.
 
 ## Results
 
@@ -249,6 +322,7 @@ jobs, the wrong school and 26 junk projects. The combined parser gets all 3 jobs
 | 1 | Project plan, tool setup, EDA on LinkedIn + Techmap (`notebooks/01_eda_checkpoint1.ipynb`) |
 | 2 | ML-ready fraud dataset, EDA PDF + dataset card, baseline model with W&B tracking |
 | 3 | Ghost-job dataset + model, job parser, skill vocabulary, match score + ranking test, autofill + browser agent, end-to-end pipeline, Flask app (PR #5); resume parser rewrite, strict matcher + `/match-job`, API hardening, fraud tuning (PR #4); combined, 96 tests passing |
+| Final evaluation and data quality | Real-resume ranking evaluation, automated dataset integrity and leakage validation, dataset validation unit tests, company isolation checks across all dataset splits, SHA-256 dataset fingerprints, W&B compatibility improvements and experiment tracking documentation |
 
 ## Team workflow
 
@@ -256,3 +330,8 @@ jobs, the wrong school and 26 junk projects. The combined parser gets all 3 jobs
 - Keep data files out of git (`.gitignore` handles this); share them on Google Drive.
   The small trained models in `models/` are the exception and are committed.
 - Write Google-style docstrings for every function.
+- Validate processed datasets before training or evaluating new models.
+- Review dataset audit reports for potential integrity issues and data leakage.
+- Record experiment configurations and evaluation metrics in W&B to support
+  reproducibility across repository versions.
+- Never commit W&B API keys or other authentication credentials.
