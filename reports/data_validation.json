@@ -1,0 +1,296 @@
+{
+  "fraud": {
+    "splits": {
+      "train": {
+        "rows": 14492,
+        "positive_count": 487,
+        "positive_rate": 0.033604747446867235,
+        "sha256": "55a397f695e628a370f2d720d2d557c371843af12e8a607c08388778833839a6",
+        "missing_by_column": {
+          "posting_id": 0,
+          "source": 0,
+          "label_source": 0,
+          "fraudulent": 0,
+          "title": 0,
+          "description": 0,
+          "employment_type": 0,
+          "has_company": 0,
+          "has_location": 0,
+          "has_salary": 0,
+          "has_experience": 0,
+          "has_employment_type": 0,
+          "desc_words": 0,
+          "title_words": 0,
+          "has_url": 0,
+          "has_email": 0,
+          "has_phone": 0,
+          "money_words": 0,
+          "title_all_caps": 0,
+          "company_key": 0
+        },
+        "source_label_counts": [
+          {
+            "source": "ds1_labeled",
+            "label": "0",
+            "rows": 10743
+          },
+          {
+            "source": "ds1_labeled",
+            "label": "1",
+            "rows": 487
+          },
+          {
+            "source": "linkedin",
+            "label": "0",
+            "rows": 2161
+          },
+          {
+            "source": "techmap",
+            "label": "0",
+            "rows": 1101
+          }
+        ]
+      },
+      "val": {
+        "rows": 2898,
+        "positive_count": 97,
+        "positive_rate": 0.03347135955831608,
+        "sha256": "ef064a6f35de71aeef39c882ea99041c97ba837bd5bba50040b55000b31bee65",
+        "missing_by_column": {
+          "posting_id": 0,
+          "source": 0,
+          "label_source": 0,
+          "fraudulent": 0,
+          "title": 0,
+          "description": 0,
+          "employment_type": 0,
+          "has_company": 0,
+          "has_location": 0,
+          "has_salary": 0,
+          "has_experience": 0,
+          "has_employment_type": 0,
+          "desc_words": 0,
+          "title_words": 0,
+          "has_url": 0,
+          "has_email": 0,
+          "has_phone": 0,
+          "money_words": 0,
+          "title_all_caps": 0,
+          "company_key": 0
+        },
+        "source_label_counts": [
+          {
+            "source": "ds1_labeled",
+            "label": "0",
+            "rows": 2139
+          },
+          {
+            "source": "ds1_labeled",
+            "label": "1",
+            "rows": 97
+          },
+          {
+            "source": "linkedin",
+            "label": "0",
+            "rows": 454
+          },
+          {
+            "source": "techmap",
+            "label": "0",
+            "rows": 208
+          }
+        ]
+      },
+      "test": {
+        "rows": 2898,
+        "positive_count": 97,
+        "positive_rate": 0.03347135955831608,
+        "sha256": "d21ab7b6551b7c7fd9a8004643601c2e3126044d8c9550522fc4422d5bf73a0b",
+        "missing_by_column": {
+          "posting_id": 0,
+          "source": 0,
+          "label_source": 0,
+          "fraudulent": 0,
+          "title": 0,
+          "description": 0,
+          "employment_type": 0,
+          "has_company": 0,
+          "has_location": 0,
+          "has_salary": 0,
+          "has_experience": 0,
+          "has_employment_type": 0,
+          "desc_words": 0,
+          "title_words": 0,
+          "has_url": 0,
+          "has_email": 0,
+          "has_phone": 0,
+          "money_words": 0,
+          "title_all_caps": 0,
+          "company_key": 0
+        },
+        "source_label_counts": [
+          {
+            "source": "ds1_labeled",
+            "label": "0",
+            "rows": 2225
+          },
+          {
+            "source": "ds1_labeled",
+            "label": "1",
+            "rows": 97
+          },
+          {
+            "source": "linkedin",
+            "label": "0",
+            "rows": 385
+          },
+          {
+            "source": "techmap",
+            "label": "0",
+            "rows": 191
+          }
+        ]
+      }
+    },
+    "cross_split": {
+      "train/val": {
+        "posting_ids": 0,
+        "company_keys": 0,
+        "exact_text_keys": 0
+      },
+      "train/test": {
+        "posting_ids": 0,
+        "company_keys": 0,
+        "exact_text_keys": 0
+      },
+      "val/test": {
+        "posting_ids": 0,
+        "company_keys": 0,
+        "exact_text_keys": 0
+      }
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "ghost": {
+    "splits": {
+      "train": {
+        "rows": 60387,
+        "positive_count": 7150,
+        "positive_rate": 0.11840296752612317,
+        "sha256": "29e5d7ece3f53e492396e1eacd0f505da436a9c18cee9422feabaea39852187d",
+        "missing_by_column": {
+          "job_id": 0,
+          "company_id": 1175,
+          "ghost": 0,
+          "sig_reposted": 0,
+          "sig_long_open": 0,
+          "sig_duplicate": 0,
+          "views": 879,
+          "applies": 46714,
+          "text": 0,
+          "has_salary": 0,
+          "has_experience_level": 0,
+          "remote_allowed": 0,
+          "sponsored": 0,
+          "log_employees": 1176,
+          "log_followers": 1176,
+          "desc_words": 0,
+          "title_words": 0,
+          "pool_phrase": 0,
+          "vague_words": 0,
+          "has_skills_desc": 0,
+          "application_type": 0,
+          "work_type": 0,
+          "experience_level": 0
+        }
+      },
+      "val": {
+        "rows": 12079,
+        "positive_count": 1431,
+        "positive_rate": 0.11847007202582996,
+        "sha256": "350c959ebd23b0eb80e19b1b377a9a98487aa3bbc75759902e5cc260d9128657",
+        "missing_by_column": {
+          "job_id": 0,
+          "company_id": 229,
+          "ghost": 0,
+          "sig_reposted": 0,
+          "sig_long_open": 0,
+          "sig_duplicate": 0,
+          "views": 160,
+          "applies": 9332,
+          "text": 0,
+          "has_salary": 0,
+          "has_experience_level": 0,
+          "remote_allowed": 0,
+          "sponsored": 0,
+          "log_employees": 229,
+          "log_followers": 229,
+          "desc_words": 0,
+          "title_words": 0,
+          "pool_phrase": 0,
+          "vague_words": 0,
+          "has_skills_desc": 0,
+          "application_type": 0,
+          "work_type": 0,
+          "experience_level": 0
+        }
+      },
+      "test": {
+        "rows": 12074,
+        "positive_count": 1428,
+        "positive_rate": 0.1182706642372039,
+        "sha256": "a7945f2fa18679a84d6c88c92111fb0db5388f709161abec1bdfea897903035c",
+        "missing_by_column": {
+          "job_id": 0,
+          "company_id": 235,
+          "ghost": 0,
+          "sig_reposted": 0,
+          "sig_long_open": 0,
+          "sig_duplicate": 0,
+          "views": 185,
+          "applies": 9345,
+          "text": 0,
+          "has_salary": 0,
+          "has_experience_level": 0,
+          "remote_allowed": 0,
+          "sponsored": 0,
+          "log_employees": 235,
+          "log_followers": 235,
+          "desc_words": 0,
+          "title_words": 0,
+          "pool_phrase": 0,
+          "vague_words": 0,
+          "has_skills_desc": 0,
+          "application_type": 0,
+          "work_type": 0,
+          "experience_level": 0
+        }
+      }
+    },
+    "cross_split": {
+      "train/val": {
+        "posting_ids": 0,
+        "company_keys": 0,
+        "exact_text_keys": 39
+      },
+      "train/test": {
+        "posting_ids": 0,
+        "company_keys": 0,
+        "exact_text_keys": 28
+      },
+      "val/test": {
+        "posting_ids": 0,
+        "company_keys": 0,
+        "exact_text_keys": 15
+      }
+    },
+    "errors": [],
+    "warnings": [
+      "train/val: 39 shared normalized text keys",
+      "train/test: 28 shared normalized text keys",
+      "val/test: 15 shared normalized text keys"
+    ],
+    "companies_over_cap": 0
+  }
+}
