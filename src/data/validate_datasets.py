@@ -23,9 +23,15 @@ def sha256(path):
 
 def text_keys(frame, columns):
     """Return normalized nonempty text keys for exact-overlap checks."""
-    normalized = [frame[c].fillna("").astype(str).str.lower()
-                  .str.replace(r"\s+", " ", regex=True).str.strip()
-                  for c in columns]
+    normalized = [
+        frame[c]
+        .fillna("")
+        .astype(str)
+        .str.lower()
+        .str.replace(r"\s+", " ", regex=True)
+        .str.strip()
+        for c in columns
+    ]
     keys = normalized[0]
     for column in normalized[1:]:
         keys = keys.str.cat(column, sep="\x1f")
@@ -53,7 +59,9 @@ def audit(folder, kind):
         if not path.is_file():
             result["errors"].append(f"Missing file: {path}")
             continue
-        frame = pd.read_csv(path, low_memory=False, dtype={identifier: "string", group: "string"})
+        frame = pd.read_csv(
+            path, low_memory=False, dtype={identifier: "string", group: "string"}
+        )
         missing = sorted(required - set(frame.columns))
         if missing:
             result["errors"].append(f"{name}: missing columns {missing}")
@@ -78,7 +86,9 @@ def audit(folder, kind):
         if kind == "fraud":
             summary["source_label_counts"] = [
                 {"source": str(source), "label": str(y), "rows": int(count)}
-                for (source, y), count in frame.groupby(["source", label], dropna=False).size().items()
+                for (source, y), count in frame.groupby(["source", label], dropna=False)
+                .size()
+                .items()
             ]
         else:
             if not frame[list(SIGNALS)].isin([0, 1]).all().all():
@@ -87,7 +97,9 @@ def audit(folder, kind):
                 expected = frame[list(SIGNALS)].max(axis=1)
                 mismatches = int((expected != frame[label]).sum())
                 if mismatches:
-                    result["errors"].append(f"{name}: {mismatches} ghost labels disagree with signals")
+                    result["errors"].append(
+                        f"{name}: {mismatches} ghost labels disagree with signals"
+                    )
         result["splits"][name] = summary
 
     for left, right in combinations(frames, 2):
@@ -96,13 +108,17 @@ def audit(folder, kind):
         group_overlap = len(set(a[group].dropna()) & set(b[group].dropna()))
         text_overlap = len(text_keys(a, text_cols) & text_keys(b, text_cols))
         pair = f"{left}/{right}"
-        result["cross_split"][pair] = {"posting_ids": id_overlap,
-                                        "company_keys": group_overlap,
-                                        "exact_text_keys": text_overlap}
+        result["cross_split"][pair] = {
+            "posting_ids": id_overlap,
+            "company_keys": group_overlap,
+            "exact_text_keys": text_overlap,
+        }
         if id_overlap or group_overlap:
             result["errors"].append(f"{pair}: overlapping posting IDs or company keys")
         if text_overlap:
-            result["warnings"].append(f"{pair}: {text_overlap} shared normalized text keys")
+            result["warnings"].append(
+                f"{pair}: {text_overlap} shared normalized text keys"
+            )
 
     if kind == "ghost" and frames:
         all_rows = pd.concat(frames.values(), ignore_index=True)
@@ -110,7 +126,9 @@ def audit(folder, kind):
         violations = int((counts > 30).sum())
         result["companies_over_cap"] = violations
         if violations:
-            result["errors"].append(f"{violations} known companies exceed the 30-posting cap")
+            result["errors"].append(
+                f"{violations} known companies exceed the 30-posting cap"
+            )
     return result
 
 
@@ -118,10 +136,14 @@ def main():
     """Run both audits and write aggregate results to a JSON report."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--processed", type=Path, default=Path("data/processed"))
-    parser.add_argument("--out", type=Path, default=Path("reports/data_validation.json"))
+    parser.add_argument(
+        "--out", type=Path, default=Path("reports/data_validation.json")
+    )
     args = parser.parse_args()
-    report = {"fraud": audit(args.processed / "v2", "fraud"),
-              "ghost": audit(args.processed / "ghost", "ghost")}
+    report = {
+        "fraud": audit(args.processed / "v2", "fraud"),
+        "ghost": audit(args.processed / "ghost", "ghost"),
+    }
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n")
     for kind, data in report.items():
