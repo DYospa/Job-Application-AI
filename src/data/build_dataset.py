@@ -103,6 +103,7 @@ def company_key(name, fallback_ids):
 
 # ---------------------------------------------------------------- loaders
 
+
 def load_ds1(raw):
     """Load the labeled real/fraud postings (ds1).
 
@@ -113,22 +114,41 @@ def load_ds1(raw):
     full = raw / "fake_job_postings.csv"
     if full.exists():
         d = pd.read_csv(full)
-        desc = (d["description"].fillna("") + " " + d["requirements"].fillna("")
-                + " " + d["benefits"].fillna(""))
-        out = pd.DataFrame({
-            "title": d["title"], "company_text": d["company_profile"],
-            "location": d["location"], "employment_type": d["employment_type"],
-            "experience": d["required_experience"], "salary_raw": d["salary_range"],
-            "description": desc, "fraudulent": d["fraudulent"].astype(int)})
+        desc = (
+            d["description"].fillna("")
+            + " "
+            + d["requirements"].fillna("")
+            + " "
+            + d["benefits"].fillna("")
+        )
+        out = pd.DataFrame(
+            {
+                "title": d["title"],
+                "company_text": d["company_profile"],
+                "location": d["location"],
+                "employment_type": d["employment_type"],
+                "experience": d["required_experience"],
+                "salary_raw": d["salary_range"],
+                "description": desc,
+                "fraudulent": d["fraudulent"].astype(int),
+            }
+        )
         note = "full Kaggle file"
     else:
         d = pd.read_csv(raw / "doron_balanced_all.csv", low_memory=False)
         d = d[d["source"] == "ds1_srisai"]
-        out = pd.DataFrame({
-            "title": d["title"], "company_text": d["company"],
-            "location": d["location"], "employment_type": d["employment_type"],
-            "experience": d["experience"], "salary_raw": d["salary"],
-            "description": d["description"], "fraudulent": d["fraudulent"].astype(int)})
+        out = pd.DataFrame(
+            {
+                "title": d["title"],
+                "company_text": d["company"],
+                "location": d["location"],
+                "employment_type": d["employment_type"],
+                "experience": d["experience"],
+                "salary_raw": d["salary"],
+                "description": d["description"],
+                "fraudulent": d["fraudulent"].astype(int),
+            }
+        )
         note = "sample from the v1 balanced_all.csv"
     out["source"] = "ds1_labeled"
     out["label_source"] = "labeled"
@@ -138,15 +158,32 @@ def load_ds1(raw):
 
 def load_linkedin(raw):
     """Load LinkedIn postings (all assumed real)."""
-    d = pd.read_csv(raw / "linkedin" / "postings.csv",
-                    usecols=["title", "company_name", "location", "formatted_work_type",
-                             "formatted_experience_level", "normalized_salary", "description"])
-    return pd.DataFrame({
-        "title": d["title"], "company_text": d["company_name"], "location": d["location"],
-        "employment_type": d["formatted_work_type"],
-        "experience": d["formatted_experience_level"],
-        "salary_raw": d["normalized_salary"], "description": d["description"],
-        "fraudulent": 0, "source": "linkedin", "label_source": "assumed_real"})
+    d = pd.read_csv(
+        raw / "linkedin" / "postings.csv",
+        usecols=[
+            "title",
+            "company_name",
+            "location",
+            "formatted_work_type",
+            "formatted_experience_level",
+            "normalized_salary",
+            "description",
+        ],
+    )
+    return pd.DataFrame(
+        {
+            "title": d["title"],
+            "company_text": d["company_name"],
+            "location": d["location"],
+            "employment_type": d["formatted_work_type"],
+            "experience": d["formatted_experience_level"],
+            "salary_raw": d["normalized_salary"],
+            "description": d["description"],
+            "fraudulent": 0,
+            "source": "linkedin",
+            "label_source": "assumed_real",
+        }
+    )
 
 
 def load_techmap(raw):
@@ -159,26 +196,50 @@ def load_techmap(raw):
     text = pd.read_json(raw / "techmap_text.jsonl", lines=True)[["id", "text"]]
     d = d.merge(text, on="id", how="left")
     loc = (d["city"].fillna("") + ", " + d["state"].fillna("")).str.strip(", ")
-    return pd.DataFrame({
-        "title": d["title"], "company_text": d["company"], "location": loc.replace("", np.nan),
-        "employment_type": d["workType"], "experience": d["careerLevel"],
-        "salary_raw": d["salary_text"], "description": d["text"],
-        "fraudulent": 0, "source": "techmap", "label_source": "assumed_real"})
+    return pd.DataFrame(
+        {
+            "title": d["title"],
+            "company_text": d["company"],
+            "location": loc.replace("", np.nan),
+            "employment_type": d["workType"],
+            "experience": d["careerLevel"],
+            "salary_raw": d["salary_text"],
+            "description": d["text"],
+            "fraudulent": 0,
+            "source": "techmap",
+            "label_source": "assumed_real",
+        }
+    )
 
 
 def load_synthetic(raw):
     """Load the synthetic 'Fake Postings' rows (only used for the comparison)."""
     d = pd.read_csv(raw / "Fake_Postings.csv")
-    desc = (d["description"].fillna("") + " " + d["requirements"].fillna("")
-            + " " + d["benefits"].fillna(""))
-    return pd.DataFrame({
-        "title": d["title"], "company_text": d["company_profile"], "location": d["location"],
-        "employment_type": d["employment_type"], "experience": np.nan,
-        "salary_raw": d["salary_range"], "description": desc,
-        "fraudulent": 1, "source": "synthetic_fake_postings", "label_source": "labeled"})
+    desc = (
+        d["description"].fillna("")
+        + " "
+        + d["requirements"].fillna("")
+        + " "
+        + d["benefits"].fillna("")
+    )
+    return pd.DataFrame(
+        {
+            "title": d["title"],
+            "company_text": d["company_profile"],
+            "location": d["location"],
+            "employment_type": d["employment_type"],
+            "experience": np.nan,
+            "salary_raw": d["salary_range"],
+            "description": desc,
+            "fraudulent": 1,
+            "source": "synthetic_fake_postings",
+            "label_source": "labeled",
+        }
+    )
 
 
 # ---------------------------------------------------------------- features
+
 
 def add_features(df):
     """Clean text fields and add engineered features used by the models."""
@@ -205,7 +266,8 @@ def add_features(df):
 def dedupe(df):
     """Drop exact duplicates of title + description (keeping a fraud copy if labels clash)."""
     key = (df["title"].str.lower() + "|" + df["description"].str.lower()).map(
-        lambda s: hashlib.md5(s.encode()).hexdigest())
+        lambda s: hashlib.md5(s.encode()).hexdigest()
+    )
     df = df.assign(_key=key).sort_values("fraudulent", ascending=False)
     out = df.drop_duplicates("_key").drop(columns="_key")
     return out, len(df) - len(out)
@@ -224,14 +286,22 @@ def split(df, seed=SEED):
 
 # ---------------------------------------------------------------- main
 
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--raw", default="data/raw", type=Path)
     ap.add_argument("--out", default="data/processed/v2", type=Path)
-    ap.add_argument("--extra-real", type=int, default=4500,
-                    help="extra real postings to add from LinkedIn (2/3) and Techmap (1/3); 0 = ds1 only")
-    ap.add_argument("--with-synthetic", action="store_true",
-                    help="also write train_with_synthetic.csv for the comparison run")
+    ap.add_argument(
+        "--extra-real",
+        type=int,
+        default=4500,
+        help="extra real postings to add from LinkedIn (2/3) and Techmap (1/3); 0 = ds1 only",
+    )
+    ap.add_argument(
+        "--with-synthetic",
+        action="store_true",
+        help="also write train_with_synthetic.csv for the comparison run",
+    )
     args = ap.parse_args()
     log = {}
 
@@ -247,8 +317,12 @@ def main():
         n0 = len(d)
         d = d[d["desc_words"] >= MIN_WORDS]
         d, ndup = dedupe(d)
-        log[name] = {"raw": n0, "short_dropped": n0 - len(d) - ndup, "dupes_dropped": ndup,
-                     "kept": len(d)}
+        log[name] = {
+            "raw": n0,
+            "short_dropped": n0 - len(d) - ndup,
+            "dupes_dropped": ndup,
+            "kept": len(d),
+        }
         parts.append(d)
     ds1, li, tm = parts
 
@@ -267,25 +341,55 @@ def main():
 
     # 4. split
     train, val, test = split(df)
-    keep = ["posting_id", "source", "label_source", "fraudulent", "title", "description",
-            "employment_type", "has_company", "has_location", "has_salary", "has_experience",
-            "has_employment_type", "desc_words", "title_words", "has_url", "has_email",
-            "has_phone", "money_words", "title_all_caps", "company_key"]
+    keep = [
+        "posting_id",
+        "source",
+        "label_source",
+        "fraudulent",
+        "title",
+        "description",
+        "employment_type",
+        "has_company",
+        "has_location",
+        "has_salary",
+        "has_experience",
+        "has_employment_type",
+        "desc_words",
+        "title_words",
+        "has_url",
+        "has_email",
+        "has_phone",
+        "money_words",
+        "title_all_caps",
+        "company_key",
+    ]
     args.out.mkdir(parents=True, exist_ok=True)
     for name, part in [("train", train), ("val", val), ("test", test)]:
         part[keep].to_csv(args.out / f"{name}.csv", index=False)
-        log[f"{name}_counts"] = {f"{src}|fraud={lab}": int(n) for (src, lab), n
-                                 in part.groupby(["source", "fraudulent"]).size().items()}
+        log[f"{name}_counts"] = {
+            f"{src}|fraud={lab}": int(n)
+            for (src, lab), n in part.groupby(["source", "fraudulent"]).size().items()
+        }
         log[f"{name}_rows"] = len(part)
     # sanity: no company in two splits
-    log["company_overlap_train_test"] = int(len(set(train.company_key) & set(test.company_key)))
+    log["company_overlap_train_test"] = int(
+        len(set(train.company_key) & set(test.company_key))
+    )
+    log["company_overlap_train_val"] = int(
+        len(set(train.company_key) & set(val.company_key))
+    )
+    log["company_overlap_val_test"] = int(
+        len(set(val.company_key) & set(test.company_key))
+    )
 
     # 5. optional comparison set: train + synthetic rows (test set unchanged)
     if args.with_synthetic:
         syn = add_features(load_synthetic(args.raw))
         syn["posting_id"] = [f"s{i:06d}" for i in range(len(syn))]
         syn["company_key"] = company_key(syn["company_text"], syn["posting_id"])
-        pd.concat([train, syn])[keep].to_csv(args.out / "train_with_synthetic.csv", index=False)
+        pd.concat([train, syn])[keep].to_csv(
+            args.out / "train_with_synthetic.csv", index=False
+        )
         log["synthetic_rows_added"] = len(syn)
 
     (args.out / "build_log.json").write_text(json.dumps(log, indent=2, default=int))

@@ -29,7 +29,11 @@ import pandas as pd
 from sklearn.model_selection import StratifiedGroupKFold
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "JobAI"))
-from ai.posting_features import GHOST_CAT_COLS, GHOST_NUM_COLS, ghost_frame  # noqa: E402
+from ai.posting_features import (  # noqa: E402
+    GHOST_CAT_COLS,
+    GHOST_NUM_COLS,
+    ghost_frame,
+)
 
 SEED = 42
 REPOST_DAYS = 7
@@ -42,17 +46,40 @@ MAX_PER_COMPANY = 30
 
 def load_postings(raw):
     """Load LinkedIn postings and attach the latest company size/follower count."""
-    cols = ["job_id", "company_id", "company_name", "title", "description", "location",
-            "normalized_salary", "formatted_experience_level", "remote_allowed", "sponsored",
-            "application_type", "work_type", "skills_desc", "views", "applies",
-            "original_listed_time", "listed_time", "expiry"]
+    cols = [
+        "job_id",
+        "company_id",
+        "company_name",
+        "title",
+        "description",
+        "location",
+        "normalized_salary",
+        "formatted_experience_level",
+        "remote_allowed",
+        "sponsored",
+        "application_type",
+        "work_type",
+        "skills_desc",
+        "views",
+        "applies",
+        "original_listed_time",
+        "listed_time",
+        "expiry",
+    ]
     d = pd.read_csv(raw / "linkedin" / "postings.csv", usecols=cols)
     emp = pd.read_csv(raw / "linkedin" / "companies" / "employee_counts.csv")
     emp = emp.sort_values("time_recorded").drop_duplicates("company_id", keep="last")
-    d = d.merge(emp[["company_id", "employee_count", "follower_count"]], on="company_id",
-                how="left")
-    return d.rename(columns={"normalized_salary": "salary",
-                             "formatted_experience_level": "experience_level"})
+    d = d.merge(
+        emp[["company_id", "employee_count", "follower_count"]],
+        on="company_id",
+        how="left",
+    )
+    return d.rename(
+        columns={
+            "normalized_salary": "salary",
+            "formatted_experience_level": "experience_level",
+        }
+    )
 
 
 def add_labels(d):
@@ -60,9 +87,21 @@ def add_labels(d):
     d = d.copy()
     d["repost_days"] = (d["listed_time"] - d["original_listed_time"]) / 864e5
     d["open_days"] = (d["expiry"] - d["listed_time"]) / 864e5
-    tnorm = (d["title"].fillna("").str.lower().str.replace(r"[^a-z ]", " ", regex=True)
-             .str.split().str.join(" "))
-    key = d["company_id"].fillna(-1).astype(str) + "|" + tnorm + "|" + d["location"].fillna("")
+    tnorm = (
+        d["title"]
+        .fillna("")
+        .str.lower()
+        .str.replace(r"[^a-z ]", " ", regex=True)
+        .str.split()
+        .str.join(" ")
+    )
+    key = (
+        d["company_id"].fillna(-1).astype(str)
+        + "|"
+        + tnorm
+        + "|"
+        + d["location"].fillna("")
+    )
     d["dup_count"] = key.map(key.value_counts())
     d["sig_reposted"] = (d["repost_days"] >= REPOST_DAYS).astype(int)
     d["sig_long_open"] = (d["open_days"] > LONG_OPEN_DAYS).astype(int)
@@ -73,8 +112,12 @@ def add_labels(d):
 
 def split(df, seed=SEED):
     """70/15/15 split, stratified by label and grouped by company."""
-    groups = df["company_id"].fillna(-1).astype(str).where(df["company_id"].notna(),
-                                                           "none_" + df["job_id"].astype(str))
+    groups = (
+        df["company_id"]
+        .fillna(-1)
+        .astype(str)
+        .where(df["company_id"].notna(), "none_" + df["job_id"].astype(str))
+    )
     outer = StratifiedGroupKFold(n_splits=7, shuffle=True, random_state=seed)
     rest_idx, test_idx = next(outer.split(df, df["ghost"], groups))
     rest, g_rest = df.iloc[rest_idx], groups.iloc[rest_idx]
@@ -94,8 +137,18 @@ def main():
     log["raw_rows"] = len(d)
     feats = ghost_frame(d)
     # keep only id/label/activity columns from the raw frame, then add features
-    d = d[["job_id", "company_id", "ghost", "sig_reposted", "sig_long_open", "sig_duplicate",
-           "views", "applies"]].join(feats)
+    d = d[
+        [
+            "job_id",
+            "company_id",
+            "ghost",
+            "sig_reposted",
+            "sig_long_open",
+            "sig_duplicate",
+            "views",
+            "applies",
+        ]
+    ].join(feats)
     del feats
     d = d[d["desc_words"] >= MIN_WORDS]
     log["after_short_drop"] = len(d)
@@ -104,23 +157,50 @@ def main():
     d = d.drop_duplicates(subset=["company_id", "text"])
     log["after_text_dedupe"] = len(d)
     has_co = d["company_id"].notna()
-    capped = (d[has_co].sample(frac=1, random_state=SEED)
-              .groupby("company_id", group_keys=False).head(MAX_PER_COMPANY))
+    capped = (
+        d[has_co]
+        .sample(frac=1, random_state=SEED)
+        .groupby("company_id", group_keys=False)
+        .head(MAX_PER_COMPANY)
+    )
     d = pd.concat([capped, d[~has_co]]).sort_index()
     log["after_company_cap"] = len(d)
-    log["signal_rates"] = {c: float(d[c].mean()) for c in
-                           ["sig_reposted", "sig_long_open", "sig_duplicate", "ghost"]}
+    log["signal_rates"] = {
+        c: float(d[c].mean())
+        for c in ["sig_reposted", "sig_long_open", "sig_duplicate", "ghost"]
+    }
 
     train, val, test = split(d)
-    keep = (["job_id", "company_id", "ghost", "sig_reposted", "sig_long_open", "sig_duplicate",
-             "views", "applies"] + ["text"] + GHOST_NUM_COLS + GHOST_CAT_COLS)
+    keep = (
+        [
+            "job_id",
+            "company_id",
+            "ghost",
+            "sig_reposted",
+            "sig_long_open",
+            "sig_duplicate",
+            "views",
+            "applies",
+        ]
+        + ["text"]
+        + GHOST_NUM_COLS
+        + GHOST_CAT_COLS
+    )
     args.out.mkdir(parents=True, exist_ok=True)
     for name, part in [("train", train), ("val", val), ("test", test)]:
         part[keep].to_csv(args.out / f"{name}.csv", index=False)
         log[f"{name}_rows"] = len(part)
         log[f"{name}_ghost_rate"] = float(part["ghost"].mean())
     log["company_overlap_train_test"] = len(
-        set(train.company_id.dropna()) & set(test.company_id.dropna()))
+        set(train.company_id.dropna()) & set(test.company_id.dropna())
+    )
+    log["company_overlap_train_val"] = len(
+        set(train.company_id.dropna()) & set(val.company_id.dropna())
+    )
+
+    log["company_overlap_val_test"] = len(
+        set(val.company_id.dropna()) & set(test.company_id.dropna())
+    )
     (args.out / "build_log.json").write_text(json.dumps(log, indent=2))
     print(json.dumps(log, indent=2))
 
